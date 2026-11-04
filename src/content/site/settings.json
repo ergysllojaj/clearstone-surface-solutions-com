@@ -1,0 +1,272 @@
+{
+  "name": "Clearstone Surface Solutions",
+  "url": "https://clearstonesurfacesolutions.com",
+  "favicon": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/phoenix-media-rename-icon-150x150.png",
+  "logo": {
+    "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/04/clearstone-surface-solutions-logo.png",
+    "alt": "Clearstone Surface Solutions logo"
+  },
+  "phone": {
+    "display": "(830) 432-7053",
+    "href": "tel:8304327053"
+  },
+  "email": "hello@clearstonesurfacesolutions.com",
+  "address": "137 Timber Place La Vernia Texas, 78121",
+  "hours": "Working Hours: 24 Hours",
+  "topBarText": "Call (830) 432-7053 for a Free Pressure Washing Quote",
+  "socials": [
+    {
+      "network": "facebook",
+      "href": "https://www.facebook.com/ClearstoneSurfaceSolutions/"
+    },
+    {
+      "network": "instagram",
+      "href": "https://www.instagram.com/clearstonesurfacesolutions"
+    },
+    {
+      "network": "linkedin",
+      "href": "https://www.linkedin.com/company/clearstone-surface-solutions/"
+    },
+    {
+      "network": "tiktok",
+      "href": "https://www.tiktok.com/@clearstonesurfacesol"
+    },
+    {
+      "network": "youtube",
+      "href": "https://www.youtube.com/channel/clearstonesurfacesolutions"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "Residential",
+      "href": "/residential-pressure-washing/",
+      "children": [
+        {
+          "label": "House Washing",
+          "href": "/house-washing/"
+        },
+        {
+          "label": "Concrete Cleaning",
+          "href": "/concrete-cleaning/"
+        },
+        {
+          "label": "Deck Cleaning",
+          "href": "/deck-cleaning/"
+        },
+        {
+          "label": "Fence Cleaning",
+          "href": "/fence-cleaning/"
+        },
+        {
+          "label": "Patio Cleaning",
+          "href": "/patio-cleaning/"
+        },
+        {
+          "label": "Driveway Cleaning",
+          "href": "/driveway-cleaning/"
+        },
+        {
+          "label": "Sidewalk Cleaning",
+          "href": "/sidewalk-cleaning/"
+        },
+        {
+          "label": "Gutter Cleaning",
+          "href": "/gutter-cleaning/"
+        },
+        {
+          "label": "Concrete & Paver Sealing",
+          "href": "/concrete-paver-sealing/"
+        },
+        {
+          "label": "Wood Staining",
+          "href": "/wood-staining/"
+        },
+        {
+          "label": "Permanent Holiday Lighting",
+          "href": "/permanent-holiday-lighting/"
+        },
+        {
+          "label": "Rust Removal",
+          "href": "/rust-removal/"
+        }
+      ]
+    },
+    {
+      "label": "Commercial",
+      "href": "/commercial-pressure-washing/",
+      "children": [
+        {
+          "label": "Storefront Cleaning",
+          "href": "/storefront-washing/"
+        },
+        {
+          "label": "Fleet Washing",
+          "href": "/fleet-washing/"
+        },
+        {
+          "label": "Parking Lot Washing",
+          "href": "/parking-lot-washing/"
+        },
+        {
+          "label": "Graffiti Removal",
+          "href": "/graffiti-removal/"
+        },
+        {
+          "label": "Garage Washing",
+          "href": "/garage-washing/"
+        },
+        {
+          "label": "Heavy Equipment Washing",
+          "href": "/heavy-equipment-washing/"
+        },
+        {
+          "label": "Warehouse Floor Cleaning",
+          "href": "/warehouse-floor-cleaning/"
+        },
+        {
+          "label": "Post Construction Washing",
+          "href": "/post-construction-washing/"
+        },
+        {
+          "label": "Gas Station Washing",
+          "href": "/gas-station-washing/"
+        }
+      ]
+    },
+    {
+      "label": "Areas We Serve",
+      "href": "/areas-we-serve/"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
+  "quoteCta": {
+    "label": "Get a Quote",
+    "href": "/contact/"
+  },
+  "footer": {
+    "about": "Clearstone Surface Solutions provides expert exterior cleaning for homes and businesses. Power washing, soft washing, roof, windows, and gutters—done with precision, care, and reliability.",
+    "callBar": {
+      "title": "Call us now",
+      "background": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Power-Washing-Services.webp",
+      "cta": {
+        "label": "Get a Free Quote",
+        "href": "/contact/"
+      }
+    },
+    "columns": [
+      {
+        "title": "Residential Washing",
+        "href": "/residential-pressure-washing/",
+        "links": [
+          {
+            "label": "House Washing",
+            "href": "/contact/"
+          },
+          {
+            "label": "Concrete Cleaning",
+            "href": "/concrete-cleaning/"
+          },
+          {
+            "label": "Deck Cleaning",
+            "href": "/deck-cleaning/"
+          },
+          {
+            "label": "Fence Cleaning",
+            "href": "/fence-cleaning/"
+          },
+          {
+            "label": "Patio Cleaning",
+            "href": "/patio-cleaning/"
+          },
+          {
+            "label": "Driveway Cleaning",
+            "href": "/driveway-cleaning/"
+          },
+          {
+            "label": "Sidewalk Cleaning",
+            "href": "/sidewalk-cleaning/"
+          },
+          {
+            "label": "Gutter Cleaning",
+            "href": "/gutter-cleaning/"
+          },
+          {
+            "label": "Concrete & Paver Sealing",
+            "href": "/concrete-paver-sealing/"
+          },
+          {
+            "label": "Wood Staining",
+            "href": "/wood-staining/"
+          },
+          {
+            "label": "Permanent Holiday Lighting",
+            "href": "/permanent-holiday-lighting/"
+          },
+          {
+            "label": "Rust Removal",
+            "href": "/rust-removal/"
+          }
+        ]
+      },
+      {
+        "title": "Commercial Washing",
+        "href": "/commercial-pressure-washing/",
+        "links": [
+          {
+            "label": "Storefront Cleaning",
+            "href": "/storefront-washing/"
+          },
+          {
+            "label": "Fleet Washing",
+            "href": "/fleet-washing/"
+          },
+          {
+            "label": "Parking Lot Washing",
+            "href": "/parking-lot-washing/"
+          },
+          {
+            "label": "Graffiti Removal",
+            "href": "/graffiti-removal/"
+          },
+          {
+            "label": "Garage Washing",
+            "href": "/garage-washing/"
+          },
+          {
+            "label": "Heavy Equipment Washing",
+            "href": "/heavy-equipment-washing/"
+          },
+          {
+            "label": "Warehouse Floor Cleaning",
+            "href": "/warehouse-floor-cleaning/"
+          },
+          {
+            "label": "Post Construction Washing",
+            "href": "/post-construction-washing/"
+          },
+          {
+            "label": "Gas Station Washing",
+            "href": "/gas-station-washing/"
+          }
+        ]
+      }
+    ],
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d890258.1529284853!2d-98.98406515248661!3d29.35356855830647!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x64666476bfa29b69%3A0xdcca93b0a98b215c!2sClearstone%20Surface%20Solutions!5e0!3m2!1sen!2s!4v1781049188623!5m2!1sen!2s",
+    "copyright": "Copyright © 2026 Clear Stonesurface Solutions - All rights reserved"
+  }
+}

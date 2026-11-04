@@ -1,0 +1,30 @@
+---
+// Service detail page template (/house-washing/, /fleet-washing/, …).
+import type { CollectionEntry } from 'astro:content';
+import { getEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageBanner from './PageBanner.astro';
+import ServiceSidebar from './ServiceSidebar.astro';
+import FaqAccordion from './FaqAccordion.astro';
+
+interface Props { entry: CollectionEntry<'services'> }
+const { data } = Astro.props.entry;
+const site = (await getEntry('site', 'settings'))!.data;
+---
+<BaseLayout title={data.seo.title} description={data.seo.description}>
+  <PageBanner {...data.banner} themeTitle={data.themeTitle} tabletVariant="service" />
+  <section class="section-x">
+    <div class="container-site flex flex-col gap-5 py-section lg:flex-row">
+      <ServiceSidebar site={site} group={data.group} />
+      <article class="flex min-w-0 flex-1 flex-col gap-5 pt-[18px] pr-[18px] pb-[18px] lg:pl-9">
+        <h2 class="text-h2 font-semibold">{data.title}</h2>
+        <div class="pr-5 pb-10">
+          <img src={data.image.src} alt={data.image.alt} width="808" height="400" data-fallback class="h-[400px] w-full object-cover shadow-offset" />
+        </div>
+        <div class="rich-text" set:html={data.body} />
+        <h2 class="text-h2 font-semibold">{data.faqTitle}</h2>
+        <FaqAccordion items={data.faqs} padding={data.faqPadding} />
+      </article>
+    </div>
+  </section>
+</BaseLayout>

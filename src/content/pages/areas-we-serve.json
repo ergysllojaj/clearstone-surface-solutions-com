@@ -1,0 +1,32 @@
+{
+  "seo": {
+    "title": "Areas We Serve | Clearstone Surface Solutions",
+    "description": "Clearstone Surface Solutions serves La Vernia, Seguin, Schertz, New Braunfels, San Antonio and surrounding South Texas communities. Call for a free quote today!"
+  },
+  "banner": {
+    "title": "Areas We Serve",
+    "crumb": "Areas We Serve",
+    "background": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/04/Pressure-Washing-La-Vernia-TX.webp"
+  },
+  "areas": {
+    "eyebrow": "Areas We Serve",
+    "title": "Locations",
+    "columns": [
+      [
+        "La Vernia",
+        "Seguin",
+        "Schertz",
+        "New Braunfels",
+        "Floresville"
+      ],
+      [
+        "St. Hedwig",
+        "Stockdale",
+        "China Grove",
+        "Marion",
+        "San Antonio"
+      ]
+    ],
+    "mapEmbed": "https://www.google.com/maps/d/u/0/embed?mid=1aD6uN02NsVaNitwlNPNBul1yRSozoc4&ehbc=2E312F&noprof=1"
+  }
+}

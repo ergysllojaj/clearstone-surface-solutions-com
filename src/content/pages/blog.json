@@ -1,0 +1,37 @@
+{
+  "seo": {
+    "title": "Blog | Clearstone Surface Solutions",
+    "description": "Expert tips on pressure washing, exterior cleaning, and surface care from Clearstone Surface Solutions—La Vernia's trusted residential and commercial cleaning pros."
+  },
+  "banner": {
+    "title": "Blog",
+    "crumb": "Blog",
+    "background": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/04/Pressure-Washing-La-Vernia-TX.webp"
+  },
+  "blog": {
+    "posts": [
+      {
+        "title": "Is Your Hospital’s Exterior a Compliance Liability? What Texas Healthcare Facilities Must Know About Exterior Cleaning Requirements",
+        "href": "/is-your-hospitals-exterior-a-compliance-liabilitywhat-texas-healthcare-facilities-must-know-aboutexterior-cleaning-requirements/",
+        "image": {
+          "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/06/Is-Your-Hospitals-Exterior-a-Compliance-LiabilityWhat-Texas-Healthcare-Facilities-Must-Know-About-Exterior-Cleaning-Requirements.png",
+          "alt": "Hospital exterior compliance and professional cleaning requirements in Texas healthcare facilities"
+        },
+        "badge": "Blog",
+        "excerpt": "Every year, hospital facilities directors field unannounced surveys, chase accreditation renewals, and manage inspection checklists that stretch across dozens of departments. Interior infection control gets the spotlight. Sterilization protocols get the budget. But one area quietly accumulates risk with every passing season—the exterior of the building itself. Cracked, stained,",
+        "readMore": "Read More »"
+      },
+      {
+        "title": "Can Pressure Washing Damage Concrete? How to Avoid Etching and Surface Ruin",
+        "href": "/can-pressure-washing-damage-concrete-how-to-avoid-etching-and-surface-ruin/",
+        "image": {
+          "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Pressure-Washing-Damage-Concrete.webp",
+          "alt": "Pressure washing damage to concrete driveway showing etching and surface wear"
+        },
+        "badge": "Blog",
+        "excerpt": "You’ve seen the satisfying videos—years of black grime vanishing under a roaring spray, leaving behind a driveway that looks brand new. It’s tempting to rent a machine and blast away, or hire the cheapest crew on the block. But if you’ve ever paused and asked yourself, “Can pressure washing damage",
+        "readMore": "Read More »"
+      }
+    ]
+  }
+}

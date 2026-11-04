@@ -1,0 +1,36 @@
+---
+// Inner-page banner (538px): photo + 60% navy overlay, H1 and breadcrumb. Sits 127px under the nav like the homepage hero.
+import Icon from './Icon.astro';
+interface Props { title: string; crumb: string; background: string; themeTitle?: string; tabletVariant?: 'default' | 'about' | 'service' }
+const { title, crumb, background, themeTitle, tabletVariant = 'default' } = Astro.props;
+// Tablet padding/width differ per page type on the live site.
+const tablet = {
+  default: 'tab:pt-[204px] tab:pb-[85px] tab:[&>*]:max-w-[600px]',
+  about: 'tab:pt-[119px] tab:pr-[120px] tab:pb-[85px] tab:[&>h1]:max-w-[480px]',
+  service: 'tab:pt-[169px] tab:pb-[85px] tab:[&>*]:max-w-[600px]',
+}[tabletVariant];
+// Mobile: 75px padding, no overlap with the header. Tablet: no gutter, 119/85px padding, title block offset by a 120px right margin (live).
+// themeTitle: live quirk on a few pages — the WP theme's default title renders behind the nav and pushes the page down 82px.
+---
+{themeTitle && (
+  <div class="flow-root md:-mt-[120px] md:mb-[120px] lg:-mt-[127px] lg:mb-[127px]">
+    <p class="mx-auto mt-2 mb-4 max-w-[1140px] font-heading text-[48px] leading-[57.6px] font-semibold text-navy">{themeTitle}</p>
+  </div>
+)}
+<section class="relative md:-mt-[120px] lg:-mt-[127px] bg-cover bg-center" style={`background-image:url('${background}')`}>
+  <div class="absolute inset-0 bg-navy/60"></div>
+  <div class="section-x relative tab:px-0">
+    <div class:list={['container-site flex flex-col items-center gap-5 pt-[250px] pb-[175px] text-center max-md:py-[75px]', tablet]}>
+      <h1 class="text-h1 font-semibold text-white">{title}</h1>
+      <nav aria-label="Breadcrumb">
+        <ol class="flex items-center gap-4 rounded-[7px] bg-linear-to-r from-white/17 to-white/0 px-5 py-[7px] font-['Inter',sans-serif] text-label text-white">
+          <li><a href="/" class="text-white hover:text-white">Home</a></li>
+          <li class="flex items-center gap-[9px]" aria-current="page">
+            <Icon name="angle-right" class="h-[14px] w-[14px] text-sky" />
+            <span>{crumb}</span>
+          </li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+</section>

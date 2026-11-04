@@ -1,0 +1,11 @@
+---
+// Eyebrow (bronze, uppercase) + H2 (39px navy) + optional intro paragraph.
+interface Props { eyebrow?: string; title: string; text?: string; align?: 'left' | 'center'; tone?: 'dark' | 'light'; class?: string }
+const { eyebrow, title, text, align = 'left', tone = 'dark', class: className } = Astro.props;
+---
+<div class:list={['flex flex-col gap-5', align === 'center' && 'items-center text-center', className]}>
+  {eyebrow && <p class="font-heading text-eyebrow font-medium uppercase tracking-[1px] text-bronze max-md:text-center">{eyebrow}</p>}
+  <h2 class:list={['text-h2 font-semibold max-md:text-center', tone === 'light' ? 'text-white' : 'text-navy']}>{title}</h2>
+  {text && <p class:list={[tone === 'light' ? 'text-white' : 'text-body']}>{text}</p>}
+  <slot />
+</div>

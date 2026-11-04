@@ -1,0 +1,15 @@
+---
+import Button from './Button.astro';
+interface Props { title: string; text: string; background: string; cta: { label: string; href: string } }
+const { title, text, background, cta } = Astro.props;
+---
+<section class="relative bg-cover bg-center lg:px-gutter" style={`background-image:url('${background}')`}>
+  <div class="absolute inset-0 bg-primary/50"></div>
+  <div class="container-site relative flex justify-center py-section max-md:py-8 tab:py-[51px]">
+    <div class="flex max-w-[800px] flex-col items-center gap-5 py-9 text-center max-md:p-8 tab:max-w-[600px] tab:px-0 tab:py-[34px]">
+      <h2 class="text-h2 font-semibold text-white">{title}</h2>
+      <p class="text-white">{text}</p>
+      <Button href={cta.href} label={cta.label} />
+    </div>
+  </div>
+</section>

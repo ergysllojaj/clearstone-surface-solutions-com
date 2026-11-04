@@ -1,0 +1,41 @@
+{
+  "seo": {
+    "title": "Contact | Clearstone Surface Solutions",
+    "description": "Contact Clearstone Surface Solutions for a free pressure washing quote in La Vernia, TX. Call (830) 432-7053 or send a message—residential and commercial service available."
+  },
+  "banner": {
+    "title": "Contact",
+    "crumb": "Contact",
+    "background": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/04/Pressure-Washing-La-Vernia-TX.webp"
+  },
+  "contactCards": [
+    {
+      "icon": "map-marked-alt",
+      "title": "Address",
+      "text": "137 Timber Place La Vernia Texas, 78121",
+      "href": "#"
+    },
+    {
+      "icon": "headphones-solid",
+      "title": "Let's Talk",
+      "text": "(830) 432-7053",
+      "href": "tel:8304327053"
+    },
+    {
+      "icon": "envelope",
+      "title": "Email Support",
+      "text": "hello@clearstonesurfacesolutions.com",
+      "href": "mailto:hello@clearstonesurfacesolutions.com"
+    }
+  ],
+  "contactSection": {
+    "title": "We're Here to Help!",
+    "text": "Proudly serving La Vernia, TX and the surrounding South Texas communities with reliable residential and commercial pressure washing services.",
+    "mapEmbed": "https://maps.google.com/maps?q=La%20Vernia%2C%20TX&t=m&z=15&output=embed&iwloc=near",
+    "mapTitle": "La Vernia, TX",
+    "formTitle": "Send Us Message",
+    "formText": "We’d love to hear from you! Whether you need residential or commercial pressure washing services, our team is ready to assist.",
+    "formEmbed": "https://quoteiq-2.web.app/customer_form/9lKqnjuW9wd8cFhAN9DO52Keesg2-0pbNJA6DVIM8WSaE5m7F",
+    "formBackground": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Power-Washing-Services.webp"
+  }
+}

@@ -1,0 +1,42 @@
+---
+// Elementor nested accordion: first item open, one open at a time, 400ms height animation, +/- icon left of the title.
+import Icon from './Icon.astro';
+interface Props { items: { q: string; a: string }[]; padding?: string }
+const { items, padding = "10px" } = Astro.props;
+---
+<div class="flex flex-col gap-[10px]" data-accordion>
+  {items.map((item, i) => (
+    <details class="group" open={i === 0}>
+      <summary class="flex cursor-pointer list-none items-center gap-[10px] border-2 border-primary p-[15px] [&::-webkit-details-marker]:hidden">
+        <span class="w-[13px] shrink-0 text-[#1f2124]">
+          <Icon name="minus" class="hidden h-[15px] w-[13px] group-open:block" />
+          <Icon name="plus" class="block h-[15px] w-[13px] group-open:hidden" />
+        </span>
+        <h3 class="text-h5 leading-[26px] font-semibold tracking-[-0.5px]">{item.q}</h3>
+      </summary>
+      <div class="overflow-hidden" data-panel>
+        <div class="rich-text border border-[#d5d8dc]" style={`padding:${padding}`} set:html={item.a} />
+      </div>
+    </details>
+  ))}
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-accordion]').forEach((acc) => {
+    const items = [...acc.querySelectorAll<HTMLDetailsElement>('details')];
+    const animate = (d: HTMLDetailsElement, open: boolean) => {
+      const panel = d.querySelector<HTMLElement>('[data-panel]')!;
+      if (open) d.open = true;
+      const full = panel.scrollHeight;
+      const anim = panel.animate({ height: open ? ['0px', `${full}px`] : [`${full}px`, '0px'] }, { duration: 400, easing: 'ease' });
+      anim.onfinish = () => { if (!open) d.open = false; };
+    };
+    items.forEach((d) => {
+      d.querySelector('summary')!.addEventListener('click', (e) => {
+        e.preventDefault();
+        const opening = !d.open;
+        items.forEach((o) => { if (o !== d && o.open) animate(o, false); });
+        animate(d, opening);
+      });
+    });
+  });
+</script>

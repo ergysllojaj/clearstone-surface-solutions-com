@@ -1,0 +1,6 @@
+---
+// Tan uppercase CTA button (Elementor kit button: Poppins 14/500, 12px 24px, ls 1px).
+interface Props { href: string; label: string; class?: string }
+const { href, label, class: className } = Astro.props;
+---
+<a href={href} class:list={['inline-block bg-tan px-6 py-3 text-center font-heading text-btn font-medium uppercase tracking-[1px] text-white transition-colors duration-300 hover:bg-bronze', className]}>{label}</a>

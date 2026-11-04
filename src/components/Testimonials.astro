@@ -1,0 +1,60 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import Icon from './Icon.astro';
+interface Props { eyebrow?: string; title: string; reviews: { name: string; rating: number; text: string }[] }
+const { eyebrow, title, reviews } = Astro.props;
+---
+<section class="section-x tab:px-0">
+  <div class="container-site flex flex-col gap-[45px] py-section max-md:py-[50px] tab:px-[34px] tab:pt-[51px] tab:pb-[85px]">
+    <SectionHeading eyebrow={eyebrow} title={title} align="center" />
+    <!-- Swiper settings from the live widget: 1 per view, 14px spacing, autoplay 2500ms, 500ms speed, loop, pause on hover, bullets -->
+    <div class="overflow-hidden" data-slider>
+      <div class="flex gap-[14px]" data-track>
+        {reviews.map((r) => (
+          <figure class="w-full shrink-0 border border-primary/50 bg-white">
+            <div class="flex items-start justify-between px-[25px] pt-[25px] pb-[15px]">
+              <cite class="flex flex-col not-italic">
+                <span class="text-ink">{r.name}</span>
+                <span class="flex h-[21px] items-center gap-[5px] text-[#f0ad4e]" aria-label={`${r.rating} out of 5 stars`}>
+                  {Array.from({ length: r.rating }).map(() => <Icon name="star" class="h-[11px] w-[11px]" />)}
+                </span>
+              </cite>
+              <span class="flex h-12 items-start"><Icon name="quote" class="h-7 w-7 text-accent" /></span>
+            </div>
+            <blockquote class="px-[25px] pt-[15px] pb-[25px]">{r.text}</blockquote>
+          </figure>
+        ))}
+      </div>
+      <div class="mt-2 mb-1 flex h-[27px] items-center justify-center" data-dots>
+        {reviews.map((_, i) => (
+          <button type="button" aria-label={`Go to slide ${i + 1}`} class="mx-[5px] h-[15px] w-[15px] cursor-pointer rounded-full bg-accent data-[active]:bg-accent-dark"></button>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-slider]').forEach((slider) => {
+    const track = slider.querySelector<HTMLElement>('[data-track]')!;
+    const dots = [...slider.querySelectorAll<HTMLButtonElement>('[data-dots] button')];
+    const count = track.children.length;
+    // Clone the first slide so the loop always moves forward, like Swiper's loop mode.
+    track.appendChild(track.children[0].cloneNode(true));
+    let index = 0;
+    let paused = false;
+    const setPos = (animate: boolean) => {
+      track.style.transition = animate ? 'transform 500ms ease' : 'none';
+      track.style.transform = `translateX(calc(-${index} * (100% + 14px)))`;
+      dots.forEach((d, j) => d.toggleAttribute('data-active', j === index % count));
+    };
+    const go = (i: number) => { index = i; setPos(true); };
+    track.addEventListener('transitionend', () => {
+      if (index === count) { index = 0; setPos(false); }
+    });
+    dots.forEach((d, i) => d.addEventListener('click', () => { go(i); paused = true; }));
+    slider.addEventListener('mouseenter', () => (paused = true));
+    slider.addEventListener('mouseleave', () => (paused = false));
+    setPos(false);
+    setInterval(() => { if (!paused && index < count) go(index + 1); }, 2500);
+  });
+</script>

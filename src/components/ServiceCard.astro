@@ -1,0 +1,16 @@
+---
+interface Props { title: string; text: string; image: { src: string; alt: string }; href?: string }
+const { title, text, image, href } = Astro.props;
+const Tag = href ? 'a' : 'div';
+const Title = href ? 'a' : 'span';
+---
+<div class="flex h-full flex-col">
+  <Tag href={href} tabindex={href ? -1 : undefined} aria-hidden={href ? 'true' : undefined} class="block h-[280px] shrink-0 overflow-hidden bg-navy md:h-[225px]">
+    <img src={image.src} alt={image.alt} loading="lazy" data-fallback width="400" height="225" class="h-full w-full object-cover opacity-90" />
+  </Tag>
+  <!-- Live: the text box lifts 1em over the image on hover (Elementor translateY effect, 0.4s) -->
+  <div class="relative flex-1 bg-navy px-9 py-[18px] text-center max-md:mx-2 max-md:-mt-8 max-md:px-8 max-md:py-4 tab:px-[34px] tab:py-[17px] transition-transform duration-[400ms] hover:-translate-y-[1em]">
+    <h3 class="mt-2 mb-[7px] text-h5 font-semibold tracking-[-0.5px] text-white"><Title href={href} class="text-white hover:text-white">{title}</Title></h3>
+    <p class="text-white">{text}</p>
+  </div>
+</div>

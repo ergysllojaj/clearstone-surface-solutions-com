@@ -1,0 +1,137 @@
+/* Fonts: Poppins (headings), Hind Guntur (body), Inter (breadcrumb) — loaded from Google Fonts in BaseLayout, as on the live site. */
+@import "tailwindcss";
+
+/* Tablet only (Elementor tablet breakpoint 768–1024px). */
+@custom-variant tab (@media (min-width: 768px) and (max-width: 1024px));
+
+/* Design tokens extracted from the live Clearstone Surface Solutions site (Elementor kit-19). */
+@theme {
+  /* Brand colors */
+  --color-primary: #1385a4;        /* top bar, active nav, ribbons, icons */
+  --color-accent: #1697ba;         /* gradient start, icon color, footer socials */
+  --color-accent-dark: #0d6d88;    /* gradient end, image offset shadow */
+  --color-navy: #022b3a;           /* headings, overlays, counters strip */
+  --color-tan: #c3895b;            /* CTA buttons */
+  --color-bronze: #a4724b;         /* eyebrow sub-headings */
+  --color-sky: #6dd2ee;            /* footer phone number */
+  --color-ice: #f0f9ff;            /* body background */
+  --color-mist: #d6edff;           /* footer bg, top-bar socials */
+  --color-card: #f9fafa;           /* process cards */
+
+  /* Text colors */
+  --color-body: #7e7e7e;
+  --color-ink: #1c2022;
+
+  /* Fonts */
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Hind Guntur", sans-serif;
+
+  /* Type scale (size / line-height) */
+  --text-eyebrow: 14px;
+  --text-eyebrow--line-height: 27px;
+  --text-btn: 14px;
+  --text-btn--line-height: 21px;
+  --text-base: 18px;
+  --text-base--line-height: 27px;
+  --text-h5: 20px;
+  --text-h5--line-height: 28px;
+  --text-h3: 31px;
+  --text-h3--line-height: 40.3px;
+  --text-h4: 25px;
+  --text-h4--line-height: 32.5px;
+  --text-label: 14px;
+  --text-label--line-height: 21px;
+  --text-h1: 48px;
+  --text-h1--line-height: 57.6px;
+  --text-h2: 39px;
+  --text-h2--line-height: 46.8px;
+  --text-counter: 48px;
+  --text-counter--line-height: 57.6px;
+  --text-hero: 84px;
+  --text-hero--line-height: 84px;
+
+  /* Layout */
+  --container-site: 1280px;
+  --spacing-section: 100px;
+  --spacing-gutter: 20px;
+
+  /* Shadows */
+  --shadow-card: 0 3px 10px 0 rgba(0, 0, 0, 0.1);
+  --shadow-offset: 20px 20px 0 0 #0d6d88;
+
+  /* Breakpoints (Elementor defaults: tablet ≤1024, mobile ≤767) */
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1025px;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-ice font-body text-base text-body antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 { @apply font-heading text-navy; }
+  a { transition: color .3s, background-color .3s, opacity .3s; }
+  a:hover { color: var(--color-accent-dark); } /* kit-19 a:hover */
+}
+
+@layer components {
+  .container-site { @apply mx-auto w-full max-w-site; }
+  .section-x { @apply px-gutter; }
+  .gradient-brand { background-image: linear-gradient(135deg, #1697ba 0%, #0d6d88 100%); }
+
+  /* Elementor text-editor content (service bodies, FAQ answers): restores the browser/Hello-theme defaults Tailwind resets. */
+  .rich-text p { margin: 0 0 14.4px; }
+  .rich-text h1 { margin: 8px 0 16px; font-size: var(--text-h1); line-height: var(--text-h1--line-height); font-weight: 600; }
+  .rich-text h2 { margin: 8px 0 16px; font-size: var(--text-h2); line-height: var(--text-h2--line-height); font-weight: 600; }
+  .rich-text h3 { margin: 8px 0 16px; font-size: var(--text-h3); line-height: var(--text-h3--line-height); font-weight: 600; letter-spacing: -0.5px; }
+  .rich-text h4 { margin: 8px 0 16px; font-size: var(--text-h4); line-height: var(--text-h4--line-height); font-weight: 500; }
+  .rich-text ul { list-style: disc; padding-left: 40px; }
+  .rich-text ol { list-style: decimal; padding-left: 40px; }
+  .rich-text b, .rich-text strong { font-weight: 700; }
+  .rich-text blockquote { margin: 18px 40px; }
+  /* WordPress block defaults used in blog posts (Hello theme + core block-library). */
+  .rich-text blockquote > * { margin: 0; }
+  .rich-text blockquote > * + * { margin-top: 24px; }
+  .rich-text figure { margin: 0 0 18px; overflow-x: auto; }
+  .rich-text table { width: 100%; margin-bottom: 15px; border-collapse: collapse; font-size: 0.9em; }
+  .rich-text table.has-fixed-layout { table-layout: fixed; }
+  .rich-text td, .rich-text th { padding: 0.5em; line-height: 1.5; vertical-align: top; border: 1px solid; }
+  .rich-text thead { border-bottom: 3px solid; }
+  .rich-text thead:first-child tr:first-child td, .rich-text thead:first-child tr:first-child th { border-top-color: rgba(128, 128, 128, 0.5); }
+  .rich-text tbody > tr:nth-child(odd) > td { background-color: rgba(128, 128, 128, 0.07); }
+  .rich-text a { color: inherit; }
+  .rich-text a:hover { color: var(--color-accent-dark); }
+}
+
+/* Responsive type scale (Elementor kit global typography). Tablet: 768–1024px. */
+@media (max-width: 1024px) {
+  :root {
+    --text-base: 17px;          --text-base--line-height: 25.5px;
+    --text-eyebrow: 13px;       --text-eyebrow--line-height: 26px;
+    --text-btn: 13px;           --text-btn--line-height: 19.5px;
+    --text-label: 13px;         --text-label--line-height: 19.5px;
+    --text-h5: 18px;            --text-h5--line-height: 25.2px;
+    --text-h4: 21px;            --text-h4--line-height: 27.3px;
+    --text-h3: 25px;            --text-h3--line-height: 32.5px;
+    --text-h2: 31px;            --text-h2--line-height: 37.2px;
+    --text-h1: 37px;            --text-h1--line-height: 44.4px;
+    --text-counter: 37px;       --text-counter--line-height: 44.4px;
+    --text-hero: 44px;          --text-hero--line-height: 44px;
+  }
+}
+/* Mobile: ≤767px. */
+@media (max-width: 767px) {
+  :root {
+    --text-base: 16px;          --text-base--line-height: 24px;
+    --text-eyebrow: 12px;       --text-eyebrow--line-height: 24px;
+    --text-btn: 12px;           --text-btn--line-height: 18px;
+    --text-label: 12px;         --text-label--line-height: 18px;
+    --text-h5: 16px;            --text-h5--line-height: 22.4px;
+    --text-h4: 20px;            --text-h4--line-height: 26px;
+    --text-h3: 20px;            --text-h3--line-height: 26px;
+    --text-h2: 24px;            --text-h2--line-height: 28.8px;
+    --text-h1: 28px;            --text-h1--line-height: 33.6px;
+    --text-counter: 28px;       --text-counter--line-height: 33.6px;
+    --text-hero: 32px;          --text-hero--line-height: 32px;
+  }
+}

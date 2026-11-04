@@ -1,0 +1,149 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Icon from './Icon.astro';
+import Button from './Button.astro';
+import SocialIcons from './SocialIcons.astro';
+
+interface Props { site: CollectionEntry<'site'>['data']; currentPath: string }
+const { site, currentPath } = Astro.props;
+const isActive = (href: string) => href === currentPath;
+// Desktop dropdowns sit 20px below the item (live margin-top:20px); a ::before bridges the gap so hover isn't lost.
+// "Call (830) 432-7053 for a …" — the phone number is bold on the live site.
+const [topBefore, topAfter] = site.topBarText.split(site.phone.display);
+// Breakpoints follow Elementor: mobile ≤767px, tablet 768–1024px (md), desktop ≥1025px (lg).
+---
+<!-- display:contents so the nav bar can stick to the viewport (live: Elementor sticky "top") -->
+<header class="contents">
+  <!-- Top bar, #1385A4. Desktop 41px; tablet 47px; on mobile the nav bar covers all but a 5px strip (live). -->
+  <div class="section-x relative z-30 bg-primary max-md:-mb-[80px] max-md:h-[85px] max-md:overflow-hidden">
+    <div class="container-site flex items-center justify-between py-[10px] md:min-h-[47px] lg:min-h-[41px] lg:py-[7px]">
+      <a href={site.phone.href} class="flex items-center gap-[9px] text-[12px] leading-[1.5] text-white transition-transform duration-[400ms] hover:scale-105 md:text-[13px] lg:text-[14px]">
+        <Icon name="phone-volume" class="h-[14px] w-[14px] shrink-0" />
+        <span>{topBefore}<b>{site.phone.display}</b>{topAfter}</span>
+      </a>
+      <SocialIcons socials={site.socials} size="sm" />
+    </div>
+  </div>
+
+  <!-- Main nav bar: white, sticky, 1.6px turquoise bottom border -->
+  <div class="section-x sticky top-0 z-40 border-b-[1.6px] border-accent bg-white" data-navbar>
+    <div class="container-site flex items-center py-[10px] max-md:flex-col max-md:gap-5 md:gap-5">
+      <a href="/" class="shrink-0">
+        <img src={site.logo.src} alt={site.logo.alt} width="109" height="90" class="h-[80px] w-[106px] object-contain md:h-[90px] md:w-[102px] lg:w-[109px]" />
+      </a>
+
+      <!-- Desktop menu -->
+      <nav aria-label="Main" class="mr-4 ml-auto hidden lg:block">
+        <ul class="flex items-center gap-[28px]">
+          {site.nav.map((item) => (
+            <li class="group relative">
+              <a
+                href={item.href}
+                class:list={[
+                  'flex items-center py-7 font-heading text-[14px] leading-[21px] font-semibold uppercase tracking-[1px] hover:text-primary',
+                  isActive(item.href) ? 'text-primary' : 'text-navy',
+                ]}
+                aria-haspopup={item.children ? 'true' : undefined}
+              >
+                {item.label}
+                {item.children && <span class="pl-[10px]"><Icon name="caret-down" class="h-[14px] w-[14px]" /></span>}
+              </a>
+              {item.children && (
+                <ul class="invisible absolute top-full left-0 z-40 mt-5 border-4 border-white bg-white whitespace-nowrap opacity-0 shadow-card transition-all duration-300 before:absolute before:inset-x-0 before:-top-6 before:h-6 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+                  {item.children.map((child) => (
+                    <li class="border-b-4 border-white last:border-b-0">
+                      <a href={child.href} class="block border-s-8 border-transparent px-5 py-[13px] font-heading text-[14px] leading-5 font-medium uppercase tracking-[1px] text-navy hover:bg-accent-dark hover:text-white">{child.label}</a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      <!-- Mobile/tablet: hamburger + quote button (mobile: spread across the row; tablet: grouped right) -->
+      <div class="flex items-center max-md:w-full max-md:justify-between md:ml-auto md:gap-[35px] lg:ml-0">
+        <button
+          type="button"
+          class="flex h-[42px] w-[42px] items-center justify-center bg-accent p-[7px] text-white lg:hidden"
+          aria-label="Menu toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          data-menu-toggle
+        >
+          <span data-icon-open><Icon name="menu-bar" class="h-7 w-7" /></span>
+          <span class="hidden" data-icon-close><Icon name="close" class="h-7 w-7" /></span>
+        </button>
+        <Button href={site.quoteCta.href} label={site.quoteCta.label} class="max-md:text-[12px] max-md:leading-[18px] md:max-lg:text-[13px] md:max-lg:leading-[19.5px]" />
+      </div>
+    </div>
+
+    <!-- Mobile/tablet dropdown: full width, 7px (mobile) / 20px (tablet) below the toggle -->
+    <nav id="mobile-menu" aria-label="Mobile" class="absolute inset-x-0 z-[9997] max-h-0 overflow-hidden bg-white shadow-card transition-[max-height] duration-300 lg:hidden" data-menu>
+      <ul class="border-4 border-white">
+        {site.nav.map((item) => (
+          <li class="border-b-4 border-white last:border-b-0" data-menu-item>
+            <a
+              href={item.href}
+              class:list={[
+                'flex items-center px-5 py-[10px] font-heading text-[12px] leading-[18px] font-medium uppercase tracking-[1px] hover:bg-accent-dark hover:text-white md:text-[13px] md:leading-[19.5px]',
+                isActive(item.href) ? 'bg-accent-dark text-white' : 'text-navy',
+                item.children && 'data-[open]:bg-accent-dark data-[open]:text-white',
+              ]}
+              data-submenu-toggle={item.children ? '' : undefined}
+              aria-expanded={item.children ? 'false' : undefined}
+            >
+              {item.label}
+              {item.children && <span class="pl-[10px]"><Icon name="caret-down" class="h-3 w-[8px]" /></span>}
+            </a>
+            {item.children && (
+              <ul class="hidden border-4 border-white" data-submenu>
+                {item.children.map((child) => (
+                  <li class="border-b-4 border-white last:border-b-0">
+                    <a href={child.href} class="block border-s-8 border-transparent px-5 py-[10px] font-heading text-[12px] leading-5 font-medium uppercase tracking-[1px] text-navy hover:bg-accent-dark hover:text-white md:text-[13px]">{child.label}</a>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const bar = document.querySelector<HTMLElement>('[data-navbar]');
+  const toggle = bar?.querySelector<HTMLButtonElement>('[data-menu-toggle]');
+  const menu = bar?.querySelector<HTMLElement>('[data-menu]');
+  if (bar && toggle && menu) {
+    const place = () => {
+      // Live: dropdown margin-top is 7px on mobile, 20px on tablet, measured from the toggle.
+      const gap = window.matchMedia('(min-width: 768px)').matches ? 20 : 7;
+      const t = toggle.getBoundingClientRect();
+      const b = bar.getBoundingClientRect();
+      menu.style.top = `${t.bottom - b.top + gap}px`;
+    };
+    const setOpen = (open: boolean) => {
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.querySelector('[data-icon-open]')?.classList.toggle('hidden', open);
+      toggle.querySelector('[data-icon-close]')?.classList.toggle('hidden', !open);
+      if (open) place();
+      menu.style.maxHeight = open ? `${menu.scrollHeight}px` : '0px';
+    };
+    toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+    // Parent items (Residential/Commercial) expand their submenu instead of navigating, like Elementor's mobile menu.
+    menu.querySelectorAll<HTMLAnchorElement>('[data-submenu-toggle]').forEach((link) => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const sub = link.parentElement!.querySelector<HTMLElement>('[data-submenu]')!;
+        const open = sub.classList.toggle('hidden') === false;
+        link.toggleAttribute('data-open', open);
+        link.setAttribute('aria-expanded', String(open));
+        menu.style.maxHeight = `${menu.scrollHeight}px`;
+      });
+    });
+    window.addEventListener('resize', () => { if (toggle.getAttribute('aria-expanded') === 'true') place(); });
+  }
+</script>

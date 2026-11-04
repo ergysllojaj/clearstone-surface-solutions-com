@@ -1,0 +1,26 @@
+---
+import Icon from './Icon.astro';
+interface Props { items: { icon: string; title: string; text: string; variant: 'brand' | 'light' }[] }
+const { items } = Astro.props;
+---
+<!-- Three icon-box cards pulled 126px up over the hero -->
+<section class="relative z-10 px-[10px] py-[10px]">
+  <div class="container-site grid grid-cols-1 gap-7 p-[10px] md:grid-cols-2 lg:grid-cols-3 max-md:-mt-[80px] tab:-mt-[85px] lg:-mt-[126px]">
+    {items.map((f) => {
+      const brand = f.variant === 'brand';
+      return (
+        <div class:list={['min-h-[257px] p-8 shadow-card md:p-9 tab:p-[34px] lg:min-h-[251px]', brand ? 'gradient-brand' : 'bg-white']}>
+          <div class="flex items-start gap-[15px] max-md:flex-col max-md:items-center max-md:text-center">
+            <span class:list={['flex h-[45px] w-[45px] shrink-0 items-center justify-center rounded-full border-2', brand ? 'border-white text-white' : 'border-accent text-accent']}>
+              <Icon name={f.icon} class="h-[21px] w-[21px]" />
+            </span>
+            <div>
+              <h3 class:list={['mb-[14px] text-h5 font-semibold tracking-[-0.5px]', brand ? 'text-white' : 'text-navy']}>{f.title}</h3>
+              <p class:list={[brand ? 'text-white' : 'text-body']}>{f.text}</p>
+            </div>
+          </div>
+        </div>
+      );
+    })}
+  </div>
+</section>

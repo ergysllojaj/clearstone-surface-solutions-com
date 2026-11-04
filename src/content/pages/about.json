@@ -1,0 +1,86 @@
+{
+  "seo": {
+    "title": "About | Clearstone Surface Solutions",
+    "description": "Meet Clearstone Surface Solutions—a locally owned pressure washing company serving La Vernia and South Texas with honest service, eco-friendly methods, and guaranteed results."
+  },
+  "banner": {
+    "title": "About Clearstone Surface Solutions",
+    "crumb": "About",
+    "background": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/04/Pressure-Washing-La-Vernia-TX.webp"
+  },
+  "aboutIntro": {
+    "eyebrow": "Local Pressure Washing",
+    "title": "Clearstone Surface Solutions",
+    "html": "Clearstone Surface Solutions is a locally owned pressure washing company proudly serving La Vernia and the surrounding South Texas communities. We specialize in professional residential and commercial exterior cleaning services designed to restore beauty, protect surfaces, and improve curb appeal. Our team is committed to delivering dependable service, honest communication, and exceptional results on every project. Using professional-grade equipment and safe, eco-friendly cleaning solutions, we tackle everything from driveways and patios to storefronts and industrial properties. At Clearstone Surface Solutions, we believe quality work and customer satisfaction are the foundation of a business you can trust.",
+    "image": {
+      "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Clearstone-Surface-Solutions.webp",
+      "alt": "Clearstone Surface Solutions team providing professional exterior cleaning services"
+    }
+  },
+  "mission": {
+    "title": "Our Mission",
+    "text": "To glorify God through honest work, exceptional service, and professional exterior cleaning solutions that renew and protect the places people value most. We are committed to serving our customers with integrity, professionalism, and care while delivering dependable results that improve the appearance, value, and longevity of every property we clean.",
+    "icon": "ti-target",
+    "image": {
+      "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Our-Mission.webp",
+      "alt": "Clearstone Surface Solutions mission to deliver honest professional exterior cleaning"
+    }
+  },
+  "vision": {
+    "title": "Our Vision",
+    "text": "To build a family-owned company that creates lasting impact through service, stewardship, and faith by providing meaningful opportunities, strengthening families, and serving the community with excellence. As we continue to grow beyond exterior cleaning into complete surface solutions, we remain grounded in honesty, servant leadership, and a commitment to glorifying Christ through everything we do.",
+    "icon": "eye",
+    "image": {
+      "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/family-owned-company.webp",
+      "alt": "Family owned pressure washing company built on faith and service excellence"
+    }
+  },
+  "values": {
+    "title": "Our C.L.E.A.R. Values",
+    "items": [
+      {
+        "title": "Christ-Centered",
+        "text": "We recognize every opportunity and blessing comes from God, and we strive to honor Christ through integrity, humility, and service."
+      },
+      {
+        "title": "Leadership Through Service",
+        "text": "We lead by serving our customers, community, and team with professionalism, compassion, and a servant’s heart."
+      },
+      {
+        "title": "Excellence in Every Detail",
+        "text": "We are committed to delivering high-quality work, clear communication, and careful attention to every property we service."
+      },
+      {
+        "title": "Accountability",
+        "text": "We do what we say we will do — showing up on time, communicating honestly, and standing behind our work."
+      },
+      {
+        "title": "Respect & Reliability",
+        "text": "We respect people, property, and time by being dependable, transparent, and trustworthy in every interaction."
+      }
+    ]
+  },
+  "ctaBannerFromHome": true,
+  "team": {
+    "eyebrow": "Our Team",
+    "title": "Meet the Experts",
+    "members": [
+      {
+        "name": "Tyler Juarez",
+        "role": "Co-Owner",
+        "image": {
+          "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Tyler-Juarez.jpg",
+          "alt": "Tyler Juarez co-owner of Clearstone Surface Solutions pressure washing company"
+        }
+      },
+      {
+        "name": "Lynsey Juarez",
+        "role": "Co-Owner",
+        "image": {
+          "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Lynsey-Juarez.jpg",
+          "alt": "Lynsey Juarez co-owner of Clearstone Surface Solutions pressure washing company"
+        }
+      }
+    ]
+  }
+}

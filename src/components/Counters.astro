@@ -1,0 +1,38 @@
+---
+interface Props { items: { label: string; value: number; suffix: string }[] }
+const { items } = Astro.props;
+// Elementor counter: column-reverse (number above title); prefix/suffix flex-grow around the number.
+---
+<section class="bg-navy max-md:px-5 tab:px-[17px]">
+  <div class="container-site grid grid-cols-2 p-9 max-md:px-0 max-md:py-[25px] md:grid-cols-4 tab:p-[34px]">
+    {items.map((c) => (
+      <div class="flex flex-col-reverse border-primary/50 not-last:border-r max-md:h-[62px] max-md:justify-center max-md:border-r-0 max-md:odd:border-r max-md:nth-[-n+2]:border-b">
+        <p class="text-center font-heading text-label font-medium uppercase tracking-[1px] text-white">{c.label}</p>
+        <p class="flex font-heading text-counter font-semibold text-white">
+          <span class="grow text-right"></span>
+          <span data-count-to={c.value}>0</span>
+          <span class="grow text-left">{c.suffix}</span>
+        </p>
+      </div>
+    ))}
+  </div>
+</section>
+<script>
+  // Elementor counter: counts up over 2000ms when scrolled into view.
+  const run = (el: HTMLElement) => {
+    const to = Number(el.dataset.countTo);
+    const start = performance.now();
+    const tick = (t: number) => {
+      const p = Math.min((t - start) / 2000, 1);
+      el.textContent = String(Math.round(to * (1 - Math.pow(1 - p, 3))));
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+  const io = new IntersectionObserver((entries) =>
+    entries.forEach((e) => {
+      if (e.isIntersecting) { run(e.target as HTMLElement); io.unobserve(e.target); }
+    }),
+  );
+  document.querySelectorAll<HTMLElement>('[data-count-to]').forEach((el) => io.observe(el));
+</script>

@@ -1,0 +1,92 @@
+---
+import { getEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageBanner from '../components/PageBanner.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import CtaBanner from '../components/CtaBanner.astro';
+import Icon from '../components/Icon.astro';
+
+const page = (await getEntry('pages', 'about'))!.data;
+const home = (await getEntry('pages', 'home'))!.data;
+const { aboutIntro: intro, mission, vision, values, team } = page;
+const iconFor = (name: string) => (name.startsWith('ti-') ? { ti: name } : { svg: name });
+---
+<BaseLayout title={page.seo.title} description={page.seo.description}>
+  <PageBanner {...page.banner!} tabletVariant="about" />
+
+  <!-- Intro: 600 / 600 columns, 80px gap, padding 100 / 120. Mobile: stacked, centered headings. Tablet: full-bleed image, text padded 34px. -->
+  <section class="section-x tab:px-0">
+    <div class="container-site flex flex-col items-start gap-20 pt-section pb-[120px] max-md:gap-10 max-md:pt-[50px] max-md:pb-[100px] tab:gap-0 tab:pt-[17px] tab:pb-[51px] lg:flex-row">
+      <div class="flex w-full flex-col gap-5 tab:p-[34px] lg:flex-1">
+        <h6 class="font-heading text-eyebrow font-medium uppercase tracking-[1px] text-bronze max-md:text-center">{intro!.eyebrow}</h6>
+        <h2 class="text-h2 font-semibold max-md:text-center">{intro!.title}</h2>
+        <div class="rich-text [&>p:last-child]:mb-0" set:html={intro!.html} />
+      </div>
+      <div class="w-full max-md:pr-5 lg:flex-1">
+        <img src={intro!.image.src} alt={intro!.image.alt} loading="lazy" data-fallback class="h-[400px] w-full object-cover shadow-offset max-md:h-[250px]" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission / Vision: two alternating 768 + 512 rows, 50px apart. Mobile/tablet: stacked, full-bleed images. -->
+  <section class="section-x bg-white max-lg:px-0">
+    <div class="container-site flex flex-col gap-[50px] py-section max-md:py-0 tab:py-[51px]">
+      {[mission!, vision!].map((block, i) => {
+        const icon = iconFor(block.icon);
+        const text = (
+          <div class:list={['flex w-full flex-col lg:w-[512px] lg:shrink-0', i === 0 ? 'gap-5 pt-9 pr-[18px] pb-9 pl-[54px] max-md:px-5 max-md:pt-0 max-md:pb-5 tab:p-[34px]' : 'pt-9 pr-[54px] pb-9 pl-[18px] max-md:px-5 max-md:py-0 tab:flex-row tab:pt-[17px] tab:pr-[34px] tab:pb-[34px] tab:pl-[17px]']}>
+            <h2 class="text-h2 font-semibold">{block.title}</h2>
+            <div class="flex items-start gap-[14px] p-[18px] max-md:px-0 tab:w-1/2 tab:p-[17px] tab:shrink-0">
+              <span class="h-7 w-7 shrink-0 text-[28px] leading-7 text-accent">
+                {icon.ti ? <i class={icon.ti} aria-hidden="true"></i> : <Icon name={icon.svg!} class="h-7 w-7" />}
+              </span>
+              <p>{block.text}</p>
+            </div>
+          </div>
+        );
+        const image = (
+          <div class="flex w-full items-center lg:flex-1">
+            <img src={block.image.src} alt={block.image.alt} loading="lazy" data-fallback class="h-[400px] w-full object-cover max-md:h-[250px]" />
+          </div>
+        );
+        return <div class="flex flex-col max-lg:gap-[50px] lg:flex-row lg:items-stretch">{i === 0 ? [image, text] : [text, image]}</div>;
+      })}
+    </div>
+  </section>
+
+  <!-- C.L.E.A.R. values: 5 gradient cards -->
+  <section class="section-x">
+    <div class="container-site flex flex-col gap-5 py-section max-md:py-[50px]">
+      <h2 class="text-center text-h2 font-semibold">{values!.title}</h2>
+      <!-- Live tablet quirk: the grid keeps a -85px top margin and overlaps its heading -->
+      <div class="grid grid-cols-1 gap-7 p-[10px] md:grid-cols-2 tab:-mt-[85px] lg:grid-cols-5">
+        {values!.items.map((v) => (
+          <div class="gradient-brand border-b-2 border-transparent p-9 text-center max-md:p-8 tab:p-[34px] shadow-card transition-colors duration-300 hover:border-sky">
+            <h3 class="mb-[14px] text-h5 font-semibold tracking-[-0.5px] text-white">{v.title}</h3>
+            <p class="text-white">{v.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {page.ctaBannerFromHome && home.ctaBanner && <CtaBanner {...home.ctaBanner} />}
+
+  <!-- Team -->
+  <section class="section-x pt-[90px] pb-[125px] max-md:py-[50px] tab:px-0 tab:pt-[17px] tab:pb-[51px]">
+    <div class="container-site flex flex-col items-center">
+      <SectionHeading eyebrow={team!.eyebrow} title={team!.title} align="center" class="px-9 py-9 max-md:px-0 max-md:pt-0 max-md:pb-[50px] tab:px-[34px] tab:py-[34px]" />
+      <div class="grid w-full max-w-[960px] grid-cols-1 gap-7 p-[10px] max-md:p-0 md:grid-cols-2 tab:max-w-[565px]">
+        {team!.members.map((m) => (
+          <div class="flex flex-col rounded-[7px] bg-ice">
+            <img src={m.image.src} alt={m.image.alt} loading="lazy" data-fallback class="h-[500px] w-full object-cover max-md:h-[350px]" />
+            <div class="relative mx-auto -mt-[50px] w-[410px] max-w-[90%] bg-white p-10 text-center">
+              <h3 class="mb-[2px] text-h5 font-semibold tracking-[-0.5px]">{m.name}</h3>
+              <p class="font-heading text-label font-medium uppercase text-accent">{m.role}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

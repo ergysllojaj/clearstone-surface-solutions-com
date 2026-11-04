@@ -1,0 +1,26 @@
+---
+import { getEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import FeatureCards from '../components/FeatureCards.astro';
+import SplitSection from '../components/SplitSection.astro';
+import ServiceGrid from '../components/ServiceGrid.astro';
+import CtaBanner from '../components/CtaBanner.astro';
+import Counters from '../components/Counters.astro';
+import ProcessSteps from '../components/ProcessSteps.astro';
+import Testimonials from '../components/Testimonials.astro';
+
+const page = (await getEntry('pages', 'home'))!.data;
+---
+<BaseLayout title={page.seo.title} description={page.seo.description}>
+  {page.hero && <Hero {...page.hero} />}
+  {page.features && <FeatureCards items={page.features} />}
+  {page.about && <SplitSection {...page.about} textWidth="calc(74.55% - 345.2px)" imageHeight={400} align="start" />}
+  {page.residential && <ServiceGrid {...page.residential} />}
+  {page.ctaBanner && <CtaBanner {...page.ctaBanner} />}
+  {page.counters && <Counters items={page.counters} />}
+  {page.commercial && <ServiceGrid {...page.commercial} />}
+  {page.process && <ProcessSteps {...page.process} />}
+  {page.whyUs && <SplitSection {...page.whyUs} textWidth="40%" imageHeight={425} bg="white" mobilePad={[50, 70]} mobileGap={80} tabletRow />}
+  {page.testimonials && <Testimonials {...page.testimonials} />}
+</BaseLayout>

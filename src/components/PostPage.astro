@@ -1,0 +1,85 @@
+---
+// Single blog post template (live: Elementor single-post template 612).
+import type { CollectionEntry } from 'astro:content';
+import { getCollection, getEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Button from './Button.astro';
+import Icon from './Icon.astro';
+
+interface Props { entry: CollectionEntry<'posts'> }
+const { data } = Astro.props.entry;
+const site = (await getEntry('site', 'settings'))!.data;
+const latest = (await getCollection('posts')).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+// Live share buttons all link to "#".
+const share = ['facebook', 'x-twitter', 'instagram', 'pinterest-p', 'linkedin-in'];
+---
+<BaseLayout title={data.seo.title} description={data.seo.description}>
+  <!-- Banner: featured image (bottom-aligned) + 75% navy overlay, centered H1, no breadcrumb -->
+  <section class="relative md:-mt-[120px] lg:-mt-[127px] bg-navy bg-cover bg-[50%_100%]" style={`background-image:url('${data.image.src}')`}>
+    <div class="absolute inset-0 bg-navy/75"></div>
+    <div class="section-x relative">
+      <div class="container-site pt-[250px] pb-[175px] text-center">
+        <h1 class="text-h1 font-semibold text-white">{data.title}</h1>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-x">
+    <div class="container-site flex flex-col gap-20 py-section lg:flex-row">
+      <!-- Sidebar: 360px -->
+      <aside class="flex w-full flex-col gap-5 lg:w-[360px] lg:shrink-0">
+        <form action="/" method="get" role="search" class="flex">
+          <label for="post-search" class="sr-only">Search</label>
+          <input id="post-search" type="search" name="s" placeholder="Search..." autocomplete="off" class="h-14 min-w-0 flex-1 border border-mist bg-mist py-4 pr-7 pl-4 text-[14px] text-body outline-none" />
+          <button type="submit" aria-label="Search" class="flex h-14 w-14 shrink-0 items-center justify-center bg-[#2d2d2d] text-white">
+            <Icon name="search" class="h-[21px] w-[21px]" />
+          </button>
+        </form>
+
+        <div class="flex flex-col gap-5 bg-white p-9 shadow-card">
+          <h4 class="text-h4 font-medium tracking-[-0.5px]">Latest Post</h4>
+          <div class="flex flex-col gap-[14px]">
+            {latest.map((p) => (
+              <article class="flex">
+                <a href={`/${p.id}/`} tabindex="-1" class="mr-5 block w-[100.8px] shrink-0">
+                  <span class="block h-[100.8px] overflow-hidden">
+                    <img src={p.data.image.src} alt={p.data.image.alt} loading="lazy" data-fallback class="h-full w-full object-cover" />
+                  </span>
+                </a>
+                <div class="min-w-0">
+                  <a href={`/${p.id}/`} class="block font-['Inter',sans-serif] text-[14px] leading-[21px] text-navy">{p.data.title}</a>
+                  <span class="mb-[13px] block text-[12px] leading-[15.6px] text-[#adadad]">{fmt(p.data.date)}</span>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+
+        <div class="relative flex flex-col gap-5 bg-navy bg-cover bg-center p-9" style={`background-image:url('${site.footer.callBar.background}')`}>
+          <div class="absolute inset-0 bg-navy/70"></div>
+          <h5 class="relative text-center text-h5 font-semibold tracking-[-0.5px] text-white">Pressure Washing Services for Your Home or Business</h5>
+          <Button href={site.footer.callBar.cta.href} label={site.footer.callBar.cta.label} class="relative w-full" />
+        </div>
+      </aside>
+
+      <!-- Content: 840px -->
+      <article class="flex min-w-0 flex-1 flex-col gap-5">
+        <img src={data.image.src} alt={data.image.alt} width="840" height="400" data-fallback class="h-[400px] w-full object-cover shadow-card" />
+        <div class="rich-text" set:html={data.body} />
+        <div class="flex items-center justify-between gap-5 border-y border-primary/50 py-9">
+          <h5 class="text-h5 font-semibold tracking-[-0.5px]">Share it:</h5>
+          <ul class="flex gap-[7px]">
+            {share.map((net) => (
+              <li>
+                <a href="#" target="_blank" aria-label={net} class="flex h-9 w-9 items-center justify-center rounded-[20px] bg-accent-dark text-white transition-transform duration-300 hover:scale-90 hover:text-white">
+                  <Icon name={net} class="h-[18px] w-[18px]" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+</BaseLayout>

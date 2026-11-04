@@ -1,0 +1,15 @@
+---
+// Overview page: banner + the same service grid as the homepage (no heading on the live page).
+import { getEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageBanner from '../components/PageBanner.astro';
+import ServiceGrid from '../components/ServiceGrid.astro';
+
+const page = (await getEntry('pages', 'residential-pressure-washing'))!.data;
+const home = (await getEntry('pages', 'home'))!.data;
+const grid = home[page.gridFromHome ?? 'residential']!;
+---
+<BaseLayout title={page.seo.title} description={page.seo.description}>
+  <PageBanner {...page.banner!} />
+  <ServiceGrid services={grid.services} />
+</BaseLayout>

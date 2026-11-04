@@ -1,0 +1,105 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+const link = z.object({ label: z.string(), href: z.string() });
+const navItem = link.extend({ children: z.array(link).optional() });
+const image = z.object({ src: z.string(), alt: z.string() });
+const heading = z.object({ eyebrow: z.string().optional(), title: z.string(), text: z.string().optional() });
+const pageBanner = z.object({ title: z.string(), crumb: z.string(), background: z.string() });
+const missionBlock = z.object({ title: z.string(), text: z.string(), icon: z.string(), image });
+const service = z.object({ title: z.string(), text: z.string(), href: z.string().optional(), image });
+
+/** Shared site settings: contact, header, navigation, footer. */
+const site = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/site' }),
+  schema: z.object({
+    name: z.string(),
+    url: z.string(),
+    favicon: z.string(),
+    logo: image,
+    phone: z.object({ display: z.string(), href: z.string() }),
+    email: z.string(),
+    address: z.string(),
+    hours: z.string(),
+    topBarText: z.string(),
+    socials: z.array(z.object({ network: z.enum(['facebook', 'instagram', 'linkedin', 'tiktok', 'youtube']), href: z.string() })),
+    nav: z.array(navItem),
+    quoteCta: link,
+    footer: z.object({
+      about: z.string(),
+      callBar: z.object({ title: z.string(), background: z.string(), cta: link }),
+      columns: z.array(z.object({ title: z.string(), href: z.string().optional(), links: z.array(link) })),
+      mapEmbed: z.string(),
+      copyright: z.string(),
+    }),
+  }),
+});
+
+/** Page content. Sections are optional so other pages can reuse the same schema. */
+const pages = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/pages' }),
+  schema: z.object({
+    seo: z.object({ title: z.string(), description: z.string() }),
+    hero: z.object({ eyebrow: z.string(), title: z.string(), tagline: z.string(), text: z.string(), background: z.string(), cta: link }).optional(),
+    features: z.array(z.object({ icon: z.string(), title: z.string(), text: z.string(), variant: z.enum(['brand', 'light']) })).optional(),
+    about: heading.extend({ paragraphs: z.array(z.string()), cta: link.optional(), image }).optional(),
+    residential: heading.extend({ services: z.array(service) }).optional(),
+    ctaBanner: z.object({ title: z.string(), text: z.string(), background: z.string(), cta: link }).optional(),
+    counters: z.array(z.object({ label: z.string(), value: z.number(), suffix: z.string() })).optional(),
+    commercial: heading.extend({ services: z.array(service) }).optional(),
+    process: z.object({ title: z.string(), background: z.string(), steps: z.array(z.object({ title: z.string(), text: z.string(), ribbon: z.string() })), cta: link }).optional(),
+    whyUs: heading.extend({ paragraphs: z.array(z.string()), image }).optional(),
+    testimonials: heading.extend({ reviews: z.array(z.object({ name: z.string(), rating: z.number(), text: z.string() })) }).optional(),
+
+    // Inner pages
+    banner: pageBanner.optional(),
+    gridFromHome: z.enum(['residential', 'commercial']).optional(),
+    aboutIntro: z.object({ eyebrow: z.string(), title: z.string(), html: z.string(), image }).optional(),
+    mission: missionBlock.optional(),
+    vision: missionBlock.optional(),
+    values: z.object({ title: z.string(), items: z.array(z.object({ title: z.string(), text: z.string() })) }).optional(),
+    ctaBannerFromHome: z.boolean().optional(),
+    team: z.object({ eyebrow: z.string(), title: z.string(), members: z.array(z.object({ name: z.string(), role: z.string(), image })) }).optional(),
+    contactCards: z.array(z.object({ icon: z.string(), title: z.string(), text: z.string(), href: z.string() })).optional(),
+    contactSection: z.object({
+      title: z.string(), text: z.string(), mapEmbed: z.string(), mapTitle: z.string(),
+      formTitle: z.string(), formText: z.string(), formEmbed: z.string(), formBackground: z.string(),
+    }).optional(),
+    areas: z.object({ eyebrow: z.string(), title: z.string(), columns: z.array(z.array(z.string())), mapEmbed: z.string() }).optional(),
+    blog: z.object({
+      posts: z.array(z.object({ title: z.string(), href: z.string(), image, badge: z.string(), excerpt: z.string(), readMore: z.string() })),
+    }).optional(),
+  }),
+});
+
+/** One entry per service detail page (/house-washing/, /fleet-washing/, …). Body/FAQ answers are sanitized HTML from the live site. */
+const services = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/services' }),
+  schema: z.object({
+    seo: z.object({ title: z.string(), description: z.string() }),
+    group: z.enum(['residential', 'commercial']),
+    themeTitle: z.string().optional(),
+    banner: pageBanner,
+    title: z.string(),
+    image,
+    body: z.string(),
+    faqTitle: z.string(),
+    faqPadding: z.string(),
+    faqs: z.array(z.object({ q: z.string(), a: z.string() })),
+  }),
+});
+
+/** Single blog posts (/<slug>/). Body is sanitized HTML from the live post content. */
+const posts = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/posts' }),
+  schema: z.object({
+    seo: z.object({ title: z.string(), description: z.string() }),
+    title: z.string(),
+    date: z.coerce.date(),
+    image,
+    body: z.string(),
+  }),
+});
+
+export const collections = { site, pages, services, posts };

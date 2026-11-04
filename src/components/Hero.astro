@@ -1,0 +1,18 @@
+---
+import Button from './Button.astro';
+interface Props { eyebrow: string; title: string; tagline: string; text: string; background: string; cta: { label: string; href: string } }
+const { eyebrow, title, tagline, text, background, cta } = Astro.props;
+---
+<!-- Sits 127px under the white nav bar (live: margin-bottom -126px on the nav container). No side gutter, unlike other sections. -->
+<section class="relative md:-mt-[120px] lg:-mt-[127px] bg-cover bg-center" style={`background-image:url('${background}')`}>
+  <div class="absolute inset-0 bg-navy/75"></div>
+  <div class="relative max-md:px-5">
+    <div class="container-site flex flex-col items-center gap-5 px-[50px] pt-[225px] pb-[200px] text-center max-md:px-0 max-md:pt-[100px] max-md:pb-[150px] tab:pt-[119px] tab:pb-[119px]">
+      <h1 class="bg-white/17 px-5 py-[5px] font-heading text-eyebrow leading-[21px] font-medium max-md:leading-[18px] tab:leading-[19.5px] uppercase tracking-[1px] text-white">{eyebrow}</h1>
+      <h2 class="text-hero font-semibold text-white">{title}</h2>
+      <h4 class="text-h4 font-medium tracking-[-0.5px] text-white">{tagline}</h4>
+      <p class="text-white">{text}</p>
+      <Button href={cta.href} label={cta.label} class="max-md:w-full" />
+    </div>
+  </div>
+</section>

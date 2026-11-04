@@ -1,0 +1,97 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Icon from './Icon.astro';
+import Button from './Button.astro';
+import SocialIcons from './SocialIcons.astro';
+
+interface Props { site: CollectionEntry<'site'>['data'] }
+const { site } = Astro.props;
+const { footer } = site;
+const contact = [
+  { icon: 'map-marker', label: site.address, href: '#' },
+  { icon: 'phone-alt', label: site.phone.display, href: site.phone.href },
+  { icon: 'envelope', label: site.email, href: `mailto:${site.email}` },
+  { icon: 'clock', label: site.hours },
+];
+---
+<footer>
+  <!-- Call bar: 173px box inside a 123px container with -50px margin, so the footer starts 73px below its top -->
+  <div class="section-x relative z-10 -mb-[100px] max-md:px-4 tab:px-[17px]">
+    <div
+      class="container-site flex items-center justify-between bg-cover bg-center p-[50px] tab:p-[34px] max-md:flex-col max-md:justify-center max-md:gap-5"
+      style={`background-image:url('${footer.callBar.background}')`}
+    >
+      <a href={site.phone.href} class="group flex items-start gap-[15px] max-md:flex-col max-md:items-center max-md:gap-[7px] max-md:text-center">
+        <span class="flex h-[73px] w-[73px] items-center justify-center rounded-full border-2 border-accent text-accent max-md:h-[60px] max-md:w-[60px]">
+          <Icon name="headphones" class="h-[35px] w-[35px] max-md:h-7 max-md:w-7" />
+        </span>
+        <span class="flex flex-col">
+          <span class="mb-[7px] font-heading text-h5 max-md:mb-[5px] font-semibold tracking-[-0.5px] text-white">{footer.callBar.title}</span>
+          <span class="font-heading text-h4 font-medium tracking-[-0.5px] text-sky">{site.phone.display}</span>
+        </span>
+      </a>
+      <Button href={footer.callBar.cta.href} label={footer.callBar.cta.label} />
+    </div>
+  </div>
+
+  <div class="section-x bg-mist">
+    <div class="container-site pt-[200px] max-md:pt-[175px]">
+      <div class="grid grid-cols-1 gap-10 md:grid-cols-[30%_repeat(3,minmax(0,1fr))] md:gap-0">
+        <div class="flex flex-col gap-5 md:pr-10">
+          <a href="/"><img src={site.logo.src} alt={site.logo.alt} width="132" height="100" class="h-[100px] w-auto object-contain" loading="lazy" /></a>
+          <a href="/" class="font-heading text-h5 font-semibold tracking-[-0.5px] text-navy">{site.name}</a>
+          <p>{footer.about}</p>
+          <SocialIcons socials={site.socials} />
+        </div>
+
+        {footer.columns.map((col) => (
+          <div class="flex flex-col gap-5">
+            <a href={col.href} class="font-heading text-h5 font-semibold tracking-[-0.5px] text-navy">{col.title}</a>
+            <ul class="flex flex-col gap-[7px]">
+              {col.links.map((l) => (
+                <li>
+                  <a href={l.href} class="flex items-start gap-[9px]">
+                    <Icon name="angle-double-right" class="mt-1 h-[14px] w-[14px] shrink-0 text-primary" />
+                    <span>{l.label}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+
+        <div class="flex flex-col gap-5">
+          <h2 class="text-h5 font-semibold tracking-[-0.5px]">Contact Us</h2>
+          <ul class="flex flex-col gap-[7px]">
+            {contact.map((c) => {
+              const Tag = c.href ? 'a' : 'span';
+              return (
+                <li>
+                  <Tag href={c.href} class="flex items-center gap-[9px]">
+                    <Icon name={c.icon} class="h-[17px] w-[17px] shrink-0 text-primary" />
+                    <span>{c.label}</span>
+                  </Tag>
+                </li>
+              );
+            })}
+          </ul>
+          <!-- Live: 1.6px teal frame; the iframe stays inline, which leaves the small gap under the map -->
+          <div class="border-2 border-primary">
+            <iframe
+              src={footer.mapEmbed}
+              title="Clearstone Surface Solutions on Google Maps"
+              class="inline h-[150px] w-full border-0 align-baseline"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-[75px] border-t border-primary/50 p-5 text-center max-md:mt-10 max-md:p-4 tab:p-[17px]">
+        <p class="font-['Inter',sans-serif] text-[13px] max-lg:text-[12px]">{footer.copyright}</p>
+      </div>
+    </div>
+  </div>
+</footer>

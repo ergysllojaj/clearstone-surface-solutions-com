@@ -1,0 +1,19 @@
+---
+// Root-level detail pages. Services (/house-washing/) and blog posts (/can-pressure-washing-…/) share the
+// URL namespace on the live site, so one dynamic route dispatches to the right template.
+import { getCollection } from 'astro:content';
+import ServicePage from '../components/ServicePage.astro';
+import PostPage from '../components/PostPage.astro';
+
+export async function getStaticPaths() {
+  const services = await getCollection('services');
+  const posts = await getCollection('posts');
+  return [
+    ...services.map((entry) => ({ params: { slug: entry.id }, props: { kind: 'service' as const, entry } })),
+    ...posts.map((entry) => ({ params: { slug: entry.id }, props: { kind: 'post' as const, entry } })),
+  ];
+}
+
+const props = Astro.props;
+---
+{props.kind === 'service' ? <ServicePage entry={props.entry} /> : <PostPage entry={props.entry} />}

@@ -1,0 +1,42 @@
+---
+// Service detail sidebar: the group's service list (live templates 880 / 972) and the "Get in Touch" card (template 883).
+import type { CollectionEntry } from 'astro:content';
+import Button from './Button.astro';
+import Icon from './Icon.astro';
+
+interface Props { site: CollectionEntry<'site'>['data']; group: 'residential' | 'commercial' }
+const { site, group } = Astro.props;
+const parent = site.nav.find((n) => n.href === `/${group}-pressure-washing/`)!;
+---
+<aside class="flex w-full flex-col gap-5 lg:w-[378px] lg:shrink-0">
+  <div class="flex flex-col gap-5 bg-white p-9 shadow-card">
+    <h2 class="text-center text-h4 font-medium tracking-[-0.5px]">
+      <a href={parent.href} class="text-navy">{parent.label}</a>
+    </h2>
+    <ul class="flex flex-col gap-5">
+      {parent.children!.map((c) => (
+        <li>
+          <a href={c.href} class="flex items-center justify-center gap-1 border-[3px] border-primary px-6 py-3 text-center font-heading text-btn font-medium uppercase tracking-[1px] text-navy transition-colors duration-300 hover:bg-primary hover:text-white">
+            <span>{c.label}</span>
+            <Icon name="angle-double-right" class="h-[15px] w-[15px] shrink-0" />
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+
+  <!-- Live: Elementor sticky (top 100px, stays within the sidebar column, desktop only), under the sticky nav -->
+  <div class="relative z-10 flex flex-col gap-5 bg-white bg-cover bg-[0%_50%] p-9 text-center shadow-card lg:sticky lg:top-[100px]" style={`background-image:url('${site.footer.callBar.background}')`}>
+    <div class="absolute inset-0 bg-navy/70"></div>
+    <h4 class="relative text-h4 font-medium tracking-[-0.5px] text-white">Get in Touch</h4>
+    <p class="relative text-white">Restore your property's sparkle with us!</p>
+    <Button href={site.quoteCta.href} label={site.quoteCta.label} class="relative w-full" />
+    <a href={site.phone.href} class="relative mx-auto flex items-start gap-[14px]">
+      <span class="flex h-[60px] w-[60px] shrink-0 items-center justify-center rounded-full border-2 border-accent bg-white text-[28px] text-accent"><i class="ti-headphone" aria-hidden="true"></i></span>
+      <span class="flex flex-col text-left">
+        <span class="text-white">Call Us Today</span>
+        <span class="font-heading text-h5 font-semibold tracking-[-0.5px] text-sky">{site.phone.display}</span>
+      </span>
+    </a>
+  </div>
+</aside>
