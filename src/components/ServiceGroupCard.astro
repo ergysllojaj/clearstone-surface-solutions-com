@@ -1,6 +1,9 @@
 ---
-// Navy card listing one group of services (commercial page + home page tabs).
-// Items link to their page when one exists; partner notes ("with our tree partner") show muted after the label.
+// One group of services, in the site's service-card style (photo on top, navy text box below, see ServiceCard),
+// with the footer/sidebar list pattern (teal double-chevron + text). Used by the home tabs and the commercial page.
+import Icon from './Icon.astro';
+import { responsive } from '../lib/img';
+
 interface Item { label: string; href?: string; note?: string }
 interface Props {
   title: string;
@@ -8,34 +11,40 @@ interface Props {
   summary?: string;
   items: Item[];
   more?: { label: string; href: string };
-  /** List columns from tablet up (phone is always one column). */
-  columns?: 1 | 2 | 3;
+  image?: { src: string; alt: string };
   headingLevel?: 2 | 3;
   id?: string;
   class?: string;
 }
-const { title, href, summary, items, more, columns = 1, headingLevel = 3, id, class: className } = Astro.props;
+const { title, href, summary, items, more, image, headingLevel = 3, id, class: className } = Astro.props;
 const H = `h${headingLevel}`;
-const cols = { 1: '', 2: 'md:columns-2', 3: 'md:columns-2 lg:columns-3' }[columns];
 ---
-<article id={id} class:list={['flex scroll-mt-[140px] flex-col bg-navy p-9 text-white shadow-card max-md:p-7 tab:p-[34px]', className]}>
-  <H class="mb-[10px] text-h4 font-medium tracking-[-0.5px] text-white">
-    {href ? <a href={href} class="text-white underline-offset-4 hover:text-white hover:underline">{title}</a> : title}
-  </H>
-  {summary && <p class="mb-5 text-[#c9dbe3]">{summary}</p>}
-  <ul class:list={['mb-6 gap-x-8', cols]}>
-    {items.map((item) => (
-      <li class="relative break-inside-avoid py-[5px] pl-[20px] leading-[1.4] before:absolute before:top-[13px] before:left-0 before:h-[7px] before:w-[7px] before:rotate-45 before:bg-[#c3895b]">
-        {item.href
-          ? <a href={item.href} class="text-white underline decoration-white/40 underline-offset-[3px] hover:text-sky hover:decoration-sky">{item.label}</a>
-          : <span>{item.label}</span>}
-        {item.note && <span class="text-[15px] text-[#9fc0ce]"> ({item.note})</span>}
-      </li>
-    ))}
-  </ul>
-  {more && (
-    <a href={more.href} class="mt-auto inline-flex items-center gap-2 font-heading text-btn font-medium uppercase tracking-[1px] text-sky hover:text-white">
-      {more.label} <span aria-hidden="true">&rsaquo;</span>
+<article id={id} class:list={['flex scroll-mt-[140px] flex-col bg-navy shadow-card', className]}>
+  {image && (
+    <a href={href ?? more?.href} tabindex="-1" aria-hidden="true" class="block h-[225px] shrink-0 overflow-hidden max-md:h-[200px]">
+      <img {...responsive(image.src, '(min-width: 1025px) 410px, (min-width: 768px) 50vw, 100vw')} alt={image.alt} loading="lazy" data-fallback width="410" height="225" class="h-full w-full object-cover opacity-90 transition-transform duration-500 hover:scale-105" />
     </a>
   )}
+  <div class="flex flex-1 flex-col px-9 pt-[26px] pb-9 text-white max-md:px-7 max-md:pb-7 tab:px-[34px]">
+    <H class="mb-[7px] text-h5 font-semibold tracking-[-0.5px] text-white">
+      {href ? <a href={href} class="text-white hover:text-sky">{title}</a> : title}
+    </H>
+    {summary && <p class="mb-4 text-[#c9dbe3]">{summary}</p>}
+    <ul class="mb-6 flex flex-col gap-[7px] border-t border-white/15 pt-4">
+      {items.map((item) => (
+        <li class="flex items-start gap-[9px]">
+          <Icon name="angle-double-right" class="mt-[5px] h-[14px] w-[14px] shrink-0 text-sky" />
+          <span>
+            {item.href ? <a href={item.href} class="text-white hover:text-sky">{item.label}</a> : <span class="text-white">{item.label}</span>}
+            {item.note && <span class="text-[15px] text-[#9fc0ce]"> ({item.note})</span>}
+          </span>
+        </li>
+      ))}
+    </ul>
+    {more && (
+      <a href={more.href} class="mt-auto inline-flex items-center gap-2 font-heading text-btn font-medium uppercase tracking-[1px] text-sky hover:text-white">
+        {more.label}<Icon name="angle-right" class="h-3 w-3" />
+      </a>
+    )}
+  </div>
 </article>

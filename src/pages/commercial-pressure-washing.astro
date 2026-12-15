@@ -1,14 +1,17 @@
 ---
-// Commercial services page (owner's structure, Dec 2026): property maintenance, cleaning and restoration.
+// Commercial services page (owner's structure, Dec 2026), built from the site's existing patterns:
+// standard page banner → intro with offset-shadow photo → navy credential band (counter style) → Property Care Program
+// → service-group cards → industry cards (feature-card style, Themify icons) → certifications & contracting → why → FAQ.
 // Address kept as /commercial-pressure-washing/ so existing rankings and links carry over.
 import { getEntry } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import PageBanner from '../components/PageBanner.astro';
 import Icon from '../components/Icon.astro';
 import Button from '../components/Button.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import ServiceGroupCard from '../components/ServiceGroupCard.astro';
 import FaqAccordion from '../components/FaqAccordion.astro';
-import TrustStrip from '../components/TrustStrip.astro';
+import { responsive } from '../lib/img';
 
 const page = (await getEntry('pages', 'commercial-pressure-washing'))!.data;
 const site = (await getEntry('site', 'settings'))!.data;
@@ -31,151 +34,162 @@ const schema = [
   },
 ];
 const faqs = c.faqs.map((f) => ({ q: f.q, a: `<p>${f.a}</p>` }));
+// Themify icons (already loaded site-wide, as on the live site) for the industry and "why" cards.
+const industryIcons = ['ti-home', 'ti-flag-alt', 'ti-blackboard', 'ti-heart', 'ti-key', 'ti-flag', 'ti-shopping-cart', 'ti-truck'];
+const whyIcons = { shield: 'ti-shield', cross: 'ti-heart', clock: 'ti-headphone-alt' } as const;
+const [infoRows, naics] = [c.government.info.rows, c.government.info.naics];
 ---
 <BaseLayout title={page.seo.title} description={page.seo.description} preloadImage={banner.background} schema={schema}>
-  <!-- Hero: photo + navy overlay, left-aligned (same overlap under the header as the other banners) -->
-  <section class="relative bg-cover bg-center md:-mt-[120px] lg:-mt-[127px]" style={`background-image:url('${banner.background}')`}>
-    <div class="absolute inset-0 bg-linear-to-r from-navy/95 via-navy/85 to-navy/55"></div>
-    <div class="section-x relative">
-      <div class="container-site pt-[230px] pb-[120px] max-md:py-[60px] tab:pt-[190px] tab:pb-[85px]">
-        <div class="flex max-w-[780px] flex-col items-start gap-5">
-          <nav aria-label="Breadcrumb">
-            <ol class="flex items-center gap-4 rounded-[7px] bg-linear-to-r from-white/17 to-white/0 px-5 py-[7px] font-['Inter',sans-serif] text-label text-white">
-              <li><a href="/" class="text-white hover:text-white">Home</a></li>
-              <li class="flex items-center gap-[9px]" aria-current="page">
-                <Icon name="angle-right" class="h-[14px] w-[14px] text-sky" />
-                <span>{banner.crumb}</span>
-              </li>
-            </ol>
-          </nav>
-          <p class="font-heading text-h5 font-semibold text-[#d9a77e]">{c.tag}</p>
-          <h1 class="text-h1 font-semibold text-white">{banner.title}</h1>
-          <p class="max-w-[62ch] text-white/90">{c.lede}</p>
-          <div class="flex flex-wrap gap-4 max-md:w-full">
+  <PageBanner {...banner} />
+
+  <!-- Intro: copy + photo with the site's 20px offset teal shadow (same pattern as "Who We Are") -->
+  <section class="section-x">
+    <div class="container-site flex flex-col items-center gap-20 py-section max-md:gap-10 max-md:py-[50px] tab:gap-10 lg:flex-row">
+      <div class="w-full lg:w-[48%] lg:shrink-0">
+        <SectionHeading eyebrow={c.intro.eyebrow} title={c.intro.title}>
+          <p>{c.lede}</p>
+          <div class="flex flex-wrap gap-4 max-md:flex-col">
             <Button href={c.ctas[0].href} label={c.ctas[0].label} class="max-md:w-full" />
-            <a href={c.ctas[1].href} class="inline-block border-2 border-white px-6 py-[10px] text-center font-heading text-btn font-medium uppercase tracking-[1px] text-white transition-colors duration-300 hover:bg-white hover:text-navy max-md:w-full">{c.ctas[1].label}</a>
+            <a href={c.ctas[1].href} class="inline-block border-[3px] border-primary px-6 py-[9px] text-center font-heading text-btn font-medium uppercase tracking-[1px] text-navy transition-colors duration-300 hover:bg-primary hover:text-white max-md:w-full">{c.ctas[1].label}</a>
           </div>
-        </div>
+        </SectionHeading>
+      </div>
+      <div class="w-full min-w-0 flex-1 pr-5 pb-5">
+        <img {...responsive(c.intro.image.src, '(min-width: 1025px) 50vw, 100vw')} alt={c.intro.image.alt} width="620" height="420" data-fallback class="h-[420px] w-full object-cover shadow-offset max-md:h-[250px]" />
       </div>
     </div>
   </section>
 
-  <TrustStrip items={site.trust} />
+  <!-- Credentials band: same navy strip and dividers as the home page counters -->
+  <section class="bg-navy max-md:px-5 tab:px-[17px]" aria-label="Certifications at a glance">
+    <ul class="container-site grid grid-cols-2 p-9 max-md:px-0 max-md:py-[25px] md:grid-cols-5 tab:p-[34px]">
+      {c.credentials.map((cr, i) => (
+        <li class:list={['flex flex-col items-center justify-center gap-1 border-primary/50 px-3 text-center md:not-last:border-r max-md:py-3', i === c.credentials.length - 1 && 'max-md:col-span-2', i % 2 === 0 && i !== c.credentials.length - 1 && 'max-md:border-r', i < 4 && 'max-md:border-b']}>
+          <span class="font-heading text-h4 font-semibold text-white">{cr.title}</span>
+          <span class="font-heading text-label font-medium uppercase tracking-[1px] text-sky">{cr.text}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
 
   <!-- Property Care Program -->
-  <section id="property-care-program" class="section-x scroll-mt-[140px]">
-    <div class="container-site grid items-center gap-16 py-section max-md:gap-10 max-md:py-[50px] lg:grid-cols-[1.1fr_0.9fr]">
+  <section id="property-care-program" class="section-x scroll-mt-[140px] bg-white">
+    <div class="container-site grid items-center gap-20 py-section max-md:gap-10 max-md:py-[50px] tab:gap-12 lg:grid-cols-2">
       <SectionHeading eyebrow={c.pcp.eyebrow} title={c.pcp.title}>
-        <p class="font-heading text-h3 font-semibold text-navy max-md:text-center">{c.pcp.big}</p>
         <p class="font-semibold text-navy">{c.pcp.strong}</p>
         <p>{c.pcp.text}</p>
-        <ul class="flex flex-col">
+        <ul class="flex flex-col gap-[7px]">
           {c.pcp.ticks.map((t) => (
-            <li class="relative border-b border-primary/25 py-[10px] pl-8 before:absolute before:top-[17px] before:left-1 before:h-[7px] before:w-3 before:-rotate-45 before:border-b-[3px] before:border-l-[3px] before:border-primary">{t}</li>
+            <li class="flex items-start gap-[9px]"><Icon name="angle-double-right" class="mt-[5px] h-[14px] w-[14px] shrink-0 text-primary" />{t}</li>
           ))}
         </ul>
         <div><Button href={c.pcp.cta.href} label={c.pcp.cta.label} class="max-md:w-full" /></div>
       </SectionHeading>
-      <aside class="bg-navy p-9 text-white shadow-offset max-md:p-7" aria-label="Separate vendors compared with Clearstone">
-        <h3 class="mb-5 text-h4 font-medium tracking-[-0.5px] text-white">{c.pcp.compare.title}</h3>
-        <div class="grid gap-4 sm:grid-cols-2">
-          <div class="bg-white/6 p-5">
-            <p class="mb-2 font-heading text-[15px] font-semibold uppercase tracking-[1px] text-[#9fc0ce]">Before</p>
-            <p class="text-[#d6e4ea]">{c.pcp.compare.before}</p>
+      <div class="flex flex-col gap-7">
+        <h3 class="text-h3 font-semibold tracking-[-0.5px] max-md:text-center">{c.pcp.big}</h3>
+        <!-- Before / after in the feature-card style (white card, then brand-gradient card) -->
+        <div class="flex items-start gap-[15px] bg-white p-9 shadow-card max-md:p-8">
+          <span class="flex h-[45px] w-[45px] shrink-0 items-center justify-center rounded-full border-2 border-accent text-[20px] text-accent"><i class="ti-layers-alt" aria-hidden="true"></i></span>
+          <div>
+            <p class="mb-[7px] font-heading text-h5 font-semibold tracking-[-0.5px] text-navy">Before</p>
+            <p>{c.pcp.compare.before}</p>
           </div>
-          <div class="bg-accent-dark p-5">
-            <p class="mb-2 font-heading text-[15px] font-semibold uppercase tracking-[1px] text-white">With Clearstone</p>
+        </div>
+        <div class="gradient-brand flex items-start gap-[15px] p-9 text-white shadow-card max-md:p-8">
+          <span class="flex h-[45px] w-[45px] shrink-0 items-center justify-center rounded-full border-2 border-white text-[20px]"><i class="ti-check-box" aria-hidden="true"></i></span>
+          <div>
+            <p class="mb-[7px] font-heading text-h5 font-semibold tracking-[-0.5px] text-white">With Clearstone</p>
             <p class="text-white">{c.pcp.compare.after}</p>
           </div>
         </div>
-      </aside>
+      </div>
     </div>
   </section>
 
-  <!-- Grouped services -->
-  <section id="services" class="section-x scroll-mt-[140px] bg-white">
-    <div class="container-site flex flex-col gap-10 py-section max-md:py-[50px]">
-      <SectionHeading eyebrow={c.services.eyebrow} title={c.services.title} text={c.services.text} class="max-w-[780px]" />
-      <div class="grid gap-7 lg:grid-cols-2">
-        {c.services.groups.map((g) => (
-          <ServiceGroupCard {...g} columns={g.wide ? 3 : 2} class={g.wide ? 'lg:col-span-2' : ''} />
+  <!-- Grouped services: photo + navy cards, like the service grid -->
+  <section id="services" class="section-x scroll-mt-[140px]">
+    <div class="container-site flex flex-col gap-[45px] py-section max-md:py-[50px]">
+      <SectionHeading eyebrow={c.services.eyebrow} title={c.services.title} text={c.services.text} align="center" class="mx-auto max-w-[760px]" />
+      <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
+        {c.services.groups.map((g, i) => (
+          <ServiceGroupCard {...g} class={i === 2 ? 'md:max-lg:col-span-2 md:max-lg:mx-auto md:max-lg:w-1/2' : ''} />
         ))}
       </div>
-      <p class="text-[15px]">{c.services.note}</p>
+      <p class="mx-auto max-w-[760px] text-center text-[15px]">{c.services.note}</p>
     </div>
   </section>
 
-  <!-- Who we serve -->
-  <section id="industries" class="section-x scroll-mt-[140px]">
-    <div class="container-site flex flex-col gap-10 py-section max-md:py-[50px]">
+  <!-- Who we serve: feature-card style tiles with icon circles -->
+  <section id="industries" class="section-x scroll-mt-[140px] bg-white">
+    <div class="container-site flex flex-col gap-[45px] py-section max-md:py-[50px]">
       <SectionHeading eyebrow={c.industries.eyebrow} title={c.industries.title} text={c.industries.text} align="center" class="mx-auto max-w-[700px]" />
-      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {c.industries.tiles.map((t) => (
-          <div class="border-t-[3px] border-primary bg-white p-6 shadow-card">
-            <h3 class="mb-2 text-h5 font-semibold tracking-[-0.5px]">{t.title}</h3>
-            <p class="text-[16px] leading-[1.5]">{t.text}</p>
+      <div class="grid gap-7 sm:grid-cols-2 lg:grid-cols-4">
+        {c.industries.tiles.map((t, i) => (
+          <div class="flex flex-col items-start gap-[15px] bg-white p-8 shadow-card max-sm:items-center max-sm:text-center">
+            <span class="flex h-[45px] w-[45px] shrink-0 items-center justify-center rounded-full border-2 border-accent text-[20px] text-accent"><i class={industryIcons[i]} aria-hidden="true"></i></span>
+            <h3 class="text-h5 font-semibold tracking-[-0.5px]">{t.title}</h3>
+            <p>{t.text}</p>
           </div>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- Government and institutional contracting -->
-  <section id="government-contracting" class="section-x scroll-mt-[140px] bg-white">
-    <div class="container-site grid gap-16 py-section max-md:gap-10 max-md:py-[50px] lg:grid-cols-2">
-      <SectionHeading eyebrow={c.government.eyebrow} title={c.government.title} text={c.government.text}>
-        <ul class="grid grid-cols-2 gap-4 sm:grid-cols-4" aria-label="Certification logos">
-          {c.government.logos.map((l) => (
-            <li class="flex flex-col items-center gap-2 text-center">
-              <img src={l.src} alt={l.alt} width="120" height="120" loading="lazy" class="h-[96px] w-[96px] object-contain" />
-              <span class="font-heading text-[13px] font-medium leading-tight text-navy">{l.label}</span>
-            </li>
-          ))}
-        </ul>
-        <div class="grid gap-4 sm:grid-cols-2">
-          {c.government.badges.map((b) => (
-            <div class="border-2 border-mist bg-ice px-4 py-3">
-              <p class="font-heading font-semibold text-navy">{b.title}</p>
-              <p class="text-[15px]">{b.text}</p>
-            </div>
-          ))}
+  <!-- Certifications and contracting -->
+  <section id="government-contracting" class="section-x scroll-mt-[140px]">
+    <div class="container-site flex flex-col gap-[45px] py-section max-md:py-[50px]">
+      <SectionHeading eyebrow={c.government.eyebrow} title={c.government.title} text={c.government.text} align="center" class="mx-auto max-w-[820px]" />
+      <ul class="grid grid-cols-4 gap-5 md:grid-cols-8" aria-label="Certification logos">
+        {c.government.logos.map((l) => (
+          <li class="flex flex-col items-center gap-3 bg-white px-2 py-5 text-center shadow-card">
+            <img src={l.src} alt={l.alt} width="90" height="90" loading="lazy" class="h-[78px] w-[78px] object-contain max-md:h-[56px] max-md:w-[56px]" />
+            <span class="font-heading text-[13px] leading-tight font-medium text-navy max-md:text-[11px]">{l.label}</span>
+          </li>
+        ))}
+      </ul>
+      <div class="grid gap-10 lg:grid-cols-2">
+        <div class="flex flex-col gap-5 bg-white p-9 shadow-card max-md:p-7">
+          <h3 class="text-h4 font-medium tracking-[-0.5px]">{c.government.info.title}</h3>
+          <dl class="flex flex-col">
+            {infoRows.map(([k, v]) => (
+              <div class="grid grid-cols-[150px_minmax(0,1fr)] gap-4 border-b border-mist py-3 last:border-b-0 max-sm:grid-cols-1 max-sm:gap-0">
+                <dt class="font-heading text-[14px] font-semibold uppercase tracking-[1px] text-primary">{k}</dt>
+                <dd class="text-navy">{v}</dd>
+              </div>
+            ))}
+            {c.government.badges.map((b) => (
+              <div class="grid grid-cols-[150px_minmax(0,1fr)] gap-4 border-t border-mist py-3 max-sm:grid-cols-1 max-sm:gap-0">
+                <dt class="font-heading text-[14px] font-semibold uppercase tracking-[1px] text-primary">{b.title}</dt>
+                <dd class="text-navy">{b.text}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
-        <div><Button href={c.government.cta.href} label={c.government.cta.label} class="max-md:w-full" /></div>
-      </SectionHeading>
-      <aside class="self-start bg-navy p-9 text-white max-md:p-7" aria-label="Contracting information">
-        <h3 class="mb-5 text-h4 font-medium tracking-[-0.5px] text-white">{c.government.info.title}</h3>
-        <dl class="mb-6 grid grid-cols-[auto_minmax(0,1fr)] gap-x-5 gap-y-3 max-sm:grid-cols-1 max-sm:gap-y-1">
-          {c.government.info.rows.map(([k, v]) => (
-            <>
-              <dt class="font-heading text-[14px] font-semibold leading-[1.6] text-[#9fc0ce] max-sm:mt-2">{k}</dt>
-              <dd class="text-white">{v}</dd>
-            </>
-          ))}
-        </dl>
-        <h4 class="mb-3 font-heading text-[14px] font-semibold uppercase tracking-[1px] text-[#9fc0ce]">NAICS codes</h4>
-        <ul class="grid gap-x-6 gap-y-1 text-[15px] sm:grid-cols-2">
-          {c.government.info.naics.map(([code, label]) => (
-            <li><span class="font-heading font-semibold text-[#d9a77e]">{code}</span> {label}</li>
-          ))}
-        </ul>
-      </aside>
+        <div class="flex flex-col gap-5 bg-navy p-9 text-white shadow-card max-md:p-7">
+          <h3 class="text-h4 font-medium tracking-[-0.5px] text-white">NAICS Codes</h3>
+          <ul class="grid gap-x-8 gap-y-[7px] sm:grid-cols-2">
+            {naics.map(([code, label]) => (
+              <li class="grid grid-cols-[64px_minmax(0,1fr)] items-start gap-2"><span class="font-heading font-semibold text-sky">{code}</span><span class="text-white">{label}</span></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <div class="text-center"><Button href={c.government.cta.href} label={c.government.cta.label} class="max-md:w-full" /></div>
     </div>
   </section>
 
-  <!-- Why Clearstone -->
-  <section id="why-clearstone" class="section-x scroll-mt-[140px]">
-    <div class="container-site flex flex-col gap-10 py-section max-md:py-[50px]">
-      <SectionHeading title={c.why.title} align="center" />
-      <div class="grid gap-8 md:grid-cols-3">
-        {c.why.items.map((w) => (
-          <div class="flex flex-col gap-3 bg-white p-8 shadow-card">
-            <h3 class="flex items-center gap-3 text-h5 font-semibold tracking-[-0.5px]">
-              {w.icon === 'shield' && <svg width="32" height="32" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 2 26 6v8c0 7-5 12-11 14C9 26 4 21 4 14V6z" fill="#1385a4"/><path d="m10 15 4 4 7-8" stroke="#fff" stroke-width="2.6" fill="none"/></svg>}
-              {w.icon === 'cross' && <svg width="32" height="32" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="3" width="24" height="24" fill="#1385a4"/><path d="M15 8v14M8 15h14" stroke="#fff" stroke-width="3"/></svg>}
-              {w.icon === 'clock' && <svg width="32" height="32" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="#9d6a3f"/><path d="M15 8v8l5 3" stroke="#fff" stroke-width="2.6" fill="none"/></svg>}
-              {w.title}
-            </h3>
-            <p>{w.text}</p>
+  <!-- Why Clearstone: feature-card style -->
+  <section id="why-clearstone" class="section-x scroll-mt-[140px] bg-white">
+    <div class="container-site flex flex-col gap-[45px] py-section max-md:py-[50px]">
+      <SectionHeading eyebrow="Why Clearstone" title={c.why.title} align="center" />
+      <div class="grid gap-7 md:grid-cols-3">
+        {c.why.items.map((w, i) => (
+          <div class:list={['flex items-start gap-[15px] p-9 shadow-card max-md:flex-col max-md:items-center max-md:p-8 max-md:text-center', i === 1 ? 'gradient-brand text-white' : 'bg-white']}>
+            <span class:list={['flex h-[45px] w-[45px] shrink-0 items-center justify-center rounded-full border-2 text-[20px]', i === 1 ? 'border-white text-white' : 'border-accent text-accent']}><i class={whyIcons[w.icon]} aria-hidden="true"></i></span>
+            <div>
+              <h3 class:list={['mb-[14px] text-h5 font-semibold tracking-[-0.5px]', i === 1 ? 'text-white' : 'text-navy']}>{w.title}</h3>
+              <p class:list={[i === 1 && 'text-white']}>{w.text}</p>
+            </div>
           </div>
         ))}
       </div>
@@ -183,9 +197,9 @@ const faqs = c.faqs.map((f) => ({ q: f.q, a: `<p>${f.a}</p>` }));
   </section>
 
   <!-- FAQ -->
-  <section id="faq" class="section-x scroll-mt-[140px] bg-white">
-    <div class="container-site flex max-w-[900px] flex-col gap-8 py-section max-md:py-[50px]">
-      <SectionHeading title={c.faqTitle} align="center" />
+  <section id="faq" class="section-x scroll-mt-[140px]">
+    <div class="container-site flex max-w-[900px] flex-col gap-[45px] py-section max-md:py-[50px]">
+      <SectionHeading eyebrow="FAQ" title={c.faqTitle} align="center" />
       <FaqAccordion items={faqs} />
     </div>
   </section>

@@ -1,6 +1,12 @@
 ---
-interface Props { items: { label: string; value: number; suffix: string }[] }
-const { items } = Astro.props;
+import Icon from './Icon.astro';
+interface Props {
+  items: { label: string; value: number; suffix: string }[];
+  /** Optional second row of certification claims, under a divider (home page). */
+  trust?: string[];
+  trustLink?: { label: string; href: string };
+}
+const { items, trust, trustLink } = Astro.props;
 // Elementor counter: column-reverse (number above title); prefix/suffix flex-grow around the number.
 ---
 <section class="bg-navy max-md:px-5 tab:px-[17px]">
@@ -16,6 +22,16 @@ const { items } = Astro.props;
       </div>
     ))}
   </div>
+  {trust && (
+    <div class="container-site border-t border-primary/50 px-9 py-5 max-md:px-0 tab:px-[34px]" aria-label="Certifications">
+      <ul class="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 font-heading text-label font-medium uppercase tracking-[1px] text-white">
+        {trust.map((t) => (
+          <li class="flex items-center gap-[9px]"><Icon name="angle-double-right" class="h-3 w-3 text-sky" />{t}</li>
+        ))}
+        {trustLink && <li><a href={trustLink.href} class="text-sky underline-offset-4 hover:text-white hover:underline">{trustLink.label}</a></li>}
+      </ul>
+    </div>
+  )}
 </section>
 <script>
   // Elementor counter: counts up over 2000ms when scrolled into view.

@@ -11,7 +11,7 @@ const missionBlock = z.object({ title: z.string(), text: z.string(), icon: z.str
 const service = z.object({ title: z.string(), text: z.string(), href: z.string().optional(), image });
 /** A service line in a grouped list: optional link and a partner note such as "with our tree partner". */
 const serviceItem = z.object({ label: z.string(), href: z.string().optional(), note: z.string().optional() });
-const serviceGroup = z.object({ id: z.string().optional(), title: z.string(), href: z.string().optional(), summary: z.string().optional(), items: z.array(serviceItem), more: link.optional(), wide: z.boolean().optional() });
+const serviceGroup = z.object({ id: z.string().optional(), title: z.string(), href: z.string().optional(), summary: z.string().optional(), items: z.array(serviceItem), more: link.optional(), wide: z.boolean().optional(), image: image.optional(), icon: z.string().optional() });
 
 /** Shared site settings: contact, header, navigation, footer. */
 const site = defineCollection({
@@ -20,7 +20,7 @@ const site = defineCollection({
     name: z.string(),
     legalName: z.string(),
     tagline: z.string(),
-    /** Short certification/trust claims shown in the TrustStrip (home + commercial). */
+    /** Short certification claims shown under the home page counters. */
     trust: z.array(z.string()),
     url: z.string(),
     favicon: z.string(),
@@ -74,6 +74,8 @@ const pages = defineCollection({
     /** Commercial services page (/commercial-pressure-washing/). */
     commercialPage: z.object({
       tag: z.string(), lede: z.string(), ctas: z.array(link),
+      intro: z.object({ eyebrow: z.string(), title: z.string(), image }),
+      credentials: z.array(z.object({ title: z.string(), text: z.string() })),
       pcp: z.object({ eyebrow: z.string(), title: z.string(), big: z.string(), strong: z.string(), text: z.string(), ticks: z.array(z.string()), cta: link, compare: z.object({ title: z.string(), before: z.string(), after: z.string() }) }),
       services: heading.extend({ groups: z.array(serviceGroup), note: z.string() }),
       industries: heading.extend({ tiles: z.array(z.object({ title: z.string(), text: z.string() })) }),

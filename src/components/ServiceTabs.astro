@@ -5,32 +5,34 @@ import SectionHeading from './SectionHeading.astro';
 import ServiceGroupCard from './ServiceGroupCard.astro';
 import Button from './Button.astro';
 
-interface Group { title: string; href?: string; summary?: string; items: { label: string; href?: string; note?: string }[] }
+interface Group { title: string; href?: string; summary?: string; image?: { src: string; alt: string }; items: { label: string; href?: string; note?: string }[] }
 interface Props {
   eyebrow?: string; title: string; text?: string;
   tabs: { id: string; label: string; groups: Group[]; cta?: { label: string; href: string } }[];
 }
 const { eyebrow, title, text, tabs } = Astro.props;
 ---
-<section class="section-x bg-white" data-service-tabs>
+<section id="services" class="section-x scroll-mt-[120px] bg-white" data-service-tabs>
   <div class="container-site flex flex-col gap-10 py-section max-md:gap-8 max-md:py-[50px]">
     <SectionHeading eyebrow={eyebrow} title={title} text={text} align="center" class="mx-auto max-w-[760px]" />
     <div>
-      <div role="tablist" aria-label="Service type" class="flex border-b-[3px] border-primary">
+      <!-- Tabs styled like the service-page sidebar buttons (3px teal border, uppercase Poppins) -->
+      <div role="tablist" aria-label="Service type" class="flex justify-center gap-4 max-md:gap-3">
         {tabs.map((t, i) => (
           <button
             type="button" role="tab" id={`tab-${t.id}`} aria-controls={`panel-${t.id}`}
             aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}
-            class="min-h-[52px] cursor-pointer px-8 font-heading text-h5 font-semibold text-navy transition-colors duration-300 hover:bg-ice aria-selected:bg-primary aria-selected:text-white max-md:flex-1 max-md:px-3"
+            class="min-h-[50px] min-w-[200px] cursor-pointer border-[3px] border-primary bg-white px-8 font-heading text-btn font-medium uppercase tracking-[1px] text-navy transition-colors duration-300 hover:bg-primary hover:text-white aria-selected:bg-primary aria-selected:text-white max-md:min-w-0 max-md:flex-1 max-md:px-3"
           >{t.label}</button>
         ))}
       </div>
       {tabs.map((t, i) => (
-        <div role="tabpanel" id={`panel-${t.id}`} aria-labelledby={`tab-${t.id}`} tabindex="0" hidden={i !== 0} class="pt-8 focus-visible:outline-offset-8">
-          <div class="grid gap-7 md:grid-cols-2 lg:grid-cols-3">
-            {t.groups.map((g) => <ServiceGroupCard {...g} />)}
+        <div role="tabpanel" id={`panel-${t.id}`} aria-labelledby={`tab-${t.id}`} tabindex="0" hidden={i !== 0} class="pt-10 focus-visible:outline-offset-8">
+          <!-- 6-column grid: each card spans 2, so a 5-card set centres its second row -->
+          <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-6">
+            {t.groups.map((g, gi) => <ServiceGroupCard {...g} class:list={['lg:col-span-2', t.groups.length === 5 && gi === 3 && 'lg:col-start-2', t.groups.length % 2 === 1 && gi === t.groups.length - 1 && 'md:max-lg:col-span-2 md:max-lg:mx-auto md:max-lg:w-1/2']} />)}
           </div>
-          {t.cta && <div class="mt-8 text-center"><Button href={t.cta.href} label={t.cta.label} class="max-md:w-full" /></div>}
+          {t.cta && <div class="mt-10 text-center"><Button href={t.cta.href} label={t.cta.label} class="max-md:w-full" /></div>}
         </div>
       ))}
     </div>

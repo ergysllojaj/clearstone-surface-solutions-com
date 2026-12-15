@@ -21,6 +21,36 @@
         "href": "tel:8304327053"
       }
     ],
+    "intro": {
+      "eyebrow": "Every Surface, Every Solution.",
+      "title": "One Accountable Vendor for Your Whole Property",
+      "image": {
+        "src": "/images/2026/05/Storefront-Cleaning.webp",
+        "alt": "Clearstone crew cleaning a commercial storefront in San Antonio"
+      }
+    },
+    "credentials": [
+      {
+        "title": "SDVOSB & VOSB",
+        "text": "SBA certified"
+      },
+      {
+        "title": "SAM.gov",
+        "text": "Active registration"
+      },
+      {
+        "title": "Texas HUB",
+        "text": "Certified"
+      },
+      {
+        "title": "SCTRCA",
+        "text": "SBE, MBE, VBE, HABE, DIBE"
+      },
+      {
+        "title": "BuyBoard",
+        "text": "Registered vendor"
+      }
+    ],
     "pcp": {
       "eyebrow": "Property Care Program",
       "title": "Property Care Program for Commercial and Multifamily Properties",
@@ -50,7 +80,6 @@
       "groups": [
         {
           "id": "exterior-cleaning",
-          "wide": true,
           "title": "Commercial Pressure Washing and Exterior Cleaning",
           "summary": "Soft washing and pressure washing that is safe on Hardie board, fiber cement, limestone, natural stone and epoxy flake, backed by surface-specific cleaning methods.",
           "items": [
@@ -124,6 +153,10 @@
           "more": {
             "label": "Request an exterior cleaning quote",
             "href": "/contact/"
+          },
+          "image": {
+            "src": "/images/2026/05/Parking-Lot-Washing.webp",
+            "alt": "Commercial parking lot pressure washing in San Antonio"
           }
         },
         {
@@ -176,6 +209,10 @@
           "more": {
             "label": "Ask about facility services",
             "href": "/contact/"
+          },
+          "image": {
+            "src": "/images/2026/05/Warehouse-Floor-Cleaning.webp",
+            "alt": "Warehouse floor cleaning for a commercial facility"
           }
         },
         {
@@ -217,6 +254,10 @@
           "more": {
             "label": "Ask about site services",
             "href": "/contact/"
+          },
+          "image": {
+            "src": "/images/2026/05/Professional-cleaning-of-a-winding-concrete-pathway-in-a-green-park.webp",
+            "alt": "Grounds and walkway care at a landscaped commercial property"
           }
         }
       ],

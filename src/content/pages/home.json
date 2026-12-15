@@ -99,7 +99,11 @@
                 "label": "Rust Removal",
                 "href": "/rust-removal/"
               }
-            ]
+            ],
+            "image": {
+              "src": "/images/2026/05/House-Washing.webp",
+              "alt": "Soft washing the siding of a home in La Vernia TX"
+            }
           },
           {
             "title": "Sealing and Staining",
@@ -125,7 +129,11 @@
                 "label": "Deck Staining",
                 "href": "/fence-and-deck-staining/"
               }
-            ]
+            ],
+            "image": {
+              "src": "/images/2026/09/Wood-Staining.webp",
+              "alt": "Technician staining a wood deck in La Vernia TX"
+            }
           },
           {
             "title": "Landscape and Exterior Lighting",
@@ -164,7 +172,11 @@
                 "label": "Permanent Holiday Lighting",
                 "href": "/permanent-holiday-lighting/"
               }
-            ]
+            ],
+            "image": {
+              "src": "/images/2026/09/Permanent-Holiday-Lighting.webp",
+              "alt": "Home in La Vernia TX lit at dusk with exterior lighting"
+            }
           }
         ],
         "cta": {
@@ -190,7 +202,11 @@
               {
                 "label": "Apartment unit turns"
               }
-            ]
+            ],
+            "image": {
+              "src": "/images/2026/05/Storefront-Cleaning.webp",
+              "alt": "Commercial storefront being cleaned in San Antonio"
+            }
           },
           {
             "title": "Pressure Washing and Exterior Cleaning",
@@ -238,7 +254,11 @@
               {
                 "label": "Drone building washing"
               }
-            ]
+            ],
+            "image": {
+              "src": "/images/2026/05/Parking-Lot-Washing.webp",
+              "alt": "Commercial parking lot pressure washing"
+            }
           },
           {
             "title": "Facility and Specialty Services",
@@ -266,7 +286,11 @@
               {
                 "label": "Finish carpentry and masonry"
               }
-            ]
+            ],
+            "image": {
+              "src": "/images/2026/05/Warehouse-Floor-Cleaning.webp",
+              "alt": "Warehouse floor cleaning for a commercial facility"
+            }
           },
           {
             "title": "Site and Landscape Services",
@@ -295,7 +319,11 @@
               {
                 "label": "Parking lot striping"
               }
-            ]
+            ],
+            "image": {
+              "src": "/images/2026/05/Professional-cleaning-of-a-winding-concrete-pathway-in-a-green-park.webp",
+              "alt": "Grounds and walkway care at a landscaped commercial property"
+            }
           },
           {
             "title": "Government and Institutional",
@@ -313,7 +341,11 @@
               {
                 "label": "BuyBoard vendor"
               }
-            ]
+            ],
+            "image": {
+              "src": "/images/2026/06/hospital-exterior-compliance.webp",
+              "alt": "Hospital building exterior maintained by Clearstone"
+            }
           }
         ],
         "cta": {
