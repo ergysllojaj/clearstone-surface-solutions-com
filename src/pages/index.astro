@@ -12,7 +12,7 @@ import Testimonials from '../components/Testimonials.astro';
 
 const page = (await getEntry('pages', 'home'))!.data;
 ---
-<BaseLayout title={page.seo.title} description={page.seo.description}>
+<BaseLayout title={page.seo.title} description={page.seo.description} preloadImage={page.hero?.background}>
   {page.hero && <Hero {...page.hero} />}
   {page.features && <FeatureCards items={page.features} />}
   {page.about && <SplitSection {...page.about} textWidth="calc(74.55% - 345.2px)" imageHeight={400} align="start" />}

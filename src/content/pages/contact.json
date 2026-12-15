@@ -6,7 +6,7 @@
   "banner": {
     "title": "Contact",
     "crumb": "Contact",
-    "background": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/04/Pressure-Washing-La-Vernia-TX.webp"
+    "background": "/images/2026/04/Pressure-Washing-La-Vernia-TX.webp"
   },
   "contactCards": [
     {
@@ -36,6 +36,6 @@
     "formTitle": "Send Us Message",
     "formText": "We’d love to hear from you! Whether you need residential or commercial pressure washing services, our team is ready to assist.",
     "formEmbed": "https://quoteiq-2.web.app/customer_form/9lKqnjuW9wd8cFhAN9DO52Keesg2-0pbNJA6DVIM8WSaE5m7F",
-    "formBackground": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Power-Washing-Services.webp"
+    "formBackground": "/images/2026/05/Power-Washing-Services.webp"
   }
 }

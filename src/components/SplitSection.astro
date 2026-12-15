@@ -1,4 +1,5 @@
 ---
+import { responsive } from '../lib/img';
 // Text column + image with the 20px offset teal shadow. Used by "Who We Are" and "Why Choose Us".
 import SectionHeading from './SectionHeading.astro';
 import Button from './Button.astro';
@@ -19,7 +20,7 @@ const { eyebrow, title, paragraphs, cta, image, textWidth, imageHeight, bg = 'no
       </SectionHeading>
     </div>
     <div class:list={['w-full min-w-0 flex-1 pr-5', align === 'start' && 'max-md:pb-5 lg:pb-5', !tabletRow && 'tab:max-w-[620px]']}>
-      <img src={image.src} alt={image.alt} loading="lazy" data-fallback class="h-(--img-h) w-full object-cover shadow-offset max-md:h-[250px]" />
+      <img {...responsive(image.src, '(min-width: 1025px) 50vw, 100vw')} alt={image.alt} loading="lazy" data-fallback class="h-(--img-h) w-full object-cover shadow-offset max-md:h-[250px]" />
     </div>
   </div>
 </section>

@@ -26,9 +26,9 @@ const parent = site.nav.find((n) => n.href === `/${group}-pressure-washing/`)!;
   </div>
 
   <!-- Live: Elementor sticky (top 100px, stays within the sidebar column, desktop only), under the sticky nav -->
-  <div class="relative z-10 flex flex-col gap-5 bg-white bg-cover bg-[0%_50%] p-9 text-center shadow-card lg:sticky lg:top-[100px]" style={`background-image:url('${site.footer.callBar.background}')`}>
+  <div class="relative z-10 flex flex-col gap-5 bg-white bg-cover bg-[0%_50%] p-9 max-md:p-8 tab:p-[34px] text-center shadow-card max-lg:order-first lg:sticky lg:top-[100px]" style={`background-image:url('${site.footer.callBar.background}')`}>
     <div class="absolute inset-0 bg-navy/70"></div>
-    <h4 class="relative text-h4 font-medium tracking-[-0.5px] text-white">Get in Touch</h4>
+    <h2 class="relative text-h4 font-medium tracking-[-0.5px] text-white">Get in Touch</h2>
     <p class="relative text-white">Restore your property's sparkle with us!</p>
     <Button href={site.quoteCta.href} label={site.quoteCta.label} class="relative w-full" />
     <a href={site.phone.href} class="relative mx-auto flex items-start gap-[14px]">

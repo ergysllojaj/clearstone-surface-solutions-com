@@ -11,8 +11,8 @@
   --color-accent: #1697ba;         /* gradient start, icon color, footer socials */
   --color-accent-dark: #0d6d88;    /* gradient end, image offset shadow */
   --color-navy: #022b3a;           /* headings, overlays, counters strip */
-  --color-tan: #c3895b;            /* CTA buttons */
-  --color-bronze: #a4724b;         /* eyebrow sub-headings */
+  --color-tan: #9d6a3f;            /* CTA buttons (live #c3895b, darkened so white text passes WCAG AA) */
+  --color-bronze: #8f6240;         /* eyebrow sub-headings (live #a4724b, darkened for WCAG AA) */
   --color-sky: #6dd2ee;            /* footer phone number */
   --color-ice: #f0f9ff;            /* body background */
   --color-mist: #d6edff;           /* footer bg, top-bar socials */
@@ -87,10 +87,10 @@
 
   /* Elementor text-editor content (service bodies, FAQ answers): restores the browser/Hello-theme defaults Tailwind resets. */
   .rich-text p { margin: 0 0 14.4px; }
-  .rich-text h1 { margin: 8px 0 16px; font-size: var(--text-h1); line-height: var(--text-h1--line-height); font-weight: 600; }
+  .rich-text h1, .rich-text .h1 { margin: 8px 0 16px; font-size: var(--text-h1); line-height: var(--text-h1--line-height); font-weight: 600; }
   .rich-text h2 { margin: 8px 0 16px; font-size: var(--text-h2); line-height: var(--text-h2--line-height); font-weight: 600; }
   .rich-text h3 { margin: 8px 0 16px; font-size: var(--text-h3); line-height: var(--text-h3--line-height); font-weight: 600; letter-spacing: -0.5px; }
-  .rich-text h4 { margin: 8px 0 16px; font-size: var(--text-h4); line-height: var(--text-h4--line-height); font-weight: 500; }
+  .rich-text h4, .rich-text .h4 { letter-spacing: normal; margin: 8px 0 16px; font-size: var(--text-h4); line-height: var(--text-h4--line-height); font-weight: 500; }
   .rich-text ul { list-style: disc; padding-left: 40px; }
   .rich-text ol { list-style: decimal; padding-left: 40px; }
   .rich-text b, .rich-text strong { font-weight: 700; }

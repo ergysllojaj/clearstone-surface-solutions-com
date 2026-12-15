@@ -8,7 +8,7 @@
     "title": "Clearstone Surface Solutions",
     "tagline": "We Wash. You Relax. Results Guaranteed.",
     "text": "At Clearstone Surface Solutions, we use industry-leading equipment and eco-friendly methods to restore your surfaces to their original glory. From residential driveways to massive commercial warehouses, we deliver a pristine clean every time.",
-    "background": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Residential-Commercial-Pressure-Washing-Company-in-La-Vernia-TX-e1779466778785.webp",
+    "background": "/images/2026/05/residential-commercial-pressure-washing.webp",
     "cta": { "label": "Get a Free Quote", "href": "/contact/" }
   },
   "features": [
@@ -23,31 +23,31 @@
       "Clearstone Surface Solutions is La Vernia’s trusted partner for exterior restoration. We founded this company on the principles of integrity, hard work, and attention to detail. Whether you are a homeowner looking to boost curb appeal or a business owner maintaining a professional image, our expert team is equipped to handle jobs of any scale with precision and care."
     ],
     "cta": { "label": "More About Clearstone Surface Solutions", "href": "/about/" },
-    "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Clearstone-Surface-Solutions-Truck.webp", "alt": "Clearstone Surface Solutions service truck ready for pressure washing jobs in La Vernia TX" }
+    "image": { "src": "/images/2026/05/Clearstone-Surface-Solutions-Truck.webp", "alt": "Clearstone Surface Solutions service truck ready for pressure washing jobs in La Vernia TX" }
   },
   "residential": {
     "eyebrow": "Residential",
     "title": "Residential Pressure Washing Services",
     "text": "Protect your home’s value and beauty. Our residential services remove harmful mold, mildew, and pollutants that can cause long-term damage to your exterior surfaces.",
     "services": [
-      { "title": "House Washing", "text": "Gentle soft-washing safely removes grime from siding, brick, and stucco.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/House-Washing.webp", "alt": "House washing service using soft wash method on residential siding in La Vernia TX" } },
-      { "title": "Concrete Cleaning", "text": "Deep-penetrating pressure washing to lift oil, dirt, and tire marks from your concrete.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Concrete-Cleaning-e1779854515639.webp", "alt": "concrete paver sealing service protecting driveways and patios in La Vernia TX" } },
-      { "title": "Deck Cleaning", "text": "Restore the natural beauty of your wood or composite decking for outdoor hosting.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Deck-Cleaning.webp", "alt": "professional wood staining on decks and fences in La Vernia TX" } },
-      { "title": "Fence Cleaning", "text": "Revitalize weathered wood or vinyl fences, making them look brand new.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Fence-Cleaning.webp", "alt": "Fence cleaning service revitalizing weathered wood and vinyl fencing" } },
-      { "title": "Patio Cleaning", "text": "Create a spotless outdoor living space free of debris and organic growth.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Patio-Cleaning.webp", "alt": "Patio cleaning service removing algae and grime from outdoor living spaces" } },
-      { "title": "Driveway Cleaning", "text": "Enhancing your home’s entrance by removing years of built-up stains.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Driveway-Cleaning.webp", "alt": "Driveway cleaning service removing stains from residential concrete in La Vernia TX" } },
-      { "title": "Sidewalk Cleaning", "text": "Keep your walkways safe, slip-resistant, and visually appealing.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Sidewalk-Cleaning.webp", "alt": "Sidewalk cleaning service keeping walkways safe and slip resistant" } },
-      { "title": "Gutter Cleaning", "text": "Ensure proper drainage by removing clogs and polishing the exterior.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Gutter-Cleaning.webp", "alt": "Gutter cleaning service clearing debris and polishing gutter exteriors" } },
-      { "title": "Concrete & Paver Sealing", "text": "Seal driveways, patios, and pavers against stains, water damage, and UV fade.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/09/Concrete-Paver-Sealing.webp", "alt": "Concrete and paver sealing service on a residential driveway in La Vernia TX" } },
-      { "title": "Wood Staining", "text": "Protect decks, fences, and wood siding from sun, moisture, and everyday wear.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/09/Wood-Staining.webp", "alt": "Professional wood staining service on a residential deck in La Vernia TX" } },
-      { "title": "Permanent Holiday Lighting", "text": "Permanent LED roofline lighting—one install, app control year-round.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/09/Permanent-Holiday-Lighting.webp", "alt": "Permanent holiday lighting installation on a residential roofline in La Vernia TX" } },
-      { "title": "Rust Removal", "text": "Specialized treatments to erase stubborn orange battery and irrigation stains.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Rust-Removal.webp", "alt": "Rust removal treatment erasing orange stains from concrete and siding" } }
+      { "title": "House Washing", "text": "Gentle soft-washing safely removes grime from siding, brick, and stucco.", "image": { "src": "/images/2026/05/House-Washing.webp", "alt": "House washing service using soft wash method on residential siding in La Vernia TX" } },
+      { "title": "Concrete Cleaning", "text": "Deep-penetrating pressure washing to lift oil, dirt, and tire marks from your concrete.", "image": { "src": "/images/2026/05/Concrete-Cleaning-e1779854515639.webp", "alt": "concrete paver sealing service protecting driveways and patios in La Vernia TX" } },
+      { "title": "Deck Cleaning", "text": "Restore the natural beauty of your wood or composite decking for outdoor hosting.", "image": { "src": "/images/2026/05/Deck-Cleaning.webp", "alt": "professional wood staining on decks and fences in La Vernia TX" } },
+      { "title": "Fence Cleaning", "text": "Revitalize weathered wood or vinyl fences, making them look brand new.", "image": { "src": "/images/2026/05/Fence-Cleaning.webp", "alt": "Fence cleaning service revitalizing weathered wood and vinyl fencing" } },
+      { "title": "Patio Cleaning", "text": "Create a spotless outdoor living space free of debris and organic growth.", "image": { "src": "/images/2026/05/Patio-Cleaning.webp", "alt": "Patio cleaning service removing algae and grime from outdoor living spaces" } },
+      { "title": "Driveway Cleaning", "text": "Enhancing your home’s entrance by removing years of built-up stains.", "image": { "src": "/images/2026/05/Driveway-Cleaning.webp", "alt": "Driveway cleaning service removing stains from residential concrete in La Vernia TX" } },
+      { "title": "Sidewalk Cleaning", "text": "Keep your walkways safe, slip-resistant, and visually appealing.", "image": { "src": "/images/2026/05/Sidewalk-Cleaning.webp", "alt": "Sidewalk cleaning service keeping walkways safe and slip resistant" } },
+      { "title": "Gutter Cleaning", "text": "Ensure proper drainage by removing clogs and polishing the exterior.", "image": { "src": "/images/2026/05/Gutter-Cleaning.webp", "alt": "Gutter cleaning service clearing debris and polishing gutter exteriors" } },
+      { "title": "Concrete & Paver Sealing", "text": "Seal driveways, patios, and pavers against stains, water damage, and UV fade.", "image": { "src": "/images/2026/09/Concrete-Paver-Sealing.webp", "alt": "Concrete and paver sealing service on a residential driveway in La Vernia TX" } },
+      { "title": "Wood Staining", "text": "Protect decks, fences, and wood siding from sun, moisture, and everyday wear.", "image": { "src": "/images/2026/09/Wood-Staining.webp", "alt": "Professional wood staining service on a residential deck in La Vernia TX" } },
+      { "title": "Permanent Holiday Lighting", "text": "Permanent LED roofline lighting—one install, app control year-round.", "image": { "src": "/images/2026/09/Permanent-Holiday-Lighting.webp", "alt": "Permanent holiday lighting installation on a residential roofline in La Vernia TX" } },
+      { "title": "Rust Removal", "text": "Specialized treatments to erase stubborn orange battery and irrigation stains.", "image": { "src": "/images/2026/05/Rust-Removal.webp", "alt": "Rust removal treatment erasing orange stains from concrete and siding" } }
     ]
   },
   "ctaBanner": {
     "title": "Contact Clearstone Surface Solutions for the best Pressure Washing Today",
     "text": "Call Today For Professional Pressure Washing In La Vernia, TX and the Surrounding Areas!",
-    "background": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Power-Washing-Services.webp",
+    "background": "/images/2026/05/Power-Washing-Services.webp",
     "cta": { "label": "Get a Free Quote", "href": "/contact/" }
   },
   "counters": [
@@ -61,20 +61,20 @@
     "title": "Commercial Pressure Washing Services",
     "text": "First impressions are everything. We help South Texas businesses maintain a clean, safe, and inviting environment for customers and employees alike.",
     "services": [
-      { "title": "Storefront Cleaning", "text": "Keep your entrance welcoming with regular window and walkway washing.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Storefront-Cleaning.webp", "alt": "Storefront cleaning service washing business entrances windows and walkways" } },
-      { "title": "Fleet Washing", "text": "Maintain your professional image with our mobile fleet cleaning solutions.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Fleet-Washing.webp", "alt": "Fleet washing service cleaning company trucks and commercial vehicles" } },
-      { "title": "Parking Lot Washing", "text": "Remove oil spots, gum, and trash buildup to improve safety and aesthetics.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Parking-Lot-Washing.webp", "alt": "Parking lot washing service removing oil gum and grime from commercial lots" } },
-      { "title": "Graffiti Removal", "text": "Fast, effective removal of vandalism to protect your brand’s reputation.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Graffiti-Removal.webp", "alt": "Graffiti removal service restoring vandalized commercial and residential surfaces" } },
-      { "title": "Garage Washing", "text": "Heavy-duty cleaning for parking structures to remove salt, grease, and grime.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Garage-Washing.webp", "alt": "Garage washing service for parking structures and commercial garages" } },
-      { "title": "Heavy Equipment Washing", "text": "Degreasing and cleaning for construction and agricultural machinery.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Heavy-Equipment-Washing.webp", "alt": "Heavy equipment washing service degreasing construction and farm machinery" } },
-      { "title": "Warehouse Floor Cleaning", "text": "Industrial-strength scrubbing to maintain a safe and productive workspace.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Warehouse-Floor-Cleaning.webp", "alt": "Warehouse floor cleaning service for industrial commercial workspaces" } },
-      { "title": "Post Construction Washing", "text": "Removing dust and debris to get your new build ready for its debut.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Post-Construction-Washing.webp", "alt": "Post construction washing service removing dust and debris from new builds" } },
-      { "title": "Gas Station Washing", "text": "Specialized cleaning for fuel pads, canopies, and high-traffic retail areas.", "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Gas-Station-Washing.webp", "alt": "Gas station washing service cleaning fuel pads canopies and retail areas" } }
+      { "title": "Storefront Cleaning", "text": "Keep your entrance welcoming with regular window and walkway washing.", "image": { "src": "/images/2026/05/Storefront-Cleaning.webp", "alt": "Storefront cleaning service washing business entrances windows and walkways" } },
+      { "title": "Fleet Washing", "text": "Maintain your professional image with our mobile fleet cleaning solutions.", "image": { "src": "/images/2026/05/Fleet-Washing.webp", "alt": "Fleet washing service cleaning company trucks and commercial vehicles" } },
+      { "title": "Parking Lot Washing", "text": "Remove oil spots, gum, and trash buildup to improve safety and aesthetics.", "image": { "src": "/images/2026/05/Parking-Lot-Washing.webp", "alt": "Parking lot washing service removing oil gum and grime from commercial lots" } },
+      { "title": "Graffiti Removal", "text": "Fast, effective removal of vandalism to protect your brand’s reputation.", "image": { "src": "/images/2026/05/Graffiti-Removal.webp", "alt": "Graffiti removal service restoring vandalized commercial and residential surfaces" } },
+      { "title": "Garage Washing", "text": "Heavy-duty cleaning for parking structures to remove salt, grease, and grime.", "image": { "src": "/images/2026/05/Garage-Washing.webp", "alt": "Garage washing service for parking structures and commercial garages" } },
+      { "title": "Heavy Equipment Washing", "text": "Degreasing and cleaning for construction and agricultural machinery.", "image": { "src": "/images/2026/05/Heavy-Equipment-Washing.webp", "alt": "Heavy equipment washing service degreasing construction and farm machinery" } },
+      { "title": "Warehouse Floor Cleaning", "text": "Industrial-strength scrubbing to maintain a safe and productive workspace.", "image": { "src": "/images/2026/05/Warehouse-Floor-Cleaning.webp", "alt": "Warehouse floor cleaning service for industrial commercial workspaces" } },
+      { "title": "Post Construction Washing", "text": "Removing dust and debris to get your new build ready for its debut.", "image": { "src": "/images/2026/05/Post-Construction-Washing.webp", "alt": "Post construction washing service removing dust and debris from new builds" } },
+      { "title": "Gas Station Washing", "text": "Specialized cleaning for fuel pads, canopies, and high-traffic retail areas.", "image": { "src": "/images/2026/05/Gas-Station-Washing.webp", "alt": "Gas station washing service cleaning fuel pads canopies and retail areas" } }
     ]
   },
   "process": {
     "title": "Our Pressure Washing Process",
-    "background": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Pressure-Washer.webp",
+    "background": "/images/2026/05/Pressure-Washer.webp",
     "steps": [
       { "title": "Inspection", "text": "We scout your property to identify surface types and stains.", "ribbon": "Step 1" },
       { "title": "Site Preparation", "text": "We shield your plants and outlets to ensure your total safety.", "ribbon": "Step 2" },
@@ -90,7 +90,7 @@
       "At Clearstone Surface Solutions, we don’t just wash surfaces; we preserve them. We are committed to using biodegradable cleaning agents that are safe for your pets, plants, and family. Our team stays updated on the latest industry standards to ensure we provide the most effective and safest clean possible.",
       "We understand the unique climate of La Vernia and the surrounding areas. From the relentless Texas sun to the humidity that fuels algae growth, we have the local expertise to keep your property looking its best year-round."
     ],
-    "image": { "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Professional-cleaning-of-a-winding-concrete-pathway-in-a-green-park.webp", "alt": "Professional cleaning of a winding concrete pathway in a green park" }
+    "image": { "src": "/images/2026/05/Professional-cleaning-of-a-winding-concrete-pathway-in-a-green-park.webp", "alt": "Professional cleaning of a winding concrete pathway in a green park" }
   },
   "testimonials": {
     "eyebrow": "Testimonials",

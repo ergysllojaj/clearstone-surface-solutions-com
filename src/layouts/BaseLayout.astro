@@ -4,10 +4,42 @@ import { getEntry } from 'astro:content';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
-interface Props { title: string; description: string }
-const { title, description } = Astro.props;
+interface Props {
+  /** Above-the-fold background image to preload (largest paint). */
+  preloadImage?: string;
+  title: string;
+  description: string;
+  /** Share-preview image (site-relative path). Defaults to the homepage truck photo. */
+  image?: { src: string; alt: string };
+  /** og:type, and Article structured data for blog posts. */
+  article?: { published: Date };
+}
+const { title, description, image, article, preloadImage } = Astro.props;
 const site = (await getEntry('site', 'settings'))!.data;
 const canonical = new URL(Astro.url.pathname, site.url);
+const home = (await getEntry('pages', 'home'))!.data;
+const ogImage = image ?? home.about!.image;
+const ogImageUrl = new URL(ogImage.src, site.url).href;
+// Structured data (schema.org) so search engines can show the business details.
+const business = {
+  '@type': 'LocalBusiness',
+  '@id': `${site.url}/#business`,
+  name: site.name,
+  url: `${site.url}/`,
+  logo: new URL(site.logo.src, site.url).href,
+  image: new URL(home.about!.image.src, site.url).href,
+  telephone: site.phone.display,
+  email: site.email,
+  address: { '@type': 'PostalAddress', streetAddress: '137 Timber Place', addressLocality: 'La Vernia', addressRegion: 'TX', postalCode: '78121', addressCountry: 'US' },
+  openingHours: 'Mo-Su 00:00-23:59',
+  sameAs: site.socials.map((s) => s.href),
+};
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': article
+    ? [business, { '@type': 'BlogPosting', headline: title, description, image: ogImageUrl, datePublished: article.published.toISOString(), mainEntityOfPage: canonical.href, publisher: { '@id': business['@id'] } }]
+    : [business],
+};
 ---
 <!doctype html>
 <html lang="en-US">
@@ -21,12 +53,23 @@ const canonical = new URL(Astro.url.pathname, site.url);
     <!-- Web fonts, as loaded by the live site (Google Fonts, display=swap) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Guntur:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" />
+    <!-- Loaded without blocking the first paint (display=swap shows fallback text meanwhile) -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Hind+Guntur:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Guntur:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Guntur:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" /></noscript>
     <!-- Themify icons (ti-*) used by the live site for a few icon boxes -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lykmapipo/themify-icons@0.1.2/css/themify-icons.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lykmapipo/themify-icons@0.1.2/css/themify-icons.css" media="print" onload="this.media='all'" />
+    {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
+    <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={article ? 'article' : 'website'} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:alt" content={ogImage.alt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="sitemap" href="/sitemap.xml" />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   </head>
   <body class="overflow-x-hidden">
     <a href="#content" class="sr-only focus:not-sr-only">Skip to content</a>

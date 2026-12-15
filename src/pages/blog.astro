@@ -1,4 +1,5 @@
 ---
+import { responsive } from '../lib/img';
 // Blog index (live: Elementor archive "cards" skin). Individual posts are not part of this clone yet.
 import { getEntry } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -6,18 +7,18 @@ import PageBanner from '../components/PageBanner.astro';
 
 const page = (await getEntry('pages', 'blog'))!.data;
 ---
-<BaseLayout title={page.seo.title} description={page.seo.description}>
+<BaseLayout title={page.seo.title} description={page.seo.description} preloadImage={page.banner!.background}>
   <PageBanner {...page.banner!} />
   <section class="section-x max-lg:px-0">
     <div class="container-site grid grid-cols-1 gap-7 pt-section pb-[120px] max-md:pt-0 max-md:pb-[96px] md:grid-cols-2 tab:pt-[17px] tab:pb-[51px] lg:grid-cols-3">
       {page.blog!.posts.map((post) => (
         <article class="group relative flex flex-col bg-white shadow-[0_0_10px_0_rgba(0,0,0,0.15)] transition-shadow duration-[250ms] hover:shadow-[0_0_30px_0_rgba(0,0,0,0.15)]">
           <a href={post.href} tabindex="-1" class="relative block aspect-[408/269] overflow-hidden">
-            <img src={post.image.src} alt={post.image.alt} loading="lazy" data-fallback class="h-full w-full scale-[1.01] object-cover transition-[filter] duration-300 group-hover:brightness-90" />
+            <img {...responsive(post.image.src, '(min-width: 1025px) 410px, (min-width: 768px) 50vw, 100vw')} alt={post.image.alt} loading="lazy" data-fallback class="h-full w-full scale-[1.01] object-cover transition-[filter] duration-300 group-hover:brightness-90" />
           </a>
           <span class="absolute top-0 left-0 m-[14px] bg-accent px-[14.4px] py-[7.2px] font-heading text-[12px] leading-3 font-medium uppercase text-white">{post.badge}</span>
           <div class="mt-5 flex flex-1 flex-col px-[30px]">
-            <h3 class="mb-[25px] text-h5 font-semibold tracking-[-0.5px]"><a href={post.href} class="text-navy">{post.title}</a></h3>
+            <h2 class="mb-[25px] text-h5 font-semibold tracking-[-0.5px]"><a href={post.href} class="text-navy">{post.title}</a></h2>
             <p class="mb-[33px] text-[#777]">{post.excerpt}</p>
             <a href={post.href} class="mb-5 font-heading text-label leading-none font-medium uppercase text-bronze">{post.readMore}</a>
           </div>

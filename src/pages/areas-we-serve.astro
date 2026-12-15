@@ -7,12 +7,12 @@ import Icon from '../components/Icon.astro';
 const page = (await getEntry('pages', 'areas-we-serve'))!.data;
 const a = page.areas!;
 ---
-<BaseLayout title={page.seo.title} description={page.seo.description}>
+<BaseLayout title={page.seo.title} description={page.seo.description} preloadImage={page.banner!.background}>
   <PageBanner {...page.banner!} />
   <section class="section-x">
     <div class="container-site flex flex-col gap-20 pt-section pb-[120px] max-lg:gap-10 max-md:pt-[50px] max-md:pb-[100px] tab:pb-[100px] lg:flex-row lg:items-stretch">
       <div class="flex w-full flex-col justify-center gap-5 lg:flex-1">
-        <h6 class="font-heading text-eyebrow font-medium uppercase tracking-[1px] text-primary max-md:text-center">{a.eyebrow}</h6>
+        <p class="font-heading text-eyebrow font-medium uppercase tracking-[1px] text-primary max-md:text-center">{a.eyebrow}</p>
         <h2 class="text-h2 font-semibold max-md:text-center">{a.title}</h2>
         <div class="flex justify-between gap-5">
           {a.columns.map((col) => (

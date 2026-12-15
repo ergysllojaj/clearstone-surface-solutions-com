@@ -15,7 +15,7 @@ const { eyebrow, title, reviews } = Astro.props;
             <div class="flex items-start justify-between px-[25px] pt-[25px] pb-[15px]">
               <cite class="flex flex-col not-italic">
                 <span class="text-ink">{r.name}</span>
-                <span class="flex h-[21px] items-center gap-[5px] text-[#f0ad4e]" aria-label={`${r.rating} out of 5 stars`}>
+                <span class="flex h-[21px] items-center gap-[5px] text-[#f0ad4e]" role="img" aria-label={`${r.rating} out of 5 stars`}>
                   {Array.from({ length: r.rating }).map(() => <Icon name="star" class="h-[11px] w-[11px]" />)}
                 </span>
               </cite>

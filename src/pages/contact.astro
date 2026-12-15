@@ -7,7 +7,7 @@ import Icon from '../components/Icon.astro';
 const page = (await getEntry('pages', 'contact'))!.data;
 const c = page.contactSection!;
 ---
-<BaseLayout title={page.seo.title} description={page.seo.description}>
+<BaseLayout title={page.seo.title} description={page.seo.description} preloadImage={page.banner!.background}>
   <PageBanner {...page.banner!} />
 
   <!-- Three contact cards. Mobile: stacked, content-height. Tablet: icon above centered text. -->

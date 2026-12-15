@@ -9,7 +9,7 @@ const page = (await getEntry('pages', 'commercial-pressure-washing'))!.data;
 const home = (await getEntry('pages', 'home'))!.data;
 const grid = home[page.gridFromHome ?? 'commercial']!;
 ---
-<BaseLayout title={page.seo.title} description={page.seo.description}>
+<BaseLayout title={page.seo.title} description={page.seo.description} preloadImage={page.banner!.background}>
   <PageBanner {...page.banner!} />
-  <ServiceGrid services={grid.services} />
+  <ServiceGrid services={grid.services} overview />
 </BaseLayout>

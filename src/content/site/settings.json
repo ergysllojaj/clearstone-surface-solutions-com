@@ -1,9 +1,9 @@
 {
   "name": "Clearstone Surface Solutions",
   "url": "https://clearstonesurfacesolutions.com",
-  "favicon": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/phoenix-media-rename-icon-150x150.png",
+  "favicon": "/images/2026/05/phoenix-media-rename-icon-150x150.png",
   "logo": {
-    "src": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/04/clearstone-surface-solutions-logo.png",
+    "src": "/images/2026/04/clearstone-surface-solutions-logo.png",
     "alt": "Clearstone Surface Solutions logo"
   },
   "phone": {
@@ -162,7 +162,7 @@
     "about": "Clearstone Surface Solutions provides expert exterior cleaning for homes and businesses. Power washing, soft washing, roof, windows, and gutters—done with precision, care, and reliability.",
     "callBar": {
       "title": "Call us now",
-      "background": "https://clearstonesurfacesolutions.com/wp-content/uploads/2026/05/Power-Washing-Services.webp",
+      "background": "/images/2026/05/Power-Washing-Services.webp",
       "cta": {
         "label": "Get a Free Quote",
         "href": "/contact/"

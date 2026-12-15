@@ -2,17 +2,17 @@
 import SectionHeading from './SectionHeading.astro';
 import ServiceCard from './ServiceCard.astro';
 import { getCollection } from 'astro:content';
-interface Props { eyebrow?: string; title?: string; text?: string; services: { title: string; text: string; href?: string; image: { src: string; alt: string } }[] }
-const { eyebrow, title, text, services } = Astro.props;
+interface Props { eyebrow?: string; title?: string; text?: string; services: { title: string; text: string; href?: string; image: { src: string; alt: string } }[]; overview?: boolean /* Residential/Commercial pages: different phone/tablet padding on live */ }
+const { eyebrow, title, text, services, overview = false } = Astro.props;
 // Link each card to its service page: match the card title to the service SEO title ("House Washing in La Vernia TX | …").
 const pages = await getCollection('services');
 const hrefFor = (t: string) => { const p = pages.find((e) => e.data.seo?.title?.split(' in La Vernia')[0] === t); return p ? `/${p.id}/` : undefined; };
 ---
-<section class="section-x bg-white tab:px-0">
-  <div class="container-site flex flex-col items-center gap-[25px] py-section max-md:py-[50px] tab:pt-[17px] tab:pb-[51px]">
+<section class:list={['section-x bg-white', overview ? 'tab:px-[17px]' : 'tab:px-0']}>
+  <div class:list={['container-site flex flex-col items-center gap-[25px] py-section max-md:py-[50px] tab:pb-[51px]', overview ? 'max-md:pt-0 tab:pt-[52px]' : 'tab:pt-[17px]']}>
     {title && <SectionHeading eyebrow={eyebrow} title={title} text={text} align="center" class="max-w-[700px] tab:max-w-[600px]" />}
     <div class="grid w-full grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-3">
-      {services.map((s) => <ServiceCard {...s} href={s.href ?? hrefFor(s.title)} />)}
+      {services.map((s) => <ServiceCard {...s} href={s.href ?? hrefFor(s.title)} headingLevel={title ? 3 : 2} />)}
     </div>
   </div>
 </section>

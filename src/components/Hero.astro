@@ -10,7 +10,7 @@ const { eyebrow, title, tagline, text, background, cta } = Astro.props;
     <div class="container-site flex flex-col items-center gap-5 px-[50px] pt-[225px] pb-[200px] text-center max-md:px-0 max-md:pt-[100px] max-md:pb-[150px] tab:pt-[119px] tab:pb-[119px]">
       <h1 class="bg-white/17 px-5 py-[5px] font-heading text-eyebrow leading-[21px] font-medium max-md:leading-[18px] tab:leading-[19.5px] uppercase tracking-[1px] text-white">{eyebrow}</h1>
       <h2 class="text-hero font-semibold text-white">{title}</h2>
-      <h4 class="text-h4 font-medium tracking-[-0.5px] text-white">{tagline}</h4>
+      <p class="font-heading text-h4 font-medium tracking-[-0.5px] text-white">{tagline}</p>
       <p class="text-white">{text}</p>
       <Button href={cta.href} label={cta.label} class="max-md:w-full" />
     </div>
