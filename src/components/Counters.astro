@@ -2,11 +2,11 @@
 import Icon from './Icon.astro';
 interface Props {
   items: { label: string; value: number; suffix: string }[];
-  /** Optional second row of certification claims, under a divider (home page). */
-  trust?: string[];
-  trustLink?: { label: string; href: string };
+  /** Optional certification row under a divider (home page): label, logos and a link to the contracting details. */
+  certs?: { label: string; sub: string; logos: { src: string; alt: string; label: string }[]; link: { label: string; href: string } };
 }
-const { items, trust, trustLink } = Astro.props;
+const { items, certs } = Astro.props;
+// Certification row (certs): label, logo tiles, outlined button; one line on desktop, stacked with a 4×2 logo grid on phone.
 // Elementor counter: column-reverse (number above title); prefix/suffix flex-grow around the number.
 ---
 <section class="bg-navy max-md:px-5 tab:px-[17px]">
@@ -22,14 +22,22 @@ const { items, trust, trustLink } = Astro.props;
       </div>
     ))}
   </div>
-  {trust && (
-    <div class="container-site border-t border-primary/50 px-9 py-5 max-md:px-0 tab:px-[34px]" aria-label="Certifications">
-      <ul class="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 font-heading text-label font-medium uppercase tracking-[1px] text-white">
-        {trust.map((t) => (
-          <li class="flex items-center gap-[9px]"><Icon name="angle-double-right" class="h-3 w-3 text-sky" />{t}</li>
+  {certs && (
+    <div class="container-site flex flex-col items-center gap-6 border-t border-primary/50 px-9 py-7 max-md:px-0 lg:flex-row lg:justify-between tab:px-[34px]" aria-label="Certifications">
+      <div class="flex flex-col gap-1 text-center lg:max-w-[230px] lg:text-left">
+        <p class="font-heading text-h5 font-semibold tracking-[-0.5px] text-white">{certs.label}</p>
+        <p class="font-heading text-label font-medium uppercase tracking-[1px] text-sky">{certs.sub}</p>
+      </div>
+      <ul class="grid grid-cols-4 gap-3 sm:grid-cols-8">
+        {certs.logos.map((l) => (
+          <li class="flex h-[64px] w-[64px] items-center justify-center bg-white p-[6px] md:h-[72px] md:w-[72px]">
+            <img src={l.src} alt={l.alt} title={l.label} width="60" height="60" loading="lazy" class="h-full w-full object-contain" />
+          </li>
         ))}
-        {trustLink && <li><a href={trustLink.href} class="text-sky underline-offset-4 hover:text-white hover:underline">{trustLink.label}</a></li>}
       </ul>
+      <a href={certs.link.href} class="inline-flex shrink-0 items-center gap-2 border-[3px] border-primary px-6 py-[9px] text-center font-heading text-btn font-medium uppercase tracking-[1px] text-white transition-colors duration-300 hover:bg-primary hover:text-white max-md:w-full max-md:justify-center">
+        {certs.link.label}<Icon name="angle-double-right" class="h-3 w-3" />
+      </a>
     </div>
   )}
 </section>

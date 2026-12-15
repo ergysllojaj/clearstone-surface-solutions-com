@@ -20,8 +20,6 @@ const site = defineCollection({
     name: z.string(),
     legalName: z.string(),
     tagline: z.string(),
-    /** Short certification claims shown under the home page counters. */
-    trust: z.array(z.string()),
     url: z.string(),
     favicon: z.string(),
     logo: image,
