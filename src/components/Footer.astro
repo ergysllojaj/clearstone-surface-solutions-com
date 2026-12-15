@@ -8,7 +8,7 @@ interface Props { site: CollectionEntry<'site'>['data'] }
 const { site } = Astro.props;
 const { footer } = site;
 const contact = [
-  { icon: 'map-marker', label: site.address, href: '#' },
+  { icon: 'map-marker', label: site.address, href: site.mapsUrl },
   { icon: 'phone-alt', label: site.phone.display, href: site.phone.href },
   { icon: 'envelope', label: site.email, href: `mailto:${site.email}` },
   { icon: 'clock', label: site.hours },

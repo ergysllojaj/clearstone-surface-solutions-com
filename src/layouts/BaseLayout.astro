@@ -13,8 +13,10 @@ interface Props {
   image?: { src: string; alt: string };
   /** og:type, and Article structured data for blog posts. */
   article?: { published: Date };
+  /** Extra schema.org nodes for this page (e.g. FAQPage, BreadcrumbList). */
+  schema?: Record<string, unknown>[];
 }
-const { title, description, image, article, preloadImage } = Astro.props;
+const { title, description, image, article, preloadImage, schema = [] } = Astro.props;
 const site = (await getEntry('site', 'settings'))!.data;
 const canonical = new URL(Astro.url.pathname, site.url);
 const home = (await getEntry('pages', 'home'))!.data;
@@ -25,13 +27,21 @@ const business = {
   '@type': 'LocalBusiness',
   '@id': `${site.url}/#business`,
   name: site.name,
+  legalName: site.legalName,
+  slogan: site.tagline.replace(/\.$/, ''),
   url: `${site.url}/`,
   logo: new URL(site.logo.src, site.url).href,
   image: new URL(home.about!.image.src, site.url).href,
-  telephone: site.phone.display,
+  telephone: `+1-${site.phone.href.replace('tel:', '').replace(/(\d{3})(\d{3})(\d{4})/, '$1-$2-$3')}`,
   email: site.email,
   address: { '@type': 'PostalAddress', streetAddress: '137 Timber Place', addressLocality: 'La Vernia', addressRegion: 'TX', postalCode: '78121', addressCountry: 'US' },
   openingHours: 'Mo-Su 00:00-23:59',
+  areaServed: [
+    { '@type': 'City', name: 'San Antonio' },
+    { '@type': 'AdministrativeArea', name: 'Wilson County, TX' },
+    { '@type': 'AdministrativeArea', name: 'Bexar County, TX' },
+    { '@type': 'AdministrativeArea', name: 'South Texas' },
+  ],
   sameAs: site.socials.map((s) => s.href),
 };
 const jsonLd = {
@@ -40,11 +50,14 @@ const jsonLd = {
     ? [business, { '@type': 'BlogPosting', headline: title, description, image: ogImageUrl, datePublished: article.published.toISOString(), mainEntityOfPage: canonical.href, publisher: { '@id': business['@id'] } }]
     : [business],
 };
+jsonLd['@graph'].push(...schema);
 ---
 <!doctype html>
 <html lang="en-US">
   <head>
     <meta charset="utf-8" />
+    <!-- Apollo website visitor tracker (site-wide, once; script from the owner's notes, unchanged) -->
+    <script is:inline>function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions.onLoad({appId:"6a39cc6668ebef0018cf51a9"})},document.head.appendChild(o)}initApollo();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />

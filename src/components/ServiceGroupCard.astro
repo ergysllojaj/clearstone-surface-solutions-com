@@ -1,0 +1,41 @@
+---
+// Navy card listing one group of services (commercial page + home page tabs).
+// Items link to their page when one exists; partner notes ("with our tree partner") show muted after the label.
+interface Item { label: string; href?: string; note?: string }
+interface Props {
+  title: string;
+  href?: string;
+  summary?: string;
+  items: Item[];
+  more?: { label: string; href: string };
+  /** List columns from tablet up (phone is always one column). */
+  columns?: 1 | 2 | 3;
+  headingLevel?: 2 | 3;
+  id?: string;
+  class?: string;
+}
+const { title, href, summary, items, more, columns = 1, headingLevel = 3, id, class: className } = Astro.props;
+const H = `h${headingLevel}`;
+const cols = { 1: '', 2: 'md:columns-2', 3: 'md:columns-2 lg:columns-3' }[columns];
+---
+<article id={id} class:list={['flex scroll-mt-[140px] flex-col bg-navy p-9 text-white shadow-card max-md:p-7 tab:p-[34px]', className]}>
+  <H class="mb-[10px] text-h4 font-medium tracking-[-0.5px] text-white">
+    {href ? <a href={href} class="text-white underline-offset-4 hover:text-white hover:underline">{title}</a> : title}
+  </H>
+  {summary && <p class="mb-5 text-[#c9dbe3]">{summary}</p>}
+  <ul class:list={['mb-6 gap-x-8', cols]}>
+    {items.map((item) => (
+      <li class="relative break-inside-avoid py-[5px] pl-[20px] leading-[1.4] before:absolute before:top-[13px] before:left-0 before:h-[7px] before:w-[7px] before:rotate-45 before:bg-[#c3895b]">
+        {item.href
+          ? <a href={item.href} class="text-white underline decoration-white/40 underline-offset-[3px] hover:text-sky hover:decoration-sky">{item.label}</a>
+          : <span>{item.label}</span>}
+        {item.note && <span class="text-[15px] text-[#9fc0ce]"> ({item.note})</span>}
+      </li>
+    ))}
+  </ul>
+  {more && (
+    <a href={more.href} class="mt-auto inline-flex items-center gap-2 font-heading text-btn font-medium uppercase tracking-[1px] text-sky hover:text-white">
+      {more.label} <span aria-hidden="true">&rsaquo;</span>
+    </a>
+  )}
+</article>

@@ -9,18 +9,24 @@ const heading = z.object({ eyebrow: z.string().optional(), title: z.string(), te
 const pageBanner = z.object({ title: z.string(), crumb: z.string(), background: z.string() });
 const missionBlock = z.object({ title: z.string(), text: z.string(), icon: z.string(), image });
 const service = z.object({ title: z.string(), text: z.string(), href: z.string().optional(), image });
+/** A service line in a grouped list: optional link and a partner note such as "with our tree partner". */
+const serviceItem = z.object({ label: z.string(), href: z.string().optional(), note: z.string().optional() });
+const serviceGroup = z.object({ id: z.string().optional(), title: z.string(), href: z.string().optional(), summary: z.string().optional(), items: z.array(serviceItem), more: link.optional(), wide: z.boolean().optional() });
 
 /** Shared site settings: contact, header, navigation, footer. */
 const site = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/content/site' }),
   schema: z.object({
     name: z.string(),
+    legalName: z.string(),
+    tagline: z.string(),
     url: z.string(),
     favicon: z.string(),
     logo: image,
     phone: z.object({ display: z.string(), href: z.string() }),
     email: z.string(),
     address: z.string(),
+    mapsUrl: z.string(),
     hours: z.string(),
     topBarText: z.string(),
     socials: z.array(z.object({ network: z.enum(['facebook', 'instagram', 'linkedin', 'tiktok', 'youtube']), href: z.string() })),
@@ -52,6 +58,9 @@ const pages = defineCollection({
     whyUs: heading.extend({ paragraphs: z.array(z.string()), image }).optional(),
     testimonials: heading.extend({ reviews: z.array(z.object({ name: z.string(), rating: z.number(), text: z.string() })) }).optional(),
 
+    /** Home: one services section with Residential / Commercial tabs. */
+    serviceTabs: heading.extend({ tabs: z.array(z.object({ id: z.string(), label: z.string(), groups: z.array(serviceGroup), cta: link.optional() })) }).optional(),
+
     // Inner pages
     banner: pageBanner.optional(),
     gridFromHome: z.enum(['residential', 'commercial']).optional(),
@@ -60,6 +69,19 @@ const pages = defineCollection({
     vision: missionBlock.optional(),
     values: z.object({ title: z.string(), items: z.array(z.object({ title: z.string(), text: z.string() })) }).optional(),
     ctaBannerFromHome: z.boolean().optional(),
+    /** Commercial services page (/commercial-pressure-washing/). */
+    commercialPage: z.object({
+      tag: z.string(), lede: z.string(), ctas: z.array(link), trust: z.array(z.string()),
+      pcp: z.object({ eyebrow: z.string(), title: z.string(), big: z.string(), strong: z.string(), text: z.string(), ticks: z.array(z.string()), cta: link, compare: z.object({ title: z.string(), before: z.string(), after: z.string() }) }),
+      services: heading.extend({ groups: z.array(serviceGroup), note: z.string() }),
+      industries: heading.extend({ tiles: z.array(z.object({ title: z.string(), text: z.string() })) }),
+      government: heading.extend({
+        logos: z.array(image.extend({ label: z.string() })), badges: z.array(z.object({ title: z.string(), text: z.string() })), cta: link,
+        info: z.object({ title: z.string(), rows: z.array(z.tuple([z.string(), z.string()])), naics: z.array(z.tuple([z.string(), z.string()])) }),
+      }),
+      why: z.object({ title: z.string(), items: z.array(z.object({ icon: z.enum(['shield', 'cross', 'clock']), title: z.string(), text: z.string() })) }),
+      faqTitle: z.string(), faqs: z.array(z.object({ q: z.string(), a: z.string() })),
+    }).optional(),
     team: z.object({ eyebrow: z.string(), title: z.string(), members: z.array(z.object({ name: z.string(), role: z.string(), image })) }).optional(),
     contactCards: z.array(z.object({ icon: z.string(), title: z.string(), text: z.string(), href: z.string() })).optional(),
     contactSection: z.object({

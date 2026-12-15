@@ -1,12 +1,460 @@
 {
   "seo": {
-    "title": "Commercial Pressure Washing in La Vernia TX | Clearstone Surface Solutions",
-    "description": "Commercial pressure washing for storefronts, fleets, parking lots and warehouses in La Vernia, TX. Keep your business looking professional. Request a free estimate."
+    "title": "Commercial Property Maintenance San Antonio | Clearstone",
+    "description": "Veteran-owned commercial property maintenance, cleaning and restoration in San Antonio and South Texas. Pressure washing, janitorial, grounds, painting and repairs. SDVOSB, HUB."
   },
   "banner": {
-    "title": "Commercial Pressure Washing in La Vernia TX",
-    "crumb": "Commercial Pressure Washing",
+    "title": "Commercial Property Maintenance, Cleaning and Restoration in San Antonio",
+    "crumb": "Commercial Services",
     "background": "/images/2026/04/Pressure-Washing-La-Vernia-TX.webp"
   },
-  "gridFromHome": "commercial"
+  "commercialPage": {
+    "tag": "Every Surface, Every Solution.",
+    "lede": "Clearstone Surface Solutions is a service-disabled veteran-owned company that keeps commercial, multifamily, hospitality and public properties clean, maintained and looking their best. Pressure washing, janitorial, grounds, painting and repairs, all from one vendor with one point of contact, serving Wilson County, Greater San Antonio and South Texas.",
+    "ctas": [
+      {
+        "label": "Request a free walkthrough",
+        "href": "/contact/"
+      },
+      {
+        "label": "Call (830) 432-7053",
+        "href": "tel:8304327053"
+      }
+    ],
+    "trust": [
+      "SBA-certified SDVOSB and VOSB",
+      "Active SAM.gov registration",
+      "Texas HUB certified",
+      "SCTRCA SBE, MBE, VBE, HABE, DIBE",
+      "BuyBoard vendor",
+      "Veteran-owned and operated"
+    ],
+    "pcp": {
+      "eyebrow": "Property Care Program",
+      "title": "Property Care Program for Commercial and Multifamily Properties",
+      "big": "One Vendor. Every Surface. Every Solution.",
+      "strong": "A single recurring partnership covering everything outside, and inside, your property.",
+      "text": "Most commercial and multifamily properties end up piecing together exterior cleaning, janitorial, landscaping and specialty maintenance from separate vendors, each with its own contract, invoice and point of contact. Clearstone consolidates all of it under one recurring agreement, one point of contact and one invoice.",
+      "ticks": [
+        "Plans are tiered and customized to your property's size and needs",
+        "Pricing is scoped per property after a free walkthrough",
+        "Call-in service for apartments, or dedicated on-site coverage if you want it",
+        "A hotel maintenance program for properties that need a dedicated maintenance tech"
+      ],
+      "cta": {
+        "label": "Schedule a walkthrough",
+        "href": "/contact/"
+      },
+      "compare": {
+        "title": "What changes when Clearstone takes over",
+        "before": "Pressure washing vendor, janitorial company, landscaper, painter, handyman. Five contracts and five invoices.",
+        "after": "One agreement, one invoice and one person to call for every surface on the property."
+      }
+    },
+    "services": {
+      "eyebrow": "Commercial Services",
+      "title": "Commercial Services in San Antonio and South Texas",
+      "text": "Facility managers, property management companies and public agencies come to us for one reason: they want a single, accountable vendor for the whole property. Here is everything we take care of.",
+      "groups": [
+        {
+          "id": "exterior-cleaning",
+          "wide": true,
+          "title": "Commercial Pressure Washing and Exterior Cleaning",
+          "summary": "Soft washing and pressure washing that is safe on Hardie board, fiber cement, limestone, natural stone and epoxy flake, backed by surface-specific cleaning methods.",
+          "items": [
+            {
+              "label": "Storefront cleaning",
+              "href": "/storefront-washing/"
+            },
+            {
+              "label": "Parking lot washing",
+              "href": "/parking-lot-washing/"
+            },
+            {
+              "label": "Parking garage washing",
+              "href": "/garage-washing/"
+            },
+            {
+              "label": "Gas station and canopy washing",
+              "href": "/gas-station-washing/"
+            },
+            {
+              "label": "Fleet washing",
+              "href": "/fleet-washing/"
+            },
+            {
+              "label": "Heavy equipment washing",
+              "href": "/heavy-equipment-washing/"
+            },
+            {
+              "label": "Warehouse floor cleaning",
+              "href": "/warehouse-floor-cleaning/"
+            },
+            {
+              "label": "Post-construction washing",
+              "href": "/post-construction-washing/"
+            },
+            {
+              "label": "Graffiti and gum removal",
+              "href": "/graffiti-removal/"
+            },
+            {
+              "label": "Building exterior soft washing"
+            },
+            {
+              "label": "Concrete, sidewalk and breezeway cleaning"
+            },
+            {
+              "label": "Roof soft washing (algae and moss)"
+            },
+            {
+              "label": "Window cleaning for storefronts and offices"
+            },
+            {
+              "label": "Dumpster pad and enclosure cleaning"
+            },
+            {
+              "label": "Rust, oxidation and stain removal",
+              "href": "/rust-removal/"
+            },
+            {
+              "label": "Tar and asphalt stain removal"
+            },
+            {
+              "label": "Drone washing for buildings up to about 12 stories",
+              "note": "with our drone partner"
+            },
+            {
+              "label": "Parking lot striping and wheel stops",
+              "note": "with our striping partner"
+            }
+          ],
+          "more": {
+            "label": "Request an exterior cleaning quote",
+            "href": "/contact/"
+          }
+        },
+        {
+          "id": "facility-services",
+          "title": "Facility and Specialty Services",
+          "summary": "Inside work that keeps tenants, guests and staff comfortable, plus the trade work that usually needs another vendor.",
+          "items": [
+            {
+              "label": "Commercial janitorial services"
+            },
+            {
+              "label": "Facility support and maintenance"
+            },
+            {
+              "label": "Hotel maintenance program"
+            },
+            {
+              "label": "Apartment unit turns"
+            },
+            {
+              "label": "Interior and exterior painting"
+            },
+            {
+              "label": "Floor and surface resurfacing"
+            },
+            {
+              "label": "Concrete staining and sealing",
+              "href": "/concrete-staining/"
+            },
+            {
+              "label": "Finish carpentry"
+            },
+            {
+              "label": "Repairs and remodeling"
+            },
+            {
+              "label": "Masonry"
+            },
+            {
+              "label": "Commercial construction support"
+            },
+            {
+              "label": "Construction and project management"
+            },
+            {
+              "label": "Electrical items such as subpanel swaps",
+              "note": "by our licensed electrical partner"
+            }
+          ],
+          "more": {
+            "label": "Ask about facility services",
+            "href": "/contact/"
+          }
+        },
+        {
+          "id": "site-services",
+          "title": "Site and Landscape Services",
+          "summary": "Grounds, lighting and site work for properties, campuses, utilities and developers.",
+          "items": [
+            {
+              "label": "Landscaping and grounds care"
+            },
+            {
+              "label": "Lawn maintenance"
+            },
+            {
+              "label": "Tree trimming and removal",
+              "note": "with our tree partner"
+            },
+            {
+              "label": "Commercial landscape lighting: pathway, uplighting, accent and flood lighting",
+              "href": "/landscape-lighting/"
+            },
+            {
+              "label": "Permanent exterior and architectural lighting",
+              "href": "/permanent-holiday-lighting/"
+            },
+            {
+              "label": "Fence installation and repair"
+            },
+            {
+              "label": "Right-of-way fencing and gates"
+            },
+            {
+              "label": "Land clearing"
+            },
+            {
+              "label": "Hydroseeding"
+            }
+          ],
+          "more": {
+            "label": "Ask about site services",
+            "href": "/contact/"
+          }
+        }
+      ],
+      "note": "Specialty work that calls for a license or special equipment is done by vetted, licensed partners. Clearstone manages the job, the schedule and the invoice, so you still have one point of contact."
+    },
+    "industries": {
+      "eyebrow": "Industries",
+      "title": "Who We Serve",
+      "text": "We schedule around the people who use your property, including nights and weekends.",
+      "tiles": [
+        {
+          "title": "Property managers and multifamily",
+          "text": "Breezeways, pools, unit turns, grounds and recurring care for apartment communities."
+        },
+        {
+          "title": "HOAs",
+          "text": "Entrances, amenity centers, fences, walls and common area upkeep."
+        },
+        {
+          "title": "Schools and colleges",
+          "text": "Campus cleaning and summer or winter break projects for ISDs and colleges."
+        },
+        {
+          "title": "Hospitals and healthcare",
+          "text": "Exterior and facility care led by an owner with ICU leadership experience."
+        },
+        {
+          "title": "Hotels",
+          "text": "Exterior washing and a maintenance program built for hospitality properties."
+        },
+        {
+          "title": "Government",
+          "text": "City, county, state and federal facilities, with the certifications buyers look for."
+        },
+        {
+          "title": "Retail and gas stations",
+          "text": "Storefronts, fuel pads, canopies, dumpster pads and parking lots."
+        },
+        {
+          "title": "Industrial, utility and energy",
+          "text": "Equipment washing, right-of-way fencing, land clearing and hydroseeding."
+        }
+      ]
+    },
+    "government": {
+      "eyebrow": "Certifications",
+      "title": "Government and Institutional Contracting",
+      "text": "Clearstone is built to support public agencies, schools, hospitals, HOAs and municipalities. Our certifications help primes meet small business goals and help agencies meet set-aside requirements at the local, state and federal level.",
+      "logos": [
+        {
+          "src": "/images/certifications/sdvosb.webp",
+          "alt": "Service-Disabled Veteran-Owned Small Business (SDVOSB) certified",
+          "label": "SDVOSB"
+        },
+        {
+          "src": "/images/certifications/vosb.webp",
+          "alt": "Veteran-Owned Small Business (VOSB) certified",
+          "label": "VOSB"
+        },
+        {
+          "src": "/images/certifications/vethub.svg",
+          "alt": "VetHub certified veteran business",
+          "label": "VetHub Certified"
+        },
+        {
+          "src": "/images/certifications/sctrca-sbe.webp",
+          "alt": "SCTRCA certified Small Business Enterprise (SBE)",
+          "label": "SCTRCA SBE"
+        },
+        {
+          "src": "/images/certifications/sctrca-mbe.webp",
+          "alt": "SCTRCA certified Minority Business Enterprise (MBE)",
+          "label": "SCTRCA MBE"
+        },
+        {
+          "src": "/images/certifications/sctrca-vbe.webp",
+          "alt": "SCTRCA certified Veteran Business Enterprise (VBE)",
+          "label": "SCTRCA VBE"
+        },
+        {
+          "src": "/images/certifications/sctrca-habe.webp",
+          "alt": "SCTRCA certified Hispanic American Business Enterprise (HABE)",
+          "label": "SCTRCA HABE"
+        },
+        {
+          "src": "/images/certifications/sctrca-dibe.webp",
+          "alt": "SCTRCA certified Disabled Individual Business Enterprise (DIBE)",
+          "label": "SCTRCA DIBE"
+        }
+      ],
+      "badges": [
+        {
+          "title": "Texas HUB",
+          "text": "Historically Underutilized Business"
+        },
+        {
+          "title": "BuyBoard vendor",
+          "text": "Cooperative purchasing for Texas public entities"
+        }
+      ],
+      "cta": {
+        "label": "Request our capability statement",
+        "href": "/contact/"
+      },
+      "info": {
+        "title": "Contracting information",
+        "rows": [
+          [
+            "Legal name",
+            "Revive Services Group LLC, DBA Clearstone Surface Solutions"
+          ],
+          [
+            "SAM.gov",
+            "Active registration"
+          ],
+          [
+            "UEI",
+            "CLUQSFK91JG5"
+          ],
+          [
+            "CAGE code",
+            "21PS0"
+          ],
+          [
+            "Insurance",
+            "General liability, certificate on request"
+          ],
+          [
+            "Vendor registrations",
+            "City of San Antonio, Bexar County, CPS Energy, BuyBoard and others"
+          ]
+        ],
+        "naics": [
+          [
+            "561720",
+            "Janitorial Services"
+          ],
+          [
+            "561730",
+            "Landscaping Services"
+          ],
+          [
+            "561740",
+            "Carpet and Upholstery Cleaning"
+          ],
+          [
+            "561790",
+            "Other Services to Buildings"
+          ],
+          [
+            "561210",
+            "Facilities Support Services"
+          ],
+          [
+            "238320",
+            "Painting and Wall Covering Contractors"
+          ],
+          [
+            "238330",
+            "Flooring Contractors"
+          ],
+          [
+            "238990",
+            "All Other Specialty Trade Contractors"
+          ],
+          [
+            "238910",
+            "Site Preparation Contractors"
+          ],
+          [
+            "238350",
+            "Finish Carpentry Contractors"
+          ],
+          [
+            "238140",
+            "Masonry Contractors"
+          ],
+          [
+            "236118",
+            "Residential Remodelers"
+          ],
+          [
+            "236220",
+            "Commercial and Institutional Building Construction"
+          ]
+        ]
+      }
+    },
+    "why": {
+      "title": "Why Property Managers Choose Clearstone",
+      "items": [
+        {
+          "icon": "shield",
+          "title": "Veteran owned and led",
+          "text": "Founded by a U.S. Army veteran. We show up when we say we will, communicate clearly and finish the job to standard."
+        },
+        {
+          "icon": "cross",
+          "title": "A healthcare level of care",
+          "text": "Our owner's background in ICU nursing leadership means we work clean, follow safety protocols and respect occupied spaces like hospitals, hotels and homes."
+        },
+        {
+          "icon": "clock",
+          "title": "One call for the whole property",
+          "text": "One point of contact, one schedule and one invoice for cleaning, maintenance, grounds and specialty work, so nothing falls between vendors."
+        }
+      ]
+    },
+    "faqTitle": "Commercial Services FAQ",
+    "faqs": [
+      {
+        "q": "Can one company really handle cleaning, maintenance and grounds for my property?",
+        "a": "Yes. Clearstone covers exterior cleaning, janitorial, painting, repairs, landscaping and specialty work under one point of contact. Work that needs a licensed trade, such as electrical or tree removal, is done by vetted licensed partners and managed by us."
+      },
+      {
+        "q": "Are you a certified veteran-owned business?",
+        "a": "Yes. Clearstone is an SBA-certified Service-Disabled Veteran-Owned Small Business (SDVOSB) and Veteran-Owned Small Business (VOSB), a Texas HUB, and holds SCTRCA SBE, MBE, VBE, HABE and DIBE certifications. Our SAM.gov registration is active."
+      },
+      {
+        "q": "Can schools and public agencies buy from you through a cooperative?",
+        "a": "We are a registered BuyBoard vendor and are registered with the City of San Antonio, Bexar County, CPS Energy and other local agencies. Contact us for current contract vehicles."
+      },
+      {
+        "q": "Do you work nights and weekends?",
+        "a": "Yes. We schedule around your tenants, guests, students and patients, including after hours and weekends."
+      },
+      {
+        "q": "How is commercial pricing set?",
+        "a": "Every property is scoped individually after a free walkthrough, so you get a quote built for your site instead of a generic rate sheet."
+      }
+    ]
+  }
 }

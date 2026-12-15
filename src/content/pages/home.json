@@ -1,87 +1,518 @@
 {
   "seo": {
-    "title": "Pressure Washing Company La Vernia TX | Clearstone Surface Solutions",
-    "description": "Clearstone Surface Solutions provides top-rated residential & commercial pressure washing in La Vernia, TX, and surrounding Greater South Texas areas. Call for a free quote!"
+    "title": "Pressure Washing & Property Maintenance La Vernia TX | Clearstone",
+    "description": "Veteran-owned pressure washing, staining, landscape lighting and property maintenance in La Vernia, San Antonio and South Texas, for homes and businesses. Free quote!"
   },
   "hero": {
     "eyebrow": "Professional Pressure Washing in La Vernia TX",
     "title": "Clearstone Surface Solutions",
-    "tagline": "We Wash. You Relax. Results Guaranteed.",
-    "text": "At Clearstone Surface Solutions, we use industry-leading equipment and eco-friendly methods to restore your surfaces to their original glory. From residential driveways to massive commercial warehouses, we deliver a pristine clean every time.",
+    "tagline": "Every Surface, Every Solution.",
+    "text": "Clearstone Surface Solutions is a veteran-owned property maintenance, cleaning and restoration company. From pressure washing and soft washing to staining, landscape lighting, janitorial and grounds care, we take care of every surface of your home or business across La Vernia, Greater San Antonio and South Texas.",
     "background": "/images/2026/05/residential-commercial-pressure-washing.webp",
-    "cta": { "label": "Get a Free Quote", "href": "/contact/" }
+    "cta": {
+      "label": "Get a Free Quote",
+      "href": "/contact/"
+    }
   },
   "features": [
-    { "icon": "money-check", "variant": "brand", "title": "Straightforward Pricing", "text": "Fast, free, and incredibly accurate. We give you all the numbers you need without any of the fluff or the wait." },
-    { "icon": "pencil", "variant": "light", "title": "Set It and Forget It", "text": "Our booking process is so easy it’s almost therapeutic. Just tell us where to show up, and consider the job done." },
-    { "icon": "hand-sparkles", "variant": "brand", "title": "The Clearstone Standard", "text": "Our precision deep clean uses professional solutions that outshine neighbors while protecting your property’s lifespan." }
+    {
+      "icon": "money-check",
+      "variant": "brand",
+      "title": "Straightforward Pricing",
+      "text": "Fast, free, and incredibly accurate. We give you all the numbers you need without any of the fluff or the wait."
+    },
+    {
+      "icon": "pencil",
+      "variant": "light",
+      "title": "Set It and Forget It",
+      "text": "Our booking process is so easy it’s almost therapeutic. Just tell us where to show up, and consider the job done."
+    },
+    {
+      "icon": "hand-sparkles",
+      "variant": "brand",
+      "title": "The Clearstone Standard",
+      "text": "Our precision deep clean uses professional solutions that outshine neighbors while protecting your property’s lifespan."
+    }
   ],
   "about": {
     "eyebrow": "Who We Are",
-    "title": "Residential & Commercial Pressure Washing Company in La Vernia TX",
+    "title": "Pressure Washing and Property Maintenance Company in La Vernia TX",
     "paragraphs": [
-      "Clearstone Surface Solutions is La Vernia’s trusted partner for exterior restoration. We founded this company on the principles of integrity, hard work, and attention to detail. Whether you are a homeowner looking to boost curb appeal or a business owner maintaining a professional image, our expert team is equipped to handle jobs of any scale with precision and care."
+      "Clearstone Surface Solutions is La Vernia’s trusted partner for keeping homes and commercial properties clean, protected and looking their best. Founded by a U.S. Army veteran on the principles of integrity, hard work and attention to detail, we started with pressure washing and grew into one accountable team for every surface: exterior cleaning, sealing and staining, lighting, janitorial, grounds and repairs. Whether you are a homeowner boosting curb appeal or a property manager who wants one vendor instead of five, we handle jobs of any scale with precision and care."
     ],
-    "cta": { "label": "More About Clearstone Surface Solutions", "href": "/about/" },
-    "image": { "src": "/images/2026/05/Clearstone-Surface-Solutions-Truck.webp", "alt": "Clearstone Surface Solutions service truck ready for pressure washing jobs in La Vernia TX" }
+    "cta": {
+      "label": "More About Clearstone Surface Solutions",
+      "href": "/about/"
+    },
+    "image": {
+      "src": "/images/2026/05/Clearstone-Surface-Solutions-Truck.webp",
+      "alt": "Clearstone Surface Solutions service truck ready for pressure washing jobs in La Vernia TX"
+    }
+  },
+  "serviceTabs": {
+    "eyebrow": "Our Services",
+    "title": "Property Maintenance, Cleaning and Restoration Services",
+    "text": "Pressure washing is where we started, and it is still at the heart of what we do. Today one Clearstone team takes care of every surface of your home or business.",
+    "tabs": [
+      {
+        "id": "residential",
+        "label": "Residential",
+        "groups": [
+          {
+            "title": "Pressure Washing and Exterior Cleaning",
+            "href": "/residential-pressure-washing/",
+            "summary": "Soft washing and pressure washing that is safe for siding, brick, stone and concrete.",
+            "items": [
+              {
+                "label": "House Washing",
+                "href": "/house-washing/"
+              },
+              {
+                "label": "Concrete Cleaning",
+                "href": "/concrete-cleaning/"
+              },
+              {
+                "label": "Driveway Cleaning",
+                "href": "/driveway-cleaning/"
+              },
+              {
+                "label": "Sidewalk Cleaning",
+                "href": "/sidewalk-cleaning/"
+              },
+              {
+                "label": "Patio Cleaning",
+                "href": "/patio-cleaning/"
+              },
+              {
+                "label": "Deck Cleaning",
+                "href": "/deck-cleaning/"
+              },
+              {
+                "label": "Fence Cleaning",
+                "href": "/fence-cleaning/"
+              },
+              {
+                "label": "Gutter Cleaning",
+                "href": "/gutter-cleaning/"
+              },
+              {
+                "label": "Rust Removal",
+                "href": "/rust-removal/"
+              }
+            ]
+          },
+          {
+            "title": "Sealing and Staining",
+            "summary": "Clean first, then seal or stain, so surfaces stay protected from stains, sun and moisture.",
+            "items": [
+              {
+                "label": "Concrete and Paver Sealing",
+                "href": "/concrete-paver-sealing/"
+              },
+              {
+                "label": "Concrete Staining",
+                "href": "/concrete-staining/"
+              },
+              {
+                "label": "Wood Staining",
+                "href": "/wood-staining/"
+              },
+              {
+                "label": "Fence Staining",
+                "href": "/fence-and-deck-staining/"
+              },
+              {
+                "label": "Deck Staining",
+                "href": "/fence-and-deck-staining/"
+              }
+            ]
+          },
+          {
+            "title": "Landscape and Exterior Lighting",
+            "href": "/landscape-lighting/",
+            "summary": "Low-voltage landscape lighting for safety, curb appeal and evenings outside, plus permanent lights that are app controlled for every holiday.",
+            "items": [
+              {
+                "label": "Path and walkway lights",
+                "href": "/landscape-lighting/#path-lights"
+              },
+              {
+                "label": "Tree and wall uplighting",
+                "href": "/landscape-lighting/#uplighting"
+              },
+              {
+                "label": "Downlighting and moonlighting",
+                "href": "/landscape-lighting/#downlighting"
+              },
+              {
+                "label": "Accent and spotlights",
+                "href": "/landscape-lighting/#accent-lights"
+              },
+              {
+                "label": "Hardscape and step lights",
+                "href": "/landscape-lighting/#hardscape-lights"
+              },
+              {
+                "label": "In-ground well lights",
+                "href": "/landscape-lighting/#well-lights"
+              },
+              {
+                "label": "Deck and patio lighting",
+                "href": "/landscape-lighting/#deck-patio-lights"
+              },
+              {
+                "label": "Permanent Holiday Lighting",
+                "href": "/permanent-holiday-lighting/"
+              }
+            ]
+          }
+        ],
+        "cta": {
+          "label": "View residential services",
+          "href": "/residential-pressure-washing/"
+        }
+      },
+      {
+        "id": "commercial",
+        "label": "Commercial",
+        "groups": [
+          {
+            "title": "Property Care Program",
+            "href": "/commercial-pressure-washing/#property-care-program",
+            "summary": "One vendor, one agreement and one invoice for everything outside and inside your property.",
+            "items": [
+              {
+                "label": "Commercial and multifamily care plans"
+              },
+              {
+                "label": "Hotel maintenance program"
+              },
+              {
+                "label": "Apartment unit turns"
+              }
+            ]
+          },
+          {
+            "title": "Pressure Washing and Exterior Cleaning",
+            "href": "/commercial-pressure-washing/#exterior-cleaning",
+            "items": [
+              {
+                "label": "Storefront Cleaning",
+                "href": "/storefront-washing/"
+              },
+              {
+                "label": "Parking Lot Washing",
+                "href": "/parking-lot-washing/"
+              },
+              {
+                "label": "Garage Washing",
+                "href": "/garage-washing/"
+              },
+              {
+                "label": "Gas Station Washing",
+                "href": "/gas-station-washing/"
+              },
+              {
+                "label": "Fleet Washing",
+                "href": "/fleet-washing/"
+              },
+              {
+                "label": "Heavy Equipment Washing",
+                "href": "/heavy-equipment-washing/"
+              },
+              {
+                "label": "Warehouse Floor Cleaning",
+                "href": "/warehouse-floor-cleaning/"
+              },
+              {
+                "label": "Post Construction Washing",
+                "href": "/post-construction-washing/"
+              },
+              {
+                "label": "Graffiti Removal",
+                "href": "/graffiti-removal/"
+              },
+              {
+                "label": "Building soft washing"
+              },
+              {
+                "label": "Drone building washing"
+              }
+            ]
+          },
+          {
+            "title": "Facility and Specialty Services",
+            "href": "/commercial-pressure-washing/#facility-services",
+            "items": [
+              {
+                "label": "Commercial janitorial"
+              },
+              {
+                "label": "Facility maintenance"
+              },
+              {
+                "label": "Painting"
+              },
+              {
+                "label": "Floor resurfacing"
+              },
+              {
+                "label": "Concrete staining",
+                "href": "/concrete-staining/"
+              },
+              {
+                "label": "Repairs and remodeling"
+              },
+              {
+                "label": "Finish carpentry and masonry"
+              }
+            ]
+          },
+          {
+            "title": "Site and Landscape Services",
+            "href": "/commercial-pressure-washing/#site-services",
+            "items": [
+              {
+                "label": "Landscaping and lawn care"
+              },
+              {
+                "label": "Tree trimming"
+              },
+              {
+                "label": "Landscape lighting",
+                "href": "/landscape-lighting/"
+              },
+              {
+                "label": "Permanent exterior lighting",
+                "href": "/permanent-holiday-lighting/"
+              },
+              {
+                "label": "Fencing and gates"
+              },
+              {
+                "label": "Land clearing and hydroseeding"
+              },
+              {
+                "label": "Parking lot striping"
+              }
+            ]
+          },
+          {
+            "title": "Government and Institutional",
+            "href": "/commercial-pressure-washing/#government-contracting",
+            "items": [
+              {
+                "label": "SDVOSB and VOSB certified"
+              },
+              {
+                "label": "Active SAM.gov registration"
+              },
+              {
+                "label": "Texas HUB and SCTRCA certified"
+              },
+              {
+                "label": "BuyBoard vendor"
+              }
+            ]
+          }
+        ],
+        "cta": {
+          "label": "View commercial services",
+          "href": "/commercial-pressure-washing/"
+        }
+      }
+    ]
   },
   "residential": {
     "eyebrow": "Residential",
-    "title": "Residential Pressure Washing Services",
+    "title": "Residential Pressure Washing and Exterior Services",
     "text": "Protect your home’s value and beauty. Our residential services remove harmful mold, mildew, and pollutants that can cause long-term damage to your exterior surfaces.",
     "services": [
-      { "title": "House Washing", "text": "Gentle soft-washing safely removes grime from siding, brick, and stucco.", "image": { "src": "/images/2026/05/House-Washing.webp", "alt": "House washing service using soft wash method on residential siding in La Vernia TX" } },
-      { "title": "Concrete Cleaning", "text": "Deep-penetrating pressure washing to lift oil, dirt, and tire marks from your concrete.", "image": { "src": "/images/2026/05/Concrete-Cleaning-e1779854515639.webp", "alt": "concrete paver sealing service protecting driveways and patios in La Vernia TX" } },
-      { "title": "Deck Cleaning", "text": "Restore the natural beauty of your wood or composite decking for outdoor hosting.", "image": { "src": "/images/2026/05/Deck-Cleaning.webp", "alt": "professional wood staining on decks and fences in La Vernia TX" } },
-      { "title": "Fence Cleaning", "text": "Revitalize weathered wood or vinyl fences, making them look brand new.", "image": { "src": "/images/2026/05/Fence-Cleaning.webp", "alt": "Fence cleaning service revitalizing weathered wood and vinyl fencing" } },
-      { "title": "Patio Cleaning", "text": "Create a spotless outdoor living space free of debris and organic growth.", "image": { "src": "/images/2026/05/Patio-Cleaning.webp", "alt": "Patio cleaning service removing algae and grime from outdoor living spaces" } },
-      { "title": "Driveway Cleaning", "text": "Enhancing your home’s entrance by removing years of built-up stains.", "image": { "src": "/images/2026/05/Driveway-Cleaning.webp", "alt": "Driveway cleaning service removing stains from residential concrete in La Vernia TX" } },
-      { "title": "Sidewalk Cleaning", "text": "Keep your walkways safe, slip-resistant, and visually appealing.", "image": { "src": "/images/2026/05/Sidewalk-Cleaning.webp", "alt": "Sidewalk cleaning service keeping walkways safe and slip resistant" } },
-      { "title": "Gutter Cleaning", "text": "Ensure proper drainage by removing clogs and polishing the exterior.", "image": { "src": "/images/2026/05/Gutter-Cleaning.webp", "alt": "Gutter cleaning service clearing debris and polishing gutter exteriors" } },
-      { "title": "Concrete & Paver Sealing", "text": "Seal driveways, patios, and pavers against stains, water damage, and UV fade.", "image": { "src": "/images/2026/09/Concrete-Paver-Sealing.webp", "alt": "Concrete and paver sealing service on a residential driveway in La Vernia TX" } },
-      { "title": "Wood Staining", "text": "Protect decks, fences, and wood siding from sun, moisture, and everyday wear.", "image": { "src": "/images/2026/09/Wood-Staining.webp", "alt": "Professional wood staining service on a residential deck in La Vernia TX" } },
-      { "title": "Permanent Holiday Lighting", "text": "Permanent LED roofline lighting—one install, app control year-round.", "image": { "src": "/images/2026/09/Permanent-Holiday-Lighting.webp", "alt": "Permanent holiday lighting installation on a residential roofline in La Vernia TX" } },
-      { "title": "Rust Removal", "text": "Specialized treatments to erase stubborn orange battery and irrigation stains.", "image": { "src": "/images/2026/05/Rust-Removal.webp", "alt": "Rust removal treatment erasing orange stains from concrete and siding" } }
+      {
+        "title": "House Washing",
+        "text": "Gentle soft-washing safely removes grime from siding, brick, and stucco.",
+        "image": {
+          "src": "/images/2026/05/House-Washing.webp",
+          "alt": "House washing service using soft wash method on residential siding in La Vernia TX"
+        }
+      },
+      {
+        "title": "Concrete Cleaning",
+        "text": "Deep-penetrating pressure washing to lift oil, dirt, and tire marks from your concrete.",
+        "image": {
+          "src": "/images/2026/05/Concrete-Cleaning-e1779854515639.webp",
+          "alt": "concrete paver sealing service protecting driveways and patios in La Vernia TX"
+        }
+      },
+      {
+        "title": "Deck Cleaning",
+        "text": "Restore the natural beauty of your wood or composite decking for outdoor hosting.",
+        "image": {
+          "src": "/images/2026/05/Deck-Cleaning.webp",
+          "alt": "professional wood staining on decks and fences in La Vernia TX"
+        }
+      },
+      {
+        "title": "Fence Cleaning",
+        "text": "Revitalize weathered wood or vinyl fences, making them look brand new.",
+        "image": {
+          "src": "/images/2026/05/Fence-Cleaning.webp",
+          "alt": "Fence cleaning service revitalizing weathered wood and vinyl fencing"
+        }
+      },
+      {
+        "title": "Patio Cleaning",
+        "text": "Create a spotless outdoor living space free of debris and organic growth.",
+        "image": {
+          "src": "/images/2026/05/Patio-Cleaning.webp",
+          "alt": "Patio cleaning service removing algae and grime from outdoor living spaces"
+        }
+      },
+      {
+        "title": "Driveway Cleaning",
+        "text": "Enhancing your home’s entrance by removing years of built-up stains.",
+        "image": {
+          "src": "/images/2026/05/Driveway-Cleaning.webp",
+          "alt": "Driveway cleaning service removing stains from residential concrete in La Vernia TX"
+        }
+      },
+      {
+        "title": "Sidewalk Cleaning",
+        "text": "Keep your walkways safe, slip-resistant, and visually appealing.",
+        "image": {
+          "src": "/images/2026/05/Sidewalk-Cleaning.webp",
+          "alt": "Sidewalk cleaning service keeping walkways safe and slip resistant"
+        }
+      },
+      {
+        "title": "Gutter Cleaning",
+        "text": "Ensure proper drainage by removing clogs and polishing the exterior.",
+        "image": {
+          "src": "/images/2026/05/Gutter-Cleaning.webp",
+          "alt": "Gutter cleaning service clearing debris and polishing gutter exteriors"
+        }
+      },
+      {
+        "title": "Concrete & Paver Sealing",
+        "text": "Seal driveways, patios, and pavers against stains, water damage, and UV fade.",
+        "image": {
+          "src": "/images/2026/09/Concrete-Paver-Sealing.webp",
+          "alt": "Concrete and paver sealing service on a residential driveway in La Vernia TX"
+        }
+      },
+      {
+        "title": "Concrete Staining",
+        "text": "Rich, lasting color for patios, driveways and pool decks, cleaned, stained and sealed.",
+        "href": "/concrete-staining/",
+        "image": {
+          "src": "/images/2026/05/Patio-Cleaning.webp",
+          "alt": "Stone patio ready for concrete staining in La Vernia TX"
+        }
+      },
+      {
+        "title": "Wood Staining",
+        "text": "Protect decks, fences, and wood siding from sun, moisture, and everyday wear.",
+        "image": {
+          "src": "/images/2026/09/Wood-Staining.webp",
+          "alt": "Professional wood staining service on a residential deck in La Vernia TX"
+        }
+      },
+      {
+        "title": "Fence & Deck Staining",
+        "text": "Bring back the color of gray, weathered fences and decks and protect them from the Texas sun.",
+        "href": "/fence-and-deck-staining/",
+        "image": {
+          "src": "/images/2026/05/Deck-Cleaning.webp",
+          "alt": "Wood deck ready for staining at a home in La Vernia TX"
+        }
+      },
+      {
+        "title": "Permanent Holiday Lighting",
+        "text": "Permanent LED roofline lighting—one install, app control year-round.",
+        "image": {
+          "src": "/images/2026/09/Permanent-Holiday-Lighting.webp",
+          "alt": "Permanent holiday lighting installation on a residential roofline in La Vernia TX"
+        }
+      },
+      {
+        "title": "Rust Removal",
+        "text": "Specialized treatments to erase stubborn orange battery and irrigation stains.",
+        "image": {
+          "src": "/images/2026/05/Rust-Removal.webp",
+          "alt": "Rust removal treatment erasing orange stains from concrete and siding"
+        }
+      },
+      {
+        "title": "Landscape Lighting",
+        "text": "Path lights, uplighting, moonlighting, step, well and patio lighting for safety and curb appeal.",
+        "href": "/landscape-lighting/",
+        "image": {
+          "src": "/images/2026/09/Permanent-Holiday-Lighting.webp",
+          "alt": "Home in La Vernia TX lit at dusk with exterior lighting"
+        }
+      }
     ]
   },
   "ctaBanner": {
     "title": "Contact Clearstone Surface Solutions for the best Pressure Washing Today",
     "text": "Call Today For Professional Pressure Washing In La Vernia, TX and the Surrounding Areas!",
     "background": "/images/2026/05/Power-Washing-Services.webp",
-    "cta": { "label": "Get a Free Quote", "href": "/contact/" }
+    "cta": {
+      "label": "Get a Free Quote",
+      "href": "/contact/"
+    }
   },
   "counters": [
-    { "label": "Happy Clients", "value": 100, "suffix": "+" },
-    { "label": "Active Members", "value": 5, "suffix": "+" },
-    { "label": "Client Reviews", "value": 5, "suffix": "STAR" },
-    { "label": "Expert Team", "value": 2, "suffix": "+" }
+    {
+      "label": "Happy Clients",
+      "value": 100,
+      "suffix": "+"
+    },
+    {
+      "label": "Active Members",
+      "value": 5,
+      "suffix": "+"
+    },
+    {
+      "label": "Client Reviews",
+      "value": 5,
+      "suffix": "STAR"
+    },
+    {
+      "label": "Expert Team",
+      "value": 2,
+      "suffix": "+"
+    }
   ],
-  "commercial": {
-    "eyebrow": "Commercial",
-    "title": "Commercial Pressure Washing Services",
-    "text": "First impressions are everything. We help South Texas businesses maintain a clean, safe, and inviting environment for customers and employees alike.",
-    "services": [
-      { "title": "Storefront Cleaning", "text": "Keep your entrance welcoming with regular window and walkway washing.", "image": { "src": "/images/2026/05/Storefront-Cleaning.webp", "alt": "Storefront cleaning service washing business entrances windows and walkways" } },
-      { "title": "Fleet Washing", "text": "Maintain your professional image with our mobile fleet cleaning solutions.", "image": { "src": "/images/2026/05/Fleet-Washing.webp", "alt": "Fleet washing service cleaning company trucks and commercial vehicles" } },
-      { "title": "Parking Lot Washing", "text": "Remove oil spots, gum, and trash buildup to improve safety and aesthetics.", "image": { "src": "/images/2026/05/Parking-Lot-Washing.webp", "alt": "Parking lot washing service removing oil gum and grime from commercial lots" } },
-      { "title": "Graffiti Removal", "text": "Fast, effective removal of vandalism to protect your brand’s reputation.", "image": { "src": "/images/2026/05/Graffiti-Removal.webp", "alt": "Graffiti removal service restoring vandalized commercial and residential surfaces" } },
-      { "title": "Garage Washing", "text": "Heavy-duty cleaning for parking structures to remove salt, grease, and grime.", "image": { "src": "/images/2026/05/Garage-Washing.webp", "alt": "Garage washing service for parking structures and commercial garages" } },
-      { "title": "Heavy Equipment Washing", "text": "Degreasing and cleaning for construction and agricultural machinery.", "image": { "src": "/images/2026/05/Heavy-Equipment-Washing.webp", "alt": "Heavy equipment washing service degreasing construction and farm machinery" } },
-      { "title": "Warehouse Floor Cleaning", "text": "Industrial-strength scrubbing to maintain a safe and productive workspace.", "image": { "src": "/images/2026/05/Warehouse-Floor-Cleaning.webp", "alt": "Warehouse floor cleaning service for industrial commercial workspaces" } },
-      { "title": "Post Construction Washing", "text": "Removing dust and debris to get your new build ready for its debut.", "image": { "src": "/images/2026/05/Post-Construction-Washing.webp", "alt": "Post construction washing service removing dust and debris from new builds" } },
-      { "title": "Gas Station Washing", "text": "Specialized cleaning for fuel pads, canopies, and high-traffic retail areas.", "image": { "src": "/images/2026/05/Gas-Station-Washing.webp", "alt": "Gas station washing service cleaning fuel pads canopies and retail areas" } }
-    ]
-  },
   "process": {
     "title": "Our Pressure Washing Process",
     "background": "/images/2026/05/Pressure-Washer.webp",
     "steps": [
-      { "title": "Inspection", "text": "We scout your property to identify surface types and stains.", "ribbon": "Step 1" },
-      { "title": "Site Preparation", "text": "We shield your plants and outlets to ensure your total safety.", "ribbon": "Step 2" },
-      { "title": "Advanced Cleaning", "text": "We use specialized soaps and custom pressure to erase grime.", "ribbon": "Step 3" },
-      { "title": "Final Walkthrough", "text": "We inspect the results together to ensure complete customer satisfaction.", "ribbon": "Step 4" }
+      {
+        "title": "Inspection",
+        "text": "We scout your property to identify surface types and stains.",
+        "ribbon": "Step 1"
+      },
+      {
+        "title": "Site Preparation",
+        "text": "We shield your plants and outlets to ensure your total safety.",
+        "ribbon": "Step 2"
+      },
+      {
+        "title": "Advanced Cleaning",
+        "text": "We use specialized soaps and custom pressure to erase grime.",
+        "ribbon": "Step 3"
+      },
+      {
+        "title": "Final Walkthrough",
+        "text": "We inspect the results together to ensure complete customer satisfaction.",
+        "ribbon": "Step 4"
+      }
     ],
-    "cta": { "label": "Get a Free Quote Today", "href": "/contact/" }
+    "cta": {
+      "label": "Get a Free Quote Today",
+      "href": "/contact/"
+    }
   },
   "whyUs": {
     "eyebrow": "Who Chose Us",
@@ -90,15 +521,30 @@
       "At Clearstone Surface Solutions, we don’t just wash surfaces; we preserve them. We are committed to using biodegradable cleaning agents that are safe for your pets, plants, and family. Our team stays updated on the latest industry standards to ensure we provide the most effective and safest clean possible.",
       "We understand the unique climate of La Vernia and the surrounding areas. From the relentless Texas sun to the humidity that fuels algae growth, we have the local expertise to keep your property looking its best year-round."
     ],
-    "image": { "src": "/images/2026/05/Professional-cleaning-of-a-winding-concrete-pathway-in-a-green-park.webp", "alt": "Professional cleaning of a winding concrete pathway in a green park" }
+    "image": {
+      "src": "/images/2026/05/Professional-cleaning-of-a-winding-concrete-pathway-in-a-green-park.webp",
+      "alt": "Professional cleaning of a winding concrete pathway in a green park"
+    }
   },
   "testimonials": {
     "eyebrow": "Testimonials",
     "title": "Don't Just Take Our Word for it!",
     "reviews": [
-      { "name": "Sean M", "rating": 5, "text": "Tyler and Lynsey did an amazing job cleaning up our driveway and back patio. The concrete looks brand new and they were incredibly easy to work with from start to finish. Highly recommend Clearstone Surface Solutions if you want quality work done right." },
-      { "name": "Jessica T", "rating": 5, "text": "I am so impressed with Clearstone Surface Solutions. Tyler was super thorough with the pressure washing and Lynsey made scheduling everything a breeze. Our house looks fantastic and we will absolutely be using them again next spring." },
-      { "name": "Olivia S", "rating": 5, "text": "If you need your property cleaned up call Tyler and Lynsey. They are professional friendly and their attention to detail is awesome. They completely transformed our dirty deck and siding in just a few hours." }
+      {
+        "name": "Sean M",
+        "rating": 5,
+        "text": "Tyler and Lynsey did an amazing job cleaning up our driveway and back patio. The concrete looks brand new and they were incredibly easy to work with from start to finish. Highly recommend Clearstone Surface Solutions if you want quality work done right."
+      },
+      {
+        "name": "Jessica T",
+        "rating": 5,
+        "text": "I am so impressed with Clearstone Surface Solutions. Tyler was super thorough with the pressure washing and Lynsey made scheduling everything a breeze. Our house looks fantastic and we will absolutely be using them again next spring."
+      },
+      {
+        "name": "Olivia S",
+        "rating": 5,
+        "text": "If you need your property cleaned up call Tyler and Lynsey. They are professional friendly and their attention to detail is awesome. They completely transformed our dirty deck and siding in just a few hours."
+      }
     ]
   }
 }

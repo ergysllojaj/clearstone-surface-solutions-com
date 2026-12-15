@@ -1,15 +1,198 @@
 ---
-// Overview page: banner + the same service grid as the homepage (no heading on the live page).
+// Commercial services page (owner's structure, Dec 2026): property maintenance, cleaning and restoration.
+// Address kept as /commercial-pressure-washing/ so existing rankings and links carry over.
 import { getEntry } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PageBanner from '../components/PageBanner.astro';
-import ServiceGrid from '../components/ServiceGrid.astro';
+import Icon from '../components/Icon.astro';
+import Button from '../components/Button.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import ServiceGroupCard from '../components/ServiceGroupCard.astro';
+import FaqAccordion from '../components/FaqAccordion.astro';
 
 const page = (await getEntry('pages', 'commercial-pressure-washing'))!.data;
-const home = (await getEntry('pages', 'home'))!.data;
-const grid = home[page.gridFromHome ?? 'commercial']!;
+const site = (await getEntry('site', 'settings'))!.data;
+const c = page.commercialPage!;
+const banner = page.banner!;
+const url = (p: string) => new URL(p, site.url).href;
+
+// Page-level structured data: breadcrumb + FAQ (the LocalBusiness node comes from the layout).
+const schema = [
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: url('/') },
+      { '@type': 'ListItem', position: 2, name: banner.crumb, item: url('/commercial-pressure-washing/') },
+    ],
+  },
+  {
+    '@type': 'FAQPage',
+    mainEntity: c.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
+const faqs = c.faqs.map((f) => ({ q: f.q, a: `<p>${f.a}</p>` }));
 ---
-<BaseLayout title={page.seo.title} description={page.seo.description} preloadImage={page.banner!.background}>
-  <PageBanner {...page.banner!} />
-  <ServiceGrid services={grid.services} overview />
+<BaseLayout title={page.seo.title} description={page.seo.description} preloadImage={banner.background} schema={schema}>
+  <!-- Hero: photo + navy overlay, left-aligned (same overlap under the header as the other banners) -->
+  <section class="relative bg-cover bg-center md:-mt-[120px] lg:-mt-[127px]" style={`background-image:url('${banner.background}')`}>
+    <div class="absolute inset-0 bg-linear-to-r from-navy/95 via-navy/85 to-navy/55"></div>
+    <div class="section-x relative">
+      <div class="container-site pt-[230px] pb-[120px] max-md:py-[60px] tab:pt-[190px] tab:pb-[85px]">
+        <div class="flex max-w-[780px] flex-col items-start gap-5">
+          <nav aria-label="Breadcrumb">
+            <ol class="flex items-center gap-4 rounded-[7px] bg-linear-to-r from-white/17 to-white/0 px-5 py-[7px] font-['Inter',sans-serif] text-label text-white">
+              <li><a href="/" class="text-white hover:text-white">Home</a></li>
+              <li class="flex items-center gap-[9px]" aria-current="page">
+                <Icon name="angle-right" class="h-[14px] w-[14px] text-sky" />
+                <span>{banner.crumb}</span>
+              </li>
+            </ol>
+          </nav>
+          <p class="font-heading text-h5 font-semibold text-[#d9a77e]">{c.tag}</p>
+          <h1 class="text-h1 font-semibold text-white">{banner.title}</h1>
+          <p class="max-w-[62ch] text-white/90">{c.lede}</p>
+          <div class="flex flex-wrap gap-4 max-md:w-full">
+            <Button href={c.ctas[0].href} label={c.ctas[0].label} class="max-md:w-full" />
+            <a href={c.ctas[1].href} class="inline-block border-2 border-white px-6 py-[10px] text-center font-heading text-btn font-medium uppercase tracking-[1px] text-white transition-colors duration-300 hover:bg-white hover:text-navy max-md:w-full">{c.ctas[1].label}</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust strip -->
+  <section class="section-x border-t border-white/10 bg-navy" aria-label="Certifications at a glance">
+    <ul class="container-site flex flex-wrap justify-center gap-x-9 gap-y-3 py-5 font-heading text-[15px] font-medium text-white">
+      {c.trust.map((t) => (
+        <li class="flex items-center gap-[10px] before:h-[9px] before:w-[9px] before:shrink-0 before:rotate-45 before:bg-[#c3895b]">{t}</li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- Property Care Program -->
+  <section id="property-care-program" class="section-x scroll-mt-[140px]">
+    <div class="container-site grid items-center gap-16 py-section max-md:gap-10 max-md:py-[50px] lg:grid-cols-[1.1fr_0.9fr]">
+      <SectionHeading eyebrow={c.pcp.eyebrow} title={c.pcp.title}>
+        <p class="font-heading text-h3 font-semibold text-navy max-md:text-center">{c.pcp.big}</p>
+        <p class="font-semibold text-navy">{c.pcp.strong}</p>
+        <p>{c.pcp.text}</p>
+        <ul class="flex flex-col">
+          {c.pcp.ticks.map((t) => (
+            <li class="relative border-b border-primary/25 py-[10px] pl-8 before:absolute before:top-[17px] before:left-1 before:h-[7px] before:w-3 before:-rotate-45 before:border-b-[3px] before:border-l-[3px] before:border-primary">{t}</li>
+          ))}
+        </ul>
+        <div><Button href={c.pcp.cta.href} label={c.pcp.cta.label} class="max-md:w-full" /></div>
+      </SectionHeading>
+      <aside class="bg-navy p-9 text-white shadow-offset max-md:p-7" aria-label="Separate vendors compared with Clearstone">
+        <h3 class="mb-5 text-h4 font-medium tracking-[-0.5px] text-white">{c.pcp.compare.title}</h3>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div class="bg-white/6 p-5">
+            <p class="mb-2 font-heading text-[15px] font-semibold uppercase tracking-[1px] text-[#9fc0ce]">Before</p>
+            <p class="text-[#d6e4ea]">{c.pcp.compare.before}</p>
+          </div>
+          <div class="bg-accent-dark p-5">
+            <p class="mb-2 font-heading text-[15px] font-semibold uppercase tracking-[1px] text-white">With Clearstone</p>
+            <p class="text-white">{c.pcp.compare.after}</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Grouped services -->
+  <section id="services" class="section-x scroll-mt-[140px] bg-white">
+    <div class="container-site flex flex-col gap-10 py-section max-md:py-[50px]">
+      <SectionHeading eyebrow={c.services.eyebrow} title={c.services.title} text={c.services.text} class="max-w-[780px]" />
+      <div class="grid gap-7 lg:grid-cols-2">
+        {c.services.groups.map((g) => (
+          <ServiceGroupCard {...g} columns={g.wide ? 3 : 2} class={g.wide ? 'lg:col-span-2' : ''} />
+        ))}
+      </div>
+      <p class="text-[15px]">{c.services.note}</p>
+    </div>
+  </section>
+
+  <!-- Who we serve -->
+  <section id="industries" class="section-x scroll-mt-[140px]">
+    <div class="container-site flex flex-col gap-10 py-section max-md:py-[50px]">
+      <SectionHeading eyebrow={c.industries.eyebrow} title={c.industries.title} text={c.industries.text} align="center" class="mx-auto max-w-[700px]" />
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {c.industries.tiles.map((t) => (
+          <div class="border-t-[3px] border-primary bg-white p-6 shadow-card">
+            <h3 class="mb-2 text-h5 font-semibold tracking-[-0.5px]">{t.title}</h3>
+            <p class="text-[16px] leading-[1.5]">{t.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Government and institutional contracting -->
+  <section id="government-contracting" class="section-x scroll-mt-[140px] bg-white">
+    <div class="container-site grid gap-16 py-section max-md:gap-10 max-md:py-[50px] lg:grid-cols-2">
+      <SectionHeading eyebrow={c.government.eyebrow} title={c.government.title} text={c.government.text}>
+        <ul class="grid grid-cols-2 gap-4 sm:grid-cols-4" aria-label="Certification logos">
+          {c.government.logos.map((l) => (
+            <li class="flex flex-col items-center gap-2 text-center">
+              <img src={l.src} alt={l.alt} width="120" height="120" loading="lazy" class="h-[96px] w-[96px] object-contain" />
+              <span class="font-heading text-[13px] font-medium leading-tight text-navy">{l.label}</span>
+            </li>
+          ))}
+        </ul>
+        <div class="grid gap-4 sm:grid-cols-2">
+          {c.government.badges.map((b) => (
+            <div class="border-2 border-mist bg-ice px-4 py-3">
+              <p class="font-heading font-semibold text-navy">{b.title}</p>
+              <p class="text-[15px]">{b.text}</p>
+            </div>
+          ))}
+        </div>
+        <div><Button href={c.government.cta.href} label={c.government.cta.label} class="max-md:w-full" /></div>
+      </SectionHeading>
+      <aside class="self-start bg-navy p-9 text-white max-md:p-7" aria-label="Contracting information">
+        <h3 class="mb-5 text-h4 font-medium tracking-[-0.5px] text-white">{c.government.info.title}</h3>
+        <dl class="mb-6 grid grid-cols-[auto_minmax(0,1fr)] gap-x-5 gap-y-3 max-sm:grid-cols-1 max-sm:gap-y-1">
+          {c.government.info.rows.map(([k, v]) => (
+            <>
+              <dt class="font-heading text-[14px] font-semibold leading-[1.6] text-[#9fc0ce] max-sm:mt-2">{k}</dt>
+              <dd class="text-white">{v}</dd>
+            </>
+          ))}
+        </dl>
+        <h4 class="mb-3 font-heading text-[14px] font-semibold uppercase tracking-[1px] text-[#9fc0ce]">NAICS codes</h4>
+        <ul class="grid gap-x-6 gap-y-1 text-[15px] sm:grid-cols-2">
+          {c.government.info.naics.map(([code, label]) => (
+            <li><span class="font-heading font-semibold text-[#d9a77e]">{code}</span> {label}</li>
+          ))}
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Why Clearstone -->
+  <section id="why-clearstone" class="section-x scroll-mt-[140px]">
+    <div class="container-site flex flex-col gap-10 py-section max-md:py-[50px]">
+      <SectionHeading title={c.why.title} align="center" />
+      <div class="grid gap-8 md:grid-cols-3">
+        {c.why.items.map((w) => (
+          <div class="flex flex-col gap-3 bg-white p-8 shadow-card">
+            <h3 class="flex items-center gap-3 text-h5 font-semibold tracking-[-0.5px]">
+              {w.icon === 'shield' && <svg width="32" height="32" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 2 26 6v8c0 7-5 12-11 14C9 26 4 21 4 14V6z" fill="#1385a4"/><path d="m10 15 4 4 7-8" stroke="#fff" stroke-width="2.6" fill="none"/></svg>}
+              {w.icon === 'cross' && <svg width="32" height="32" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="3" width="24" height="24" fill="#1385a4"/><path d="M15 8v14M8 15h14" stroke="#fff" stroke-width="3"/></svg>}
+              {w.icon === 'clock' && <svg width="32" height="32" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="#9d6a3f"/><path d="M15 8v8l5 3" stroke="#fff" stroke-width="2.6" fill="none"/></svg>}
+              {w.title}
+            </h3>
+            <p>{w.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-x scroll-mt-[140px] bg-white">
+    <div class="container-site flex max-w-[900px] flex-col gap-8 py-section max-md:py-[50px]">
+      <SectionHeading title={c.faqTitle} align="center" />
+      <FaqAccordion items={faqs} />
+    </div>
+  </section>
 </BaseLayout>

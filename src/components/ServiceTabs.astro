@@ -1,0 +1,64 @@
+---
+// Home page services: one section, Residential / Commercial tabs, services grouped in navy cards.
+// Accessible tabs (WAI-ARIA tabs pattern): arrow keys, Home/End, roving tabindex. Inactive panels stay in the HTML (hidden) so search engines still see every service.
+import SectionHeading from './SectionHeading.astro';
+import ServiceGroupCard from './ServiceGroupCard.astro';
+import Button from './Button.astro';
+
+interface Group { title: string; href?: string; summary?: string; items: { label: string; href?: string; note?: string }[] }
+interface Props {
+  eyebrow?: string; title: string; text?: string;
+  tabs: { id: string; label: string; groups: Group[]; cta?: { label: string; href: string } }[];
+}
+const { eyebrow, title, text, tabs } = Astro.props;
+---
+<section class="section-x bg-white" data-service-tabs>
+  <div class="container-site flex flex-col gap-10 py-section max-md:gap-8 max-md:py-[50px]">
+    <SectionHeading eyebrow={eyebrow} title={title} text={text} align="center" class="mx-auto max-w-[760px]" />
+    <div>
+      <div role="tablist" aria-label="Service type" class="flex border-b-[3px] border-primary">
+        {tabs.map((t, i) => (
+          <button
+            type="button" role="tab" id={`tab-${t.id}`} aria-controls={`panel-${t.id}`}
+            aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}
+            class="min-h-[52px] cursor-pointer px-8 font-heading text-h5 font-semibold text-navy transition-colors duration-300 hover:bg-ice aria-selected:bg-primary aria-selected:text-white max-md:flex-1 max-md:px-3"
+          >{t.label}</button>
+        ))}
+      </div>
+      {tabs.map((t, i) => (
+        <div role="tabpanel" id={`panel-${t.id}`} aria-labelledby={`tab-${t.id}`} tabindex="0" hidden={i !== 0} class="pt-8 focus-visible:outline-offset-8">
+          <div class="grid gap-7 md:grid-cols-2 lg:grid-cols-3">
+            {t.groups.map((g) => <ServiceGroupCard {...g} />)}
+          </div>
+          {t.cta && <div class="mt-8 text-center"><Button href={t.cta.href} label={t.cta.label} class="max-md:w-full" /></div>}
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-service-tabs]').forEach((root) => {
+    const tabs = [...root.querySelectorAll<HTMLButtonElement>('[role=tab]')];
+    const select = (tab: HTMLButtonElement, focus = true) => {
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        root.querySelector<HTMLElement>(`#${t.getAttribute('aria-controls')}`)!.hidden = !on;
+      });
+      if (focus) tab.focus();
+    };
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => select(tab));
+      tab.addEventListener('keydown', (e) => {
+        const next = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+        if (next === undefined) return;
+        e.preventDefault();
+        select(tabs[(next + tabs.length) % tabs.length]);
+      });
+    });
+    // Open the matching tab when the page is linked as /#commercial or /#residential.
+    const fromHash = tabs.find((t) => `#${t.id.replace('tab-', '')}` === location.hash);
+    if (fromHash) select(fromHash, false);
+  });
+</script>

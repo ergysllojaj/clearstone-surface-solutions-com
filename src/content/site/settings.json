@@ -1,5 +1,7 @@
 {
   "name": "Clearstone Surface Solutions",
+  "legalName": "Revive Services Group LLC",
+  "tagline": "Every Surface, Every Solution.",
   "url": "https://clearstonesurfacesolutions.com",
   "favicon": "/images/2026/05/phoenix-media-rename-icon-150x150.png",
   "logo": {
@@ -12,6 +14,7 @@
   },
   "email": "hello@clearstonesurfacesolutions.com",
   "address": "137 Timber Place La Vernia Texas, 78121",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Clearstone+Surface+Solutions+137+Timber+Place+La+Vernia+TX+78121",
   "hours": "Working Hours: 24 Hours",
   "topBarText": "Call (830) 432-7053 for a Free Pressure Washing Quote",
   "socials": [
@@ -86,12 +89,24 @@
           "href": "/concrete-paver-sealing/"
         },
         {
+          "label": "Concrete Staining",
+          "href": "/concrete-staining/"
+        },
+        {
           "label": "Wood Staining",
           "href": "/wood-staining/"
         },
         {
+          "label": "Fence & Deck Staining",
+          "href": "/fence-and-deck-staining/"
+        },
+        {
           "label": "Permanent Holiday Lighting",
           "href": "/permanent-holiday-lighting/"
+        },
+        {
+          "label": "Landscape Lighting",
+          "href": "/landscape-lighting/"
         },
         {
           "label": "Rust Removal",
@@ -159,7 +174,7 @@
     "href": "/contact/"
   },
   "footer": {
-    "about": "Clearstone Surface Solutions provides expert exterior cleaning for homes and businesses. Power washing, soft washing, roof, windows, and gutters—done with precision, care, and reliability.",
+    "about": "Every Surface, Every Solution. Veteran-owned property maintenance, cleaning and restoration for homes, businesses and public facilities across South Texas.",
     "callBar": {
       "title": "Call us now",
       "background": "/images/2026/05/Power-Washing-Services.webp",
@@ -170,12 +185,12 @@
     },
     "columns": [
       {
-        "title": "Residential Washing",
+        "title": "Residential Services",
         "href": "/residential-pressure-washing/",
         "links": [
           {
             "label": "House Washing",
-            "href": "/contact/"
+            "href": "/house-washing/"
           },
           {
             "label": "Concrete Cleaning",
@@ -210,12 +225,24 @@
             "href": "/concrete-paver-sealing/"
           },
           {
+            "label": "Concrete Staining",
+            "href": "/concrete-staining/"
+          },
+          {
             "label": "Wood Staining",
             "href": "/wood-staining/"
           },
           {
+            "label": "Fence & Deck Staining",
+            "href": "/fence-and-deck-staining/"
+          },
+          {
             "label": "Permanent Holiday Lighting",
             "href": "/permanent-holiday-lighting/"
+          },
+          {
+            "label": "Landscape Lighting",
+            "href": "/landscape-lighting/"
           },
           {
             "label": "Rust Removal",
@@ -224,7 +251,7 @@
         ]
       },
       {
-        "title": "Commercial Washing",
+        "title": "Commercial Services",
         "href": "/commercial-pressure-washing/",
         "links": [
           {
@@ -267,6 +294,6 @@
       }
     ],
     "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d890258.1529284853!2d-98.98406515248661!3d29.35356855830647!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x64666476bfa29b69%3A0xdcca93b0a98b215c!2sClearstone%20Surface%20Solutions!5e0!3m2!1sen!2s!4v1781049188623!5m2!1sen!2s",
-    "copyright": "Copyright © 2026 Clear Stonesurface Solutions - All rights reserved"
+    "copyright": "Copyright © 2026 Clearstone Surface Solutions - All rights reserved"
   }
 }
