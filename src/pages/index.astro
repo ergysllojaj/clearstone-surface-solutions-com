@@ -5,6 +5,7 @@ import Hero from '../components/Hero.astro';
 import FeatureCards from '../components/FeatureCards.astro';
 import SplitSection from '../components/SplitSection.astro';
 import ServiceTabs from '../components/ServiceTabs.astro';
+import CertLogoRow from '../components/CertLogoRow.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import Counters from '../components/Counters.astro';
 import ProcessSteps from '../components/ProcessSteps.astro';
@@ -12,20 +13,15 @@ import Testimonials from '../components/Testimonials.astro';
 
 const page = (await getEntry('pages', 'home'))!.data;
 const commercial = (await getEntry('pages', 'commercial-pressure-washing'))!.data.commercialPage!;
-const certs = {
-  label: 'Certified veteran-owned small business',
-  sub: 'SBA · Texas HUB · SCTRCA · SAM.gov · BuyBoard',
-  logos: commercial.government.logos,
-  link: { label: 'View contracting details', href: '/commercial-pressure-washing/#government-contracting' },
-};
 ---
 <BaseLayout title={page.seo.title} description={page.seo.description} preloadImage={page.hero?.background}>
   {page.hero && <Hero {...page.hero} />}
   {page.features && <FeatureCards items={page.features} />}
   {page.about && <SplitSection {...page.about} textWidth="calc(74.55% - 345.2px)" imageHeight={400} align="start" />}
+  <CertLogoRow logos={commercial.government.logos} />
   {page.serviceTabs && <ServiceTabs {...page.serviceTabs} />}
   {page.ctaBanner && <CtaBanner {...page.ctaBanner} />}
-  {page.counters && <Counters items={page.counters} certs={certs} />}
+  {page.counters && <Counters items={page.counters} />}
   {page.process && <ProcessSteps {...page.process} />}
   {page.whyUs && <SplitSection {...page.whyUs} textWidth="40%" imageHeight={425} bg="white" mobilePad={[50, 70]} mobileGap={80} tabletRow />}
   {page.testimonials && <Testimonials {...page.testimonials} />}
