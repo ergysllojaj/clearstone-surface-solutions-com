@@ -28,9 +28,9 @@ const { eyebrow, title, text, tabs } = Astro.props;
       </div>
       {tabs.map((t, i) => (
         <div role="tabpanel" id={`panel-${t.id}`} aria-labelledby={`tab-${t.id}`} tabindex="0" hidden={i !== 0} class="pt-10 focus-visible:outline-offset-8">
-          <!-- 6-column grid: each card spans 2, so a 5-card set centres its second row -->
+          <!-- 6-column grid: 3 cards span 2 each; 4 cards span 3 (2 × 2); a 5-card set centres its second row -->
           <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-6">
-            {t.groups.map((g, gi) => <ServiceGroupCard {...g} class:list={['lg:col-span-2', t.groups.length === 5 && gi === 3 && 'lg:col-start-2', t.groups.length % 2 === 1 && gi === t.groups.length - 1 && 'md:max-lg:col-span-2 md:max-lg:mx-auto md:max-lg:w-1/2']} />)}
+            {t.groups.map((g, gi) => <ServiceGroupCard {...g} class:list={[t.groups.length === 4 ? 'lg:col-span-3' : 'lg:col-span-2', t.groups.length === 5 && gi === 3 && 'lg:col-start-2', t.groups.length % 2 === 1 && gi === t.groups.length - 1 && 'md:max-lg:col-span-2 md:max-lg:mx-auto md:max-lg:w-1/2']} />)}
           </div>
           {t.cta && <div class="mt-10 text-center"><Button href={t.cta.href} label={t.cta.label} class="max-md:w-full" /></div>}
         </div>
