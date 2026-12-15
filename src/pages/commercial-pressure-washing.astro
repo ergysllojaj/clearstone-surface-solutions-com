@@ -127,8 +127,9 @@ const [infoRows, naics] = [c.government.info.rows, c.government.info.naics];
         {c.industries.tiles.map((t, i) => (
           <div class="flex flex-col items-start gap-[15px] bg-white p-8 shadow-card max-sm:items-center max-sm:text-center">
             <span class="flex h-[45px] w-[45px] shrink-0 items-center justify-center rounded-full border-2 border-accent text-[20px] text-accent"><i class={industryIcons[i]} aria-hidden="true"></i></span>
-            <h3 class="text-h5 font-semibold tracking-[-0.5px]">{t.title}</h3>
+            <h3 class="text-h5 font-semibold tracking-[-0.5px]">{t.href ? <a href={t.href} class="text-navy hover:text-primary">{t.title}</a> : t.title}</h3>
             <p>{t.text}</p>
+            {t.href && <a href={t.href} class="mt-auto inline-flex items-center gap-2 font-heading text-btn font-medium uppercase tracking-[1px] text-primary hover:text-accent-dark" aria-label={`Learn more: ${t.title}`}>Learn more <Icon name="angle-double-right" class="h-3 w-3" /></a>}
           </div>
         ))}
       </div>

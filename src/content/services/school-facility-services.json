@@ -1,0 +1,38 @@
+{
+  "seo": {
+    "title": "School & ISD Facility Services San Antonio | Campus Cleaning | Clearstone",
+    "description": "Campus cleaning, exterior washing, janitorial, painting and grounds for school districts and colleges in San Antonio and South Texas. Summer and break projects. BuyBoard vendor."
+  },
+  "group": "commercial",
+  "banner": {
+    "title": "School and ISD Facility Services",
+    "crumb": "Schools & ISDs",
+    "background": "/images/2026/05/Post-Construction-Washing.webp"
+  },
+  "title": "Facility Services for School Districts and Colleges in San Antonio and South Texas",
+  "image": {
+    "src": "/images/2026/05/Post-Construction-Washing.webp",
+    "alt": "Exterior washing of an institutional building"
+  },
+  "body": "<p>School campuses see heavy use and tight schedules. <b>Clearstone Surface Solutions</b> provides <b>campus cleaning and facility services</b> for school districts (ISDs) and colleges across Greater San Antonio and South Texas, including projects scheduled over summer and winter breaks.</p><h2>Services for Schools and Colleges</h2><ul><li><b>Building exterior <a href=\"/soft-washing/\">soft washing</a></b> and pressure washing</li><li><b>Sidewalks, courtyards and entrances</b>, and <a href=\"/graffiti-removal/\">graffiti removal</a></li><li><b><a href=\"/parking-lot-washing/\">Parking lot washing</a></b> and <a href=\"/parking-lot-striping/\">striping</a></li><li><b><a href=\"/commercial-janitorial/\">Janitorial</a></b> and deep cleaning</li><li><b><a href=\"/painting-services/\">Interior and exterior painting</a></b> and <a href=\"/epoxy-floor-resurfacing/\">floor care</a></li><li><b><a href=\"/landscaping-grounds-care/\">Grounds care</a></b> and <a href=\"/fence-installation/\">fencing</a></li></ul><h2>Summer and Break Projects</h2><p>We schedule larger projects for summer, winter and spring breaks so campuses are ready when students return, and work after hours during the school year.</p><h2>Easy to Buy From</h2><p>Clearstone is a registered BuyBoard vendor for cooperative purchasing by Texas public entities, and is SDVOSB, VOSB, Texas HUB and SCTRCA certified. See our <a href=\"/government-contracting/\">government contracting</a> details.</p><h2>Talk to Us About Your Campus</h2><p>Call <a href=\"tel:8304327053\"><b>(830) 432-7053</b></a> or <a href=\"/contact/\"><b>schedule a free walkthrough</b></a>.</p>",
+  "faqTitle": "Frequently Asked Questions for Schools and Colleges",
+  "faqPadding": "10px",
+  "faqs": [
+    {
+      "q": "Can schools buy through a cooperative?",
+      "a": "<p>Yes. We are a registered BuyBoard vendor. Contact us for current contract vehicles.</p>"
+    },
+    {
+      "q": "Do you work during school breaks?",
+      "a": "<p>Yes. We schedule larger projects for summer, winter and spring breaks, and work after hours during the school year.</p>"
+    },
+    {
+      "q": "Are you a certified small business?",
+      "a": "<p>Yes. Clearstone is SDVOSB, VOSB, Texas HUB and SCTRCA certified, with an active SAM.gov registration.</p>"
+    },
+    {
+      "q": "How is pricing set?",
+      "a": "<p>Every campus is scoped individually after a walkthrough.</p>"
+    }
+  ]
+}

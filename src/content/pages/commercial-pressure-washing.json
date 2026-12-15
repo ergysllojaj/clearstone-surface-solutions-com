@@ -282,27 +282,33 @@
       "tiles": [
         {
           "title": "Property managers and multifamily",
-          "text": "Breezeways, pools, unit turns, grounds and recurring care for apartment communities."
+          "text": "Breezeways, pools, unit turns, grounds and recurring care for apartment communities.",
+          "href": "/apartment-multifamily-services/"
         },
         {
           "title": "HOAs",
-          "text": "Entrances, amenity centers, fences, walls and common area upkeep."
+          "text": "Entrances, amenity centers, fences, walls and common area upkeep.",
+          "href": "/hoa-services/"
         },
         {
           "title": "Schools and colleges",
-          "text": "Campus cleaning and summer or winter break projects for ISDs and colleges."
+          "text": "Campus cleaning and summer or winter break projects for ISDs and colleges.",
+          "href": "/school-facility-services/"
         },
         {
           "title": "Hospitals and healthcare",
-          "text": "Exterior and facility care led by an owner with ICU leadership experience."
+          "text": "Exterior and facility care led by an owner with ICU leadership experience.",
+          "href": "/healthcare-facility-services/"
         },
         {
           "title": "Hotels",
-          "text": "Exterior washing and a maintenance program built for hospitality properties."
+          "text": "Exterior washing and a maintenance program built for hospitality properties.",
+          "href": "/hotel-maintenance-program/"
         },
         {
           "title": "Government",
-          "text": "City, county, state and federal facilities, with the certifications buyers look for."
+          "text": "City, county, state and federal facilities, with the certifications buyers look for.",
+          "href": "/government-contracting/"
         },
         {
           "title": "Retail and gas stations",

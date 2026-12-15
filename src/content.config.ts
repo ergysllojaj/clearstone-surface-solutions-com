@@ -76,7 +76,7 @@ const pages = defineCollection({
       credentials: z.array(z.object({ title: z.string(), text: z.string() })),
       pcp: z.object({ eyebrow: z.string(), title: z.string(), big: z.string(), strong: z.string(), text: z.string(), ticks: z.array(z.string()), cta: link, compare: z.object({ title: z.string(), before: z.string(), after: z.string() }) }),
       services: heading.extend({ groups: z.array(serviceGroup), note: z.string() }),
-      industries: heading.extend({ tiles: z.array(z.object({ title: z.string(), text: z.string() })) }),
+      industries: heading.extend({ tiles: z.array(z.object({ title: z.string(), text: z.string(), href: z.string().optional() })) }),
       government: heading.extend({
         logos: z.array(image.extend({ label: z.string() })), badges: z.array(z.object({ title: z.string(), text: z.string() })), cta: link,
         info: z.object({ title: z.string(), rows: z.array(z.tuple([z.string(), z.string()])), naics: z.array(z.tuple([z.string(), z.string()])) }),

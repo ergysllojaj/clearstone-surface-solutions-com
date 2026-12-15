@@ -1,0 +1,38 @@
+{
+  "seo": {
+    "title": "Apartment & Multifamily Property Services San Antonio | Clearstone",
+    "description": "Exterior cleaning, breezeways, pools, unit turns, janitorial and grounds for apartment communities in San Antonio and South Texas. One vendor, one invoice. Free walkthrough."
+  },
+  "group": "commercial",
+  "banner": {
+    "title": "Apartment and Multifamily Property Services",
+    "crumb": "Apartments & Multifamily",
+    "background": "/images/2026/05/Sidewalk-Cleaning.webp"
+  },
+  "title": "Property Services for Apartment and Multifamily Communities in San Antonio and South Texas",
+  "image": {
+    "src": "/images/2026/05/Sidewalk-Cleaning.webp",
+    "alt": "Sidewalk cleaning at an apartment community in San Antonio TX"
+  },
+  "body": "<p>Apartment communities need constant attention: breezeways, pools, parking lots, grounds and a steady stream of unit turns. <b>Clearstone Surface Solutions</b> gives property managers <b>one vendor for the whole community</b>, with one point of contact and one invoice.</p><h2>Services for Apartment Communities</h2><ul><li><b>Breezeway, stairwell and common area washing</b> with <a href=\"/soft-washing/\">soft washing</a> and pressure washing</li><li><b>Pool deck and amenity area cleaning</b></li><li><b><a href=\"/parking-lot-washing/\">Parking lot washing</a></b>, <a href=\"/parking-lot-striping/\">striping</a> and dumpster pad cleaning</li><li><b><a href=\"/apartment-make-ready/\">Unit turns and make-ready</a></b>: cleanouts, cleaning, <a href=\"/painting-services/\">painting</a> and repairs</li><li><b><a href=\"/commercial-janitorial/\">Janitorial</a></b> for leasing offices, clubhouses and common areas</li><li><b><a href=\"/landscaping-grounds-care/\">Landscaping and grounds care</a></b> and <a href=\"/landscape-lighting/\">landscape lighting</a></li></ul><h2>Call-In or On-Site Coverage</h2><p>Use us on call for apartments, or set up dedicated on-site coverage through our <a href=\"/property-care-program/\">Property Care Program</a>. Plans are tiered and customized to your community's size and needs.</p><h2>Scheduled Around Your Residents</h2><p>We plan work around residents, including nights and weekends, and keep walkways and entrances safe while we work.</p><h2>Schedule a Free Walkthrough</h2><p>Call <a href=\"tel:8304327053\"><b>(830) 432-7053</b></a> or <a href=\"/contact/\"><b>schedule a free walkthrough</b></a>.</p>",
+  "faqTitle": "Frequently Asked Questions for Apartment Communities",
+  "faqPadding": "10px",
+  "faqs": [
+    {
+      "q": "Can one vendor really handle our whole community?",
+      "a": "<p>Yes. We cover exterior cleaning, unit turns, janitorial, painting, repairs and grounds under one point of contact. Work that needs a licensed trade is done by vetted partners and managed by us.</p>"
+    },
+    {
+      "q": "Do you offer on-site coverage?",
+      "a": "<p>Yes. We offer call-in service or dedicated on-site coverage through our Property Care Program.</p>"
+    },
+    {
+      "q": "Can you handle unit turns on short notice?",
+      "a": "<p>Tell us your move-in dates and how many units are turning, and we will plan the work around them.</p>"
+    },
+    {
+      "q": "How is pricing set?",
+      "a": "<p>Every community is scoped individually after a free walkthrough.</p>"
+    }
+  ]
+}
