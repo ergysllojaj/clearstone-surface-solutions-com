@@ -1,4 +1,6 @@
 ---
+// Cities with their own landing page link to it.
+const cityPages: Record<string, string> = { 'San Antonio': '/pressure-washing-san-antonio/' };
 import { getEntry } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageBanner from '../components/PageBanner.astro';
@@ -20,7 +22,7 @@ const a = page.areas!;
               {col.map((loc) => (
                 <li class="flex items-center gap-[9px] text-navy not-first:mt-[5px] not-last:pb-[5px]">
                   <Icon name="map-pin" class="h-[14px] w-[14px] text-tan" />
-                  <span>{loc}</span>
+                  {cityPages[loc] ? <a href={cityPages[loc]} class="text-navy underline underline-offset-2 hover:text-primary">{loc}</a> : <span>{loc}</span>}
                 </li>
               ))}
             </ul>

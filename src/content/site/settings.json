@@ -57,6 +57,10 @@
           "href": "/house-washing/"
         },
         {
+          "label": "Soft Washing",
+          "href": "/soft-washing/"
+        },
+        {
           "label": "Concrete Cleaning",
           "href": "/concrete-cleaning/"
         },
@@ -119,8 +123,20 @@
       "href": "/commercial-pressure-washing/",
       "children": [
         {
+          "label": "Property Care Program",
+          "href": "/property-care-program/"
+        },
+        {
+          "label": "Commercial Janitorial",
+          "href": "/commercial-janitorial/"
+        },
+        {
           "label": "Storefront Cleaning",
           "href": "/storefront-washing/"
+        },
+        {
+          "label": "Window Cleaning",
+          "href": "/window-cleaning/"
         },
         {
           "label": "Fleet Washing",
@@ -153,6 +169,10 @@
         {
           "label": "Gas Station Washing",
           "href": "/gas-station-washing/"
+        },
+        {
+          "label": "Government Contracting",
+          "href": "/government-contracting/"
         }
       ]
     },
@@ -191,6 +211,10 @@
           {
             "label": "House Washing",
             "href": "/house-washing/"
+          },
+          {
+            "label": "Soft Washing",
+            "href": "/soft-washing/"
           },
           {
             "label": "Concrete Cleaning",
@@ -255,8 +279,20 @@
         "href": "/commercial-pressure-washing/",
         "links": [
           {
+            "label": "Property Care Program",
+            "href": "/property-care-program/"
+          },
+          {
+            "label": "Commercial Janitorial",
+            "href": "/commercial-janitorial/"
+          },
+          {
             "label": "Storefront Cleaning",
             "href": "/storefront-washing/"
+          },
+          {
+            "label": "Window Cleaning",
+            "href": "/window-cleaning/"
           },
           {
             "label": "Fleet Washing",
@@ -289,6 +325,10 @@
           {
             "label": "Gas Station Washing",
             "href": "/gas-station-washing/"
+          },
+          {
+            "label": "Government Contracting",
+            "href": "/government-contracting/"
           }
         ]
       }

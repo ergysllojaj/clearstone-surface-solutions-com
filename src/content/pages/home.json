@@ -67,6 +67,10 @@
                 "href": "/house-washing/"
               },
               {
+                "label": "Soft Washing",
+                "href": "/soft-washing/"
+              },
+              {
                 "label": "Concrete Cleaning",
                 "href": "/concrete-cleaning/"
               },
@@ -187,7 +191,7 @@
         "groups": [
           {
             "title": "Property Care Program",
-            "href": "/commercial-pressure-washing/#property-care-program",
+            "href": "/property-care-program/",
             "items": [
               {
                 "label": "Commercial and multifamily care plans"
@@ -245,7 +249,8 @@
                 "href": "/graffiti-removal/"
               },
               {
-                "label": "Building soft washing"
+                "label": "Building soft washing",
+                "href": "/soft-washing/"
               },
               {
                 "label": "Drone building washing"
@@ -261,7 +266,8 @@
             "href": "/commercial-pressure-washing/#facility-services",
             "items": [
               {
-                "label": "Commercial janitorial"
+                "label": "Commercial janitorial",
+                "href": "/commercial-janitorial/"
               },
               {
                 "label": "Facility maintenance"
@@ -340,6 +346,15 @@
         "image": {
           "src": "/images/2026/05/House-Washing.webp",
           "alt": "House washing service using soft wash method on residential siding in La Vernia TX"
+        }
+      },
+      {
+        "title": "Soft Washing",
+        "text": "Low-pressure cleaning that safely removes algae and grime from siding, stucco and roofs.",
+        "href": "/soft-washing/",
+        "image": {
+          "src": "/images/2026/05/Pressure-Washer.webp",
+          "alt": "Low-pressure soft washing equipment used in La Vernia TX"
         }
       },
       {

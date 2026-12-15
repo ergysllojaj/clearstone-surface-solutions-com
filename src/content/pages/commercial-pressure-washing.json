@@ -64,8 +64,8 @@
         "A hotel maintenance program for properties that need a dedicated maintenance tech"
       ],
       "cta": {
-        "label": "Schedule a walkthrough",
-        "href": "/contact/"
+        "label": "Explore the Property Care Program",
+        "href": "/property-care-program/"
       },
       "compare": {
         "title": "What changes when Clearstone takes over",
@@ -119,16 +119,19 @@
               "href": "/graffiti-removal/"
             },
             {
-              "label": "Building exterior soft washing"
+              "label": "Building exterior soft washing",
+              "href": "/soft-washing/"
             },
             {
               "label": "Concrete, sidewalk and breezeway cleaning"
             },
             {
-              "label": "Roof soft washing (algae and moss)"
+              "label": "Roof soft washing (algae and moss)",
+              "href": "/soft-washing/"
             },
             {
-              "label": "Window cleaning for storefronts and offices"
+              "label": "Window cleaning for storefronts and offices",
+              "href": "/window-cleaning/"
             },
             {
               "label": "Dumpster pad and enclosure cleaning"
@@ -163,7 +166,8 @@
           "title": "Facility and Specialty Services",
           "items": [
             {
-              "label": "Commercial janitorial services"
+              "label": "Commercial janitorial services",
+              "href": "/commercial-janitorial/"
             },
             {
               "label": "Facility support and maintenance"
@@ -356,8 +360,8 @@
         }
       ],
       "cta": {
-        "label": "Request our capability statement",
-        "href": "/contact/"
+        "label": "View contracting details",
+        "href": "/government-contracting/"
       },
       "info": {
         "title": "Contracting information",
