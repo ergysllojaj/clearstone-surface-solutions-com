@@ -61,7 +61,6 @@
           {
             "title": "Pressure Washing and Exterior Cleaning",
             "href": "/residential-pressure-washing/",
-            "summary": "Soft washing and pressure washing that is safe for siding, brick, stone and concrete.",
             "items": [
               {
                 "label": "House Washing",
@@ -107,7 +106,6 @@
           },
           {
             "title": "Sealing and Staining",
-            "summary": "Clean first, then seal or stain, so surfaces stay protected from stains, sun and moisture.",
             "items": [
               {
                 "label": "Concrete and Paver Sealing",
@@ -138,7 +136,6 @@
           {
             "title": "Landscape and Exterior Lighting",
             "href": "/landscape-lighting/",
-            "summary": "Low-voltage landscape lighting for safety, curb appeal and evenings outside, plus permanent lights that are app controlled for every holiday.",
             "items": [
               {
                 "label": "Path and walkway lights",
@@ -191,7 +188,6 @@
           {
             "title": "Property Care Program",
             "href": "/commercial-pressure-washing/#property-care-program",
-            "summary": "One vendor, one agreement and one invoice for everything outside and inside your property.",
             "items": [
               {
                 "label": "Commercial and multifamily care plans"
