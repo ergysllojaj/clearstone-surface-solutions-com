@@ -4,7 +4,7 @@
     "description": "Veteran-owned pressure washing, staining, landscape lighting and property maintenance in La Vernia, San Antonio and South Texas, for homes and businesses. Free quote!"
   },
   "hero": {
-    "eyebrow": "Professional Pressure Washing in La Vernia TX",
+    "eyebrow": "Pressure Washing & Property Maintenance in La Vernia TX",
     "title": "Clearstone Surface Solutions",
     "tagline": "Every Surface, Every Solution.",
     "text": "Clearstone Surface Solutions is a veteran-owned property maintenance, cleaning and restoration company. From pressure washing and soft washing to staining, landscape lighting, janitorial and grounds care, we take care of every surface of your home or business across La Vernia, Greater San Antonio and South Texas.",
@@ -31,7 +31,7 @@
       "icon": "hand-sparkles",
       "variant": "brand",
       "title": "The Clearstone Standard",
-      "text": "Our precision deep clean uses professional solutions that outshine neighbors while protecting your property’s lifespan."
+      "text": "From a precision deep clean to sealing, lighting and repairs, we use professional products and methods that protect your property’s lifespan."
     }
   ],
   "about": {
@@ -454,8 +454,8 @@
     ]
   },
   "ctaBanner": {
-    "title": "Contact Clearstone Surface Solutions for the best Pressure Washing Today",
-    "text": "Call Today For Professional Pressure Washing In La Vernia, TX and the Surrounding Areas!",
+    "title": "Contact Clearstone Surface Solutions for Pressure Washing and Property Care Today",
+    "text": "Call today for professional pressure washing, staining, lighting and property maintenance in La Vernia, San Antonio and the surrounding areas!",
     "background": "/images/2026/05/Power-Washing-Services.webp",
     "cta": {
       "label": "Get a Free Quote",
@@ -485,22 +485,22 @@
     }
   ],
   "process": {
-    "title": "Our Pressure Washing Process",
+    "title": "How We Work",
     "background": "/images/2026/05/Pressure-Washer.webp",
     "steps": [
       {
         "title": "Inspection",
-        "text": "We scout your property to identify surface types and stains.",
+        "text": "We walk your property to identify surfaces, stains and everything that needs attention.",
         "ribbon": "Step 1"
       },
       {
         "title": "Site Preparation",
-        "text": "We shield your plants and outlets to ensure your total safety.",
+        "text": "We protect your plants, outlets and fixtures before any work begins.",
         "ribbon": "Step 2"
       },
       {
-        "title": "Advanced Cleaning",
-        "text": "We use specialized soaps and custom pressure to erase grime.",
+        "title": "Expert Service",
+        "text": "We use the right products, pressure and methods for every surface and every job.",
         "ribbon": "Step 3"
       },
       {
@@ -515,11 +515,11 @@
     }
   },
   "whyUs": {
-    "eyebrow": "Who Chose Us",
+    "eyebrow": "Why Choose Us",
     "title": "Commitment to Safety, Excellence, and Sustainability",
     "paragraphs": [
-      "At Clearstone Surface Solutions, we don’t just wash surfaces; we preserve them. We are committed to using biodegradable cleaning agents that are safe for your pets, plants, and family. Our team stays updated on the latest industry standards to ensure we provide the most effective and safest clean possible.",
-      "We understand the unique climate of La Vernia and the surrounding areas. From the relentless Texas sun to the humidity that fuels algae growth, we have the local expertise to keep your property looking its best year-round."
+      "At Clearstone Surface Solutions, we don’t just clean surfaces; we preserve them. As a service-disabled veteran-owned company, we show up when we say we will, communicate clearly and finish every job to standard. Our owners’ background in ICU nursing leadership means we work clean, follow safety protocols and respect occupied homes and businesses.",
+      "We use biodegradable cleaning agents that are safe for your pets, plants and family, and we understand the unique climate of La Vernia and South Texas. From the relentless Texas sun to the humidity that fuels algae growth, one Clearstone team keeps your whole property looking its best year-round."
     ],
     "image": {
       "src": "/images/2026/05/Professional-cleaning-of-a-winding-concrete-pathway-in-a-green-park.webp",

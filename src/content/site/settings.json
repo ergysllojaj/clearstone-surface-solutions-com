@@ -2,6 +2,14 @@
   "name": "Clearstone Surface Solutions",
   "legalName": "Revive Services Group LLC",
   "tagline": "Every Surface, Every Solution.",
+  "trust": [
+    "SBA-certified SDVOSB and VOSB",
+    "Active SAM.gov registration",
+    "Texas HUB certified",
+    "SCTRCA SBE, MBE, VBE, HABE, DIBE",
+    "BuyBoard vendor",
+    "Veteran-owned and operated"
+  ],
   "url": "https://clearstonesurfacesolutions.com",
   "favicon": "/images/2026/05/phoenix-media-rename-icon-150x150.png",
   "logo": {
@@ -16,7 +24,7 @@
   "address": "137 Timber Place La Vernia Texas, 78121",
   "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Clearstone+Surface+Solutions+137+Timber+Place+La+Vernia+TX+78121",
   "hours": "Working Hours: 24 Hours",
-  "topBarText": "Call (830) 432-7053 for a Free Pressure Washing Quote",
+  "topBarText": "Veteran-Owned | Call (830) 432-7053 for a Free Quote",
   "socials": [
     {
       "network": "facebook",

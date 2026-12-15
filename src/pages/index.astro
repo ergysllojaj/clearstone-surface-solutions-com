@@ -5,17 +5,20 @@ import Hero from '../components/Hero.astro';
 import FeatureCards from '../components/FeatureCards.astro';
 import SplitSection from '../components/SplitSection.astro';
 import ServiceTabs from '../components/ServiceTabs.astro';
+import TrustStrip from '../components/TrustStrip.astro';
 import CtaBanner from '../components/CtaBanner.astro';
 import Counters from '../components/Counters.astro';
 import ProcessSteps from '../components/ProcessSteps.astro';
 import Testimonials from '../components/Testimonials.astro';
 
 const page = (await getEntry('pages', 'home'))!.data;
+const site = (await getEntry('site', 'settings'))!.data;
 ---
 <BaseLayout title={page.seo.title} description={page.seo.description} preloadImage={page.hero?.background}>
   {page.hero && <Hero {...page.hero} />}
   {page.features && <FeatureCards items={page.features} />}
   {page.about && <SplitSection {...page.about} textWidth="calc(74.55% - 345.2px)" imageHeight={400} align="start" />}
+  <TrustStrip items={site.trust} link={{ label: 'Government and commercial contracting', href: '/commercial-pressure-washing/#government-contracting' }} />
   {page.serviceTabs && <ServiceTabs {...page.serviceTabs} />}
   {page.ctaBanner && <CtaBanner {...page.ctaBanner} />}
   {page.counters && <Counters items={page.counters} />}

@@ -20,6 +20,8 @@ const site = defineCollection({
     name: z.string(),
     legalName: z.string(),
     tagline: z.string(),
+    /** Short certification/trust claims shown in the TrustStrip (home + commercial). */
+    trust: z.array(z.string()),
     url: z.string(),
     favicon: z.string(),
     logo: image,
@@ -71,7 +73,7 @@ const pages = defineCollection({
     ctaBannerFromHome: z.boolean().optional(),
     /** Commercial services page (/commercial-pressure-washing/). */
     commercialPage: z.object({
-      tag: z.string(), lede: z.string(), ctas: z.array(link), trust: z.array(z.string()),
+      tag: z.string(), lede: z.string(), ctas: z.array(link),
       pcp: z.object({ eyebrow: z.string(), title: z.string(), big: z.string(), strong: z.string(), text: z.string(), ticks: z.array(z.string()), cta: link, compare: z.object({ title: z.string(), before: z.string(), after: z.string() }) }),
       services: heading.extend({ groups: z.array(serviceGroup), note: z.string() }),
       industries: heading.extend({ tiles: z.array(z.object({ title: z.string(), text: z.string() })) }),

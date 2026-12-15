@@ -8,6 +8,7 @@ import Button from '../components/Button.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import ServiceGroupCard from '../components/ServiceGroupCard.astro';
 import FaqAccordion from '../components/FaqAccordion.astro';
+import TrustStrip from '../components/TrustStrip.astro';
 
 const page = (await getEntry('pages', 'commercial-pressure-washing'))!.data;
 const site = (await getEntry('site', 'settings'))!.data;
@@ -59,14 +60,7 @@ const faqs = c.faqs.map((f) => ({ q: f.q, a: `<p>${f.a}</p>` }));
     </div>
   </section>
 
-  <!-- Trust strip -->
-  <section class="section-x border-t border-white/10 bg-navy" aria-label="Certifications at a glance">
-    <ul class="container-site flex flex-wrap justify-center gap-x-9 gap-y-3 py-5 font-heading text-[15px] font-medium text-white">
-      {c.trust.map((t) => (
-        <li class="flex items-center gap-[10px] before:h-[9px] before:w-[9px] before:shrink-0 before:rotate-45 before:bg-[#c3895b]">{t}</li>
-      ))}
-    </ul>
-  </section>
+  <TrustStrip items={site.trust} />
 
   <!-- Property Care Program -->
   <section id="property-care-program" class="section-x scroll-mt-[140px]">
