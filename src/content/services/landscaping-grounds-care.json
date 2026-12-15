@@ -1,0 +1,38 @@
+{
+  "seo": {
+    "title": "Commercial Landscaping & Grounds Care San Antonio | Clearstone Surface Solutions",
+    "description": "Landscaping, lawn maintenance, hydroseeding and land clearing for commercial properties, HOAs and campuses in San Antonio and South Texas. Veteran-owned. Free walkthrough."
+  },
+  "group": "commercial",
+  "banner": {
+    "title": "Landscaping and Grounds Care",
+    "crumb": "Landscaping & Grounds Care",
+    "background": "/images/2026/05/Professional-cleaning-of-a-winding-concrete-pathway-in-a-green-park.webp"
+  },
+  "title": "Landscaping and Grounds Care in San Antonio and South Texas",
+  "image": {
+    "src": "/images/2026/05/Professional-cleaning-of-a-winding-concrete-pathway-in-a-green-park.webp",
+    "alt": "Landscaped grounds and walkway at a commercial property"
+  },
+  "body": "<p>Well-kept grounds are the first thing tenants, guests and customers notice. <b>Clearstone Surface Solutions</b> provides <b>landscaping and grounds care</b> for commercial properties, apartment communities, HOAs, schools and public facilities across Greater San Antonio and South Texas.</p><h2>Grounds Services We Provide</h2><h3>Landscaping and Lawn Maintenance</h3><p>Scheduled mowing, edging, trimming, bed maintenance and seasonal cleanups to keep grounds looking sharp year-round.</p><h3>Hydroseeding</h3><p>Establishing grass over large areas, slopes and disturbed ground after construction or clearing.</p><h3>Land Clearing</h3><p>Clearing brush and overgrowth for development, right-of-way and site preparation.</p><h3>Tree Trimming and Removal</h3><p>Done with our licensed tree partner and managed by Clearstone, so you keep one point of contact.</p><h3>Landscape Lighting and Fencing</h3><p><a href=\"/landscape-lighting/\">Landscape lighting</a> for safety and curb appeal, and <a href=\"/fence-installation/\">fence installation and repair</a>.</p><h2>Part of One Property Care Plan</h2><p>Grounds care fits naturally with exterior cleaning, janitorial and repairs in our <a href=\"/property-care-program/\">Property Care Program</a>, with one agreement and one invoice.</p><h2>Request a Free Grounds Walkthrough</h2><p>Call <a href=\"tel:8304327053\"><b>(830) 432-7053</b></a> or <a href=\"/contact/\"><b>request a free quote</b></a>.</p>",
+  "faqTitle": "Frequently Asked Questions about Landscaping and Grounds Care",
+  "faqPadding": "10px",
+  "faqs": [
+    {
+      "q": "What types of properties do you maintain?",
+      "a": "<p>Commercial properties, apartment communities, HOAs, schools, campuses, utilities and public facilities.</p>"
+    },
+    {
+      "q": "Do you offer recurring lawn maintenance?",
+      "a": "<p>Yes. We set a recurring schedule for mowing, trimming and bed maintenance based on your property.</p>"
+    },
+    {
+      "q": "Do you handle tree work?",
+      "a": "<p>Tree trimming and removal are done by our licensed tree partner and managed by Clearstone.</p>"
+    },
+    {
+      "q": "Do you do hydroseeding and land clearing?",
+      "a": "<p>Yes. We provide hydroseeding and land clearing for developers, utilities and site preparation projects.</p>"
+    }
+  ]
+}

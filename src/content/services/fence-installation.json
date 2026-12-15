@@ -1,0 +1,38 @@
+{
+  "seo": {
+    "title": "Fence Installation & Repair San Antonio | Commercial & Right-of-Way Fencing | Clearstone",
+    "description": "Fence installation and repair for commercial properties, HOAs, utilities and homes in San Antonio and South Texas, including right-of-way fencing and gates. Free quote."
+  },
+  "group": "commercial",
+  "banner": {
+    "title": "Fence Installation and Repair",
+    "crumb": "Fence Installation",
+    "background": "/images/2026/05/Fence-Cleaning.webp"
+  },
+  "title": "Fence Installation and Repair in San Antonio and South Texas",
+  "image": {
+    "src": "/images/2026/05/Fence-Cleaning.webp",
+    "alt": "Wood fence at a property in La Vernia TX"
+  },
+  "body": "<p>A sound fence protects property, defines boundaries and keeps a site looking maintained. <b>Clearstone Surface Solutions</b> provides <b>fence installation, repair and maintenance</b> for commercial properties, HOAs, utilities and homes across Greater San Antonio and South Texas.</p><h2>Fencing Services</h2><h3>Fence Installation</h3><p>New fencing for commercial sites, amenity areas, HOAs and homes.</p><h3>Fence Repair and Maintenance</h3><p>Replacing damaged boards, posts and panels and keeping existing fences sound.</p><h3>Right-of-Way Fencing and Gates</h3><p>Fencing and gates for utilities, energy and right-of-way projects.</p><h2>Clean and Protect Your Fence</h2><p>Keep wood fences looking their best with <a href=\"/fence-cleaning/\">fence cleaning</a> and <a href=\"/fence-and-deck-staining/\">fence staining</a>, which protect the wood from sun and moisture.</p><h2>Part of Your Property Care Plan</h2><p>Fencing work can be scheduled on its own or as part of our <a href=\"/property-care-program/\">Property Care Program</a>.</p><h2>Request a Free Fencing Quote</h2><p>Call <a href=\"tel:8304327053\"><b>(830) 432-7053</b></a> or <a href=\"/contact/\"><b>request a free quote</b></a>.</p>",
+  "faqTitle": "Frequently Asked Questions about Fence Installation",
+  "faqPadding": "10px",
+  "faqs": [
+    {
+      "q": "Do you install commercial fencing?",
+      "a": "<p>Yes. We install and repair fencing for commercial properties, HOAs, utilities and homes.</p>"
+    },
+    {
+      "q": "Do you do right-of-way fencing?",
+      "a": "<p>Yes. We provide right-of-way fencing and gates for utility and energy projects.</p>"
+    },
+    {
+      "q": "Can you repair an existing fence?",
+      "a": "<p>Yes. We replace damaged boards, posts and panels and maintain existing fences.</p>"
+    },
+    {
+      "q": "Can you stain a fence after installing it?",
+      "a": "<p>Yes. New wood usually needs time to dry before staining. We can recommend the right time and handle the staining too.</p>"
+    }
+  ]
+}

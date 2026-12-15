@@ -197,10 +197,12 @@
                 "label": "Commercial and multifamily care plans"
               },
               {
-                "label": "Hotel maintenance program"
+                "label": "Hotel maintenance program",
+                "href": "/hotel-maintenance-program/"
               },
               {
-                "label": "Apartment unit turns"
+                "label": "Apartment unit turns",
+                "href": "/apartment-make-ready/"
               }
             ],
             "image": {
@@ -273,10 +275,12 @@
                 "label": "Facility maintenance"
               },
               {
-                "label": "Painting"
+                "label": "Painting",
+                "href": "/painting-services/"
               },
               {
-                "label": "Floor resurfacing"
+                "label": "Floor resurfacing",
+                "href": "/epoxy-floor-resurfacing/"
               },
               {
                 "label": "Concrete staining",
@@ -299,7 +303,8 @@
             "href": "/commercial-pressure-washing/#site-services",
             "items": [
               {
-                "label": "Landscaping and lawn care"
+                "label": "Landscaping and lawn care",
+                "href": "/landscaping-grounds-care/"
               },
               {
                 "label": "Tree trimming"
@@ -313,13 +318,16 @@
                 "href": "/permanent-holiday-lighting/"
               },
               {
-                "label": "Fencing and gates"
+                "label": "Fencing and gates",
+                "href": "/fence-installation/"
               },
               {
-                "label": "Land clearing and hydroseeding"
+                "label": "Land clearing and hydroseeding",
+                "href": "/landscaping-grounds-care/"
               },
               {
-                "label": "Parking lot striping"
+                "label": "Parking lot striping",
+                "href": "/parking-lot-striping/"
               }
             ],
             "image": {

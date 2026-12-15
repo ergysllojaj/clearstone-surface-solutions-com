@@ -149,7 +149,8 @@
             },
             {
               "label": "Parking lot striping and wheel stops",
-              "note": "with our striping partner"
+              "note": "with our striping partner",
+              "href": "/parking-lot-striping/"
             }
           ],
           "more": {
@@ -173,16 +174,20 @@
               "label": "Facility support and maintenance"
             },
             {
-              "label": "Hotel maintenance program"
+              "label": "Hotel maintenance program",
+              "href": "/hotel-maintenance-program/"
             },
             {
-              "label": "Apartment unit turns"
+              "label": "Apartment unit turns",
+              "href": "/apartment-make-ready/"
             },
             {
-              "label": "Interior and exterior painting"
+              "label": "Interior and exterior painting",
+              "href": "/painting-services/"
             },
             {
-              "label": "Floor and surface resurfacing"
+              "label": "Floor and surface resurfacing",
+              "href": "/epoxy-floor-resurfacing/"
             },
             {
               "label": "Concrete staining and sealing",
@@ -222,10 +227,12 @@
           "title": "Site and Landscape Services",
           "items": [
             {
-              "label": "Landscaping and grounds care"
+              "label": "Landscaping and grounds care",
+              "href": "/landscaping-grounds-care/"
             },
             {
-              "label": "Lawn maintenance"
+              "label": "Lawn maintenance",
+              "href": "/landscaping-grounds-care/"
             },
             {
               "label": "Tree trimming and removal",
@@ -240,16 +247,20 @@
               "href": "/permanent-holiday-lighting/"
             },
             {
-              "label": "Fence installation and repair"
+              "label": "Fence installation and repair",
+              "href": "/fence-installation/"
             },
             {
-              "label": "Right-of-way fencing and gates"
+              "label": "Right-of-way fencing and gates",
+              "href": "/fence-installation/"
             },
             {
-              "label": "Land clearing"
+              "label": "Land clearing",
+              "href": "/landscaping-grounds-care/"
             },
             {
-              "label": "Hydroseeding"
+              "label": "Hydroseeding",
+              "href": "/landscaping-grounds-care/"
             }
           ],
           "more": {

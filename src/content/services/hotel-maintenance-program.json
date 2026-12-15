@@ -1,0 +1,38 @@
+{
+  "seo": {
+    "title": "Hotel Maintenance Program San Antonio | Hospitality Property Care | Clearstone",
+    "description": "Hotel maintenance program for San Antonio and South Texas hospitality properties: a dedicated maintenance tech, exterior washing, painting and repairs from one vendor."
+  },
+  "group": "commercial",
+  "banner": {
+    "title": "Hotel Maintenance Program",
+    "crumb": "Hotel Maintenance Program",
+    "background": "/images/2026/05/Storefront-Cleaning.webp"
+  },
+  "title": "Hotel Maintenance Program for San Antonio and South Texas Hospitality Properties",
+  "image": {
+    "src": "/images/2026/05/Storefront-Cleaning.webp",
+    "alt": "Hospitality property entrance maintained by Clearstone"
+  },
+  "body": "<p>Guests notice everything, from a stained walkway to a dripping faucet. The <b>Clearstone hotel maintenance program</b> is built for hotels and hospitality properties that need a <b>dedicated maintenance tech</b>, backed by the rest of our team for exterior cleaning, painting and larger projects.</p><h2>What the Program Includes</h2><ul><li><b>A dedicated maintenance tech</b> for day-to-day repairs and requests</li><li><b>General repairs and fixture installs</b> in rooms and common areas</li><li><b>Interior and exterior <a href=\"/painting-services/\">painting</a></b> and touch-ups</li><li><b>Exterior washing</b>: building <a href=\"/soft-washing/\">soft washing</a>, entrances, walkways, pools and <a href=\"/parking-lot-washing/\">parking lots</a></li><li><b><a href=\"/window-cleaning/\">Window cleaning</a></b> and common area care</li></ul><h2>Scheduled Around Your Guests</h2><p>We plan work around occupancy and guest traffic, including nights and weekends, and keep occupied spaces clean and quiet while we work. Our owners' background in ICU nursing leadership means we follow safety protocols and respect occupied spaces.</p><h2>One Vendor for the Whole Property</h2><p>The hotel maintenance program is part of our <a href=\"/property-care-program/\">Property Care Program</a>, so maintenance, cleaning and grounds are covered under one agreement and one invoice.</p><h2>Talk to Us About Your Property</h2><p>Call <a href=\"tel:8304327053\"><b>(830) 432-7053</b></a> or <a href=\"/contact/\"><b>request a free quote</b></a>.</p>",
+  "faqTitle": "Frequently Asked Questions about the Hotel Maintenance Program",
+  "faqPadding": "10px",
+  "faqs": [
+    {
+      "q": "What does a dedicated maintenance tech do?",
+      "a": "<p>Handles day-to-day maintenance and repair requests for your property, with the rest of the Clearstone team available for cleaning, painting and larger projects.</p>"
+    },
+    {
+      "q": "Can you work around guests?",
+      "a": "<p>Yes. We schedule around occupancy and guest traffic, including nights and weekends.</p>"
+    },
+    {
+      "q": "Do you also wash hotel exteriors?",
+      "a": "<p>Yes. Exterior washing of buildings, entrances, walkways, pools and parking lots is part of the program.</p>"
+    },
+    {
+      "q": "How is the program priced?",
+      "a": "<p>Every property is scoped individually after a free walkthrough.</p>"
+    }
+  ]
+}

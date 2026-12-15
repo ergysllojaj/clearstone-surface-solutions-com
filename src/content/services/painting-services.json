@@ -1,0 +1,38 @@
+{
+  "seo": {
+    "title": "Commercial & Residential Painting San Antonio | Interior & Exterior | Clearstone",
+    "description": "Interior and exterior painting for commercial properties, apartments, hotels and homes in San Antonio, La Vernia and South Texas. Clean, prep-first work. Free walkthrough."
+  },
+  "group": "commercial",
+  "banner": {
+    "title": "Interior and Exterior Painting",
+    "crumb": "Painting Services",
+    "background": "/images/2026/05/House-Washing.webp"
+  },
+  "title": "Interior and Exterior Painting in San Antonio, La Vernia and South Texas",
+  "image": {
+    "src": "/images/2026/05/House-Washing.webp",
+    "alt": "Exterior of a home ready for painting in La Vernia TX"
+  },
+  "body": "<p>Fresh paint is one of the fastest ways to make a property look cared for. <b>Clearstone Surface Solutions</b> provides <b>interior and exterior painting</b> for commercial buildings, apartment communities, hotels and homes across Greater San Antonio and South Texas.</p><h2>Commercial and Multifamily Painting</h2><p>We paint offices, common areas, breezeways, stairwells, building exteriors and apartment units, including repaints during <a href=\"/apartment-make-ready/\">unit turns</a>. We schedule around tenants, guests and staff, including after hours.</p><h2>Residential Painting</h2><p>Interior rooms, trim and doors, and exterior siding, trim and fences for homeowners who want one team for the whole job.</p><h2>Prep Comes First</h2><p>Paint only lasts when it goes on a clean, sound surface. Exterior projects often start with <a href=\"/soft-washing/\">soft washing</a> or <a href=\"/house-washing/\">house washing</a> to remove dirt, mildew and chalking, followed by scraping, patching and caulking before any paint goes on.</p><h2>Part of Your Property Care Plan</h2><p>Painting can be scheduled on its own or as part of our <a href=\"/property-care-program/\">Property Care Program</a>, with one point of contact and one invoice.</p><h2>Request a Free Painting Walkthrough</h2><p>Call <a href=\"tel:8304327053\"><b>(830) 432-7053</b></a> or <a href=\"/contact/\"><b>request a free quote</b></a>.</p>",
+  "faqTitle": "Frequently Asked Questions about Painting",
+  "faqPadding": "10px",
+  "faqs": [
+    {
+      "q": "Do you paint both interiors and exteriors?",
+      "a": "<p>Yes. We paint interiors and exteriors for commercial properties, apartment communities, hotels and homes.</p>"
+    },
+    {
+      "q": "Do you clean surfaces before painting?",
+      "a": "<p>Yes. Exterior surfaces are washed and prepped so paint adheres properly and lasts longer.</p>"
+    },
+    {
+      "q": "Can you paint apartment units between residents?",
+      "a": "<p>Yes. Unit repaints are part of our apartment make-ready service and can be scheduled with cleaning and repairs.</p>"
+    },
+    {
+      "q": "How is painting priced?",
+      "a": "<p>Every project is scoped after a free walkthrough, based on the surfaces, the prep needed and the size of the job.</p>"
+    }
+  ]
+}
