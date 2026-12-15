@@ -1,11 +1,11 @@
 ---
 // Certification logos only, spread evenly across the container and straddling the edge between two sections
-// (half over the section above, half over the one below), with 24px breathing room; the split background keeps the edge
+// (half over the section above, half over the one below), with breathing room (100px above and below the logos on desktop); the split background keeps the edge
 // centred behind the logos. Phone: 4 × 2 grid at the bottom of the section above.
 interface Props { logos: { src: string; alt: string }[] }
 const { logos } = Astro.props;
 ---
-<div class="section-x relative z-10 -mt-[30px] py-6 md:-my-[41px] md:bg-linear-to-b md:from-ice md:from-50% md:to-white md:to-50% lg:-my-[62px]">
+<div class="section-x relative z-10 -mt-[30px] py-6 md:-my-[41px] md:bg-linear-to-b md:from-ice md:from-50% md:to-white md:to-50% lg:-my-[62px] lg:py-[62px]">
   <ul class="container-site grid grid-cols-4 items-center justify-items-center gap-x-4 gap-y-5 md:flex md:justify-between" aria-label="Certifications">
     {logos.map((l) => (
       <li><img src={l.src} alt={l.alt} width="124" height="124" loading="lazy" class="h-[124px] w-[124px] object-contain max-lg:h-[82px] max-lg:w-[82px] max-md:h-[62px] max-md:w-[62px]" /></li>
