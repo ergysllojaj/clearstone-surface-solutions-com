@@ -81,7 +81,6 @@
         {
           "id": "exterior-cleaning",
           "title": "Commercial Pressure Washing and Exterior Cleaning",
-          "summary": "Soft washing and pressure washing that is safe on Hardie board, fiber cement, limestone, natural stone and epoxy flake, backed by surface-specific cleaning methods.",
           "items": [
             {
               "label": "Storefront cleaning",
@@ -162,7 +161,6 @@
         {
           "id": "facility-services",
           "title": "Facility and Specialty Services",
-          "summary": "Inside work that keeps tenants, guests and staff comfortable, plus the trade work that usually needs another vendor.",
           "items": [
             {
               "label": "Commercial janitorial services"
@@ -218,7 +216,6 @@
         {
           "id": "site-services",
           "title": "Site and Landscape Services",
-          "summary": "Grounds, lighting and site work for properties, campuses, utilities and developers.",
           "items": [
             {
               "label": "Landscaping and grounds care"
