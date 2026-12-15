@@ -5,7 +5,7 @@ const Tag = href ? 'a' : 'div';
 const Title = href ? 'a' : 'span';
 ---
 <div class="flex h-full flex-col">
-  <Tag href={href} tabindex={href ? -1 : undefined} aria-hidden={href ? 'true' : undefined} class="block h-[280px] shrink-0 overflow-hidden bg-navy md:h-[225px]">
+  <Tag href={href} tabindex={href ? -1 : undefined} aria-hidden={href ? 'true' : undefined} class="block h-[200px] shrink-0 overflow-hidden bg-navy md:h-[225px]">
     <img src={image.src} alt={image.alt} loading="lazy" data-fallback width="400" height="225" class="h-full w-full object-cover opacity-90" />
   </Tag>
   <!-- Live: the text box lifts 1em over the image on hover (Elementor translateY effect, 0.4s) -->

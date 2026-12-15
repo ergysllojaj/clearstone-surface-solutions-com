@@ -10,7 +10,7 @@ const { items } = Astro.props;
         <p class="text-center font-heading text-label font-medium uppercase tracking-[1px] text-white">{c.label}</p>
         <p class="flex font-heading text-counter font-semibold text-white">
           <span class="grow text-right"></span>
-          <span data-count-to={c.value}>0</span>
+          <span data-count-to={c.value}>{c.value}</span>
           <span class="grow text-left">{c.suffix}</span>
         </p>
       </div>
@@ -34,5 +34,8 @@ const { items } = Astro.props;
       if (e.isIntersecting) { run(e.target as HTMLElement); io.unobserve(e.target); }
     }),
   );
-  document.querySelectorAll<HTMLElement>('[data-count-to]').forEach((el) => io.observe(el));
+  // Real numbers stay in the HTML (no-JS, search engines); animate only when motion is allowed.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll<HTMLElement>('[data-count-to]').forEach((el) => { el.textContent = '0'; io.observe(el); });
+  }
 </script>

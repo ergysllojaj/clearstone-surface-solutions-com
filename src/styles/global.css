@@ -19,7 +19,7 @@
   --color-card: #f9fafa;           /* process cards */
 
   /* Text colors */
-  --color-body: #7e7e7e;
+  --color-body: #636363;          /* live #7e7e7e darkened to pass WCAG AA (4.5:1) on the light backgrounds */
   --color-ink: #1c2022;
 
   /* Fonts */
@@ -66,6 +66,12 @@
 
 @layer base {
   html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  }
+  /* Visible keyboard focus (the live site has none). */
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
   body {
     @apply bg-ice font-body text-base text-body antialiased;
   }
