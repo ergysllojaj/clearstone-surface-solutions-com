@@ -7,7 +7,7 @@
 /* Design tokens extracted from the live Clearstone Surface Solutions site (Elementor kit-19). */
 @theme {
   /* Brand colors */
-  --color-primary: #1385a4;        /* top bar, active nav, ribbons, icons */
+  --color-primary: #117c99;        /* top bar, active nav, ribbons, icons (live #1385a4, darkened slightly for WCAG AA) */
   --color-accent: #1697ba;         /* gradient start, icon color, footer socials */
   --color-accent-dark: #0d6d88;    /* gradient end, image offset shadow */
   --color-navy: #022b3a;           /* headings, overlays, counters strip */

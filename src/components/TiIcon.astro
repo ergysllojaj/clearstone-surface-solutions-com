@@ -1,0 +1,24 @@
+---
+// Inline stand-ins for the few Themify icons ("ti-*") the site uses, so the 58 KB Themify icon font
+// (and its 2.6 s main-thread cost on phones, measured with Lighthouse) is no longer loaded.
+// Thin 1.5px strokes to match Themify's line style; sized 1em so existing text-[20px]/text-[28px] sizing still applies.
+interface Props { name: string; class?: string }
+const paths: Record<string, string> = {
+  'ti-headphone': 'M4 15v-3a8 8 0 0 1 16 0v3M4 15h3v6H5a1 1 0 0 1-1-1zM20 15h-3v6h2a1 1 0 0 0 1-1z',
+  'ti-headphone-alt': 'M4 15v-3a8 8 0 0 1 16 0v3M4 15h3v6H5a1 1 0 0 1-1-1zM20 15h-3v6h2a1 1 0 0 0 1-1zM17 21c0 1-1.5 1.5-4 1.5',
+  'ti-target': 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12h.01',
+  'ti-home': 'M3 11 12 4l9 7M5 9.5V20h5v-6h4v6h5V9.5',
+  'ti-flag-alt': 'M5 21V4M5 4h11l-2 4 2 4H5',
+  'ti-flag': 'M5 21V4M5 4c4-2 6 2 10 0v8c-4 2-6-2-10 0',
+  'ti-blackboard': 'M3 5h18v11H3zM8 20l2-4M16 20l-2-4M7 9h6M7 12h4',
+  'ti-heart': 'M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z',
+  'ti-key': 'M8 15a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM11 11h10M18 11v3M21 11v2',
+  'ti-shopping-cart': 'M3 4h2l2.5 11h11L21 7H6.2M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM18 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2z',
+  'ti-truck': 'M2 6h12v10H2zM14 10h4l3 3v3h-7M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z',
+  'ti-shield': 'M12 3 4 6v6c0 5 3.4 8.4 8 9.5 4.6-1.1 8-4.5 8-9.5V6z',
+  'ti-layers-alt': 'M12 3 2 8l10 5 10-5zM2 13l10 5 10-5M2 17.5l10 5 10-5',
+  'ti-check-box': 'M4 4h16v16H4zM8 12l3 3 5-6',
+};
+const { name, class: className } = Astro.props;
+---
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class={className} aria-hidden="true"><path d={paths[name] ?? paths['ti-check-box']} /></svg>

@@ -1,4 +1,5 @@
 ---
+import TiIcon from './TiIcon.astro';
 // Service detail sidebar: the group's service list (live templates 880 / 972) and the "Get in Touch" card (template 883).
 import type { CollectionEntry } from 'astro:content';
 import Button from './Button.astro';
@@ -32,7 +33,7 @@ const parent = site.nav.find((n) => n.href === `/${group}-pressure-washing/`)!;
     <p class="relative text-white">Restore your property's sparkle with us!</p>
     <Button href={site.quoteCta.href} label={site.quoteCta.label} class="relative w-full" />
     <a href={site.phone.href} class="relative mx-auto flex items-start gap-[14px]">
-      <span class="flex h-[60px] w-[60px] shrink-0 items-center justify-center rounded-full border-2 border-accent bg-white text-[28px] text-accent"><i class="ti-headphone" aria-hidden="true"></i></span>
+      <span class="flex h-[60px] w-[60px] shrink-0 items-center justify-center rounded-full border-2 border-accent bg-white text-[28px] text-accent"><TiIcon name="ti-headphone" /></span>
       <span class="flex flex-col text-left">
         <span class="text-white">Call Us Today</span>
         <span class="font-heading text-h5 font-semibold tracking-[-0.5px] text-sky">{site.phone.display}</span>

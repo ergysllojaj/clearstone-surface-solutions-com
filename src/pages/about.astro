@@ -1,4 +1,5 @@
 ---
+import TiIcon from '../components/TiIcon.astro';
 import { responsive } from '../lib/img';
 import { getEntry } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -39,7 +40,7 @@ const iconFor = (name: string) => (name.startsWith('ti-') ? { ti: name } : { svg
             <h2 class="text-h2 font-semibold">{block.title}</h2>
             <div class="flex items-start gap-[14px] p-[18px] max-md:px-0 tab:w-1/2 tab:p-[17px] tab:shrink-0">
               <span class="h-7 w-7 shrink-0 text-[28px] leading-7 text-accent">
-                {icon.ti ? <i class={icon.ti} aria-hidden="true"></i> : <Icon name={icon.svg!} class="h-7 w-7" />}
+                {icon.ti ? <TiIcon name={icon.ti} /> : <Icon name={icon.svg!} class="h-7 w-7" />}
               </span>
               <p>{block.text}</p>
             </div>

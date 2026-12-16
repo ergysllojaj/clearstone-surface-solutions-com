@@ -18,12 +18,15 @@ interface Props {
 }
 const { title, href, summary, items, more, image, headingLevel = 3, id, class: className } = Astro.props;
 const H = `h${headingLevel}`;
+// Photo links to the group page when there is one; otherwise it is a plain image (no href-less <a>).
+const imgHref = href ?? more?.href;
+const Wrap = imgHref ? 'a' : 'div';
 ---
 <article id={id} class:list={['flex scroll-mt-[140px] flex-col bg-navy shadow-card', className]}>
   {image && (
-    <a href={href ?? more?.href} tabindex="-1" aria-hidden="true" class="block h-[225px] shrink-0 overflow-hidden max-md:h-[200px]">
+    <Wrap href={imgHref} tabindex={imgHref ? -1 : undefined} aria-hidden={imgHref ? 'true' : undefined} class="block h-[225px] shrink-0 overflow-hidden max-md:h-[200px]">
       <img {...responsive(image.src, '(min-width: 1025px) 410px, (min-width: 768px) 50vw, 100vw')} alt={image.alt} loading="lazy" data-fallback width="410" height="225" class="h-full w-full object-cover opacity-90 transition-transform duration-500 hover:scale-105" />
-    </a>
+    </Wrap>
   )}
   <div class="flex flex-1 flex-col px-9 pt-[26px] pb-9 text-white max-md:px-7 max-md:pb-7 tab:px-[34px]">
     <H class="mb-[7px] text-h5 font-semibold tracking-[-0.5px] text-white">

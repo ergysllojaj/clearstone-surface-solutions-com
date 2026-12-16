@@ -1,4 +1,5 @@
 ---
+import TiIcon from '../components/TiIcon.astro';
 // Commercial services page (owner's structure, Dec 2026), built from the site's existing patterns:
 // standard page banner → intro with offset-shadow photo → navy credential band (counter style) → Property Care Program
 // → service-group cards → industry cards (feature-card style, Themify icons) → certifications & contracting → why → FAQ.
@@ -34,7 +35,7 @@ const schema = [
   },
 ];
 const faqs = c.faqs.map((f) => ({ q: f.q, a: `<p>${f.a}</p>` }));
-// Themify icons (already loaded site-wide, as on the live site) for the industry and "why" cards.
+// Icons (inline SVG stand-ins for the live site's Themify icons) for the industry and "why" cards.
 const industryIcons = ['ti-home', 'ti-flag-alt', 'ti-blackboard', 'ti-heart', 'ti-key', 'ti-flag', 'ti-shopping-cart', 'ti-truck'];
 const whyIcons = { shield: 'ti-shield', cross: 'ti-heart', clock: 'ti-headphone-alt' } as const;
 const [infoRows, naics] = [c.government.info.rows, c.government.info.naics];
@@ -89,14 +90,14 @@ const [infoRows, naics] = [c.government.info.rows, c.government.info.naics];
         <h3 class="text-h3 font-semibold tracking-[-0.5px] max-md:text-center">{c.pcp.big}</h3>
         <!-- Before / after in the feature-card style (white card, then brand-gradient card) -->
         <div class="flex items-start gap-[15px] bg-white p-9 shadow-card max-md:p-8">
-          <span class="flex h-[45px] w-[45px] shrink-0 items-center justify-center rounded-full border-2 border-accent text-[20px] text-accent"><i class="ti-layers-alt" aria-hidden="true"></i></span>
+          <span class="flex h-[45px] w-[45px] shrink-0 items-center justify-center rounded-full border-2 border-accent text-[20px] text-accent"><TiIcon name="ti-layers-alt" /></span>
           <div>
             <p class="mb-[7px] font-heading text-h5 font-semibold tracking-[-0.5px] text-navy">Before</p>
             <p>{c.pcp.compare.before}</p>
           </div>
         </div>
         <div class="gradient-brand flex items-start gap-[15px] p-9 text-white shadow-card max-md:p-8">
-          <span class="flex h-[45px] w-[45px] shrink-0 items-center justify-center rounded-full border-2 border-white text-[20px]"><i class="ti-check-box" aria-hidden="true"></i></span>
+          <span class="flex h-[45px] w-[45px] shrink-0 items-center justify-center rounded-full border-2 border-white text-[20px]"><TiIcon name="ti-check-box" /></span>
           <div>
             <p class="mb-[7px] font-heading text-h5 font-semibold tracking-[-0.5px] text-white">With Clearstone</p>
             <p class="text-white">{c.pcp.compare.after}</p>
@@ -126,10 +127,10 @@ const [infoRows, naics] = [c.government.info.rows, c.government.info.naics];
       <div class="grid gap-7 sm:grid-cols-2 lg:grid-cols-4">
         {c.industries.tiles.map((t, i) => (
           <div class="flex flex-col items-start gap-[15px] bg-white p-8 shadow-card max-sm:items-center max-sm:text-center">
-            <span class="flex h-[45px] w-[45px] shrink-0 items-center justify-center rounded-full border-2 border-accent text-[20px] text-accent"><i class={industryIcons[i]} aria-hidden="true"></i></span>
+            <span class="flex h-[45px] w-[45px] shrink-0 items-center justify-center rounded-full border-2 border-accent text-[20px] text-accent"><TiIcon name={industryIcons[i]} /></span>
             <h3 class="text-h5 font-semibold tracking-[-0.5px]">{t.href ? <a href={t.href} class="text-navy hover:text-primary">{t.title}</a> : t.title}</h3>
             <p>{t.text}</p>
-            {t.href && <a href={t.href} class="mt-auto inline-flex items-center gap-2 font-heading text-btn font-medium uppercase tracking-[1px] text-primary hover:text-accent-dark" aria-label={`Learn more: ${t.title}`}>Learn more <Icon name="angle-double-right" class="h-3 w-3" /></a>}
+            {t.href && <a href={t.href} class="mt-auto inline-flex items-center gap-2 font-heading text-btn font-medium uppercase tracking-[1px] text-accent-dark hover:text-navy" >Learn more<span class="sr-only"> about {t.title}</span> <Icon name="angle-double-right" class="h-3 w-3" /></a>}
           </div>
         ))}
       </div>
@@ -154,13 +155,13 @@ const [infoRows, naics] = [c.government.info.rows, c.government.info.naics];
           <dl class="flex flex-col">
             {infoRows.map(([k, v]) => (
               <div class="grid grid-cols-[150px_minmax(0,1fr)] gap-4 border-b border-mist py-3 last:border-b-0 max-sm:grid-cols-1 max-sm:gap-0">
-                <dt class="font-heading text-[14px] font-semibold uppercase tracking-[1px] text-primary">{k}</dt>
+                <dt class="font-heading text-[14px] font-semibold uppercase tracking-[1px] text-accent-dark">{k}</dt>
                 <dd class="text-navy">{v}</dd>
               </div>
             ))}
             {c.government.badges.map((b) => (
               <div class="grid grid-cols-[150px_minmax(0,1fr)] gap-4 border-t border-mist py-3 max-sm:grid-cols-1 max-sm:gap-0">
-                <dt class="font-heading text-[14px] font-semibold uppercase tracking-[1px] text-primary">{b.title}</dt>
+                <dt class="font-heading text-[14px] font-semibold uppercase tracking-[1px] text-accent-dark">{b.title}</dt>
                 <dd class="text-navy">{b.text}</dd>
               </div>
             ))}
@@ -186,7 +187,7 @@ const [infoRows, naics] = [c.government.info.rows, c.government.info.naics];
       <div class="grid gap-7 md:grid-cols-3">
         {c.why.items.map((w, i) => (
           <div class:list={['flex items-start gap-[15px] p-9 shadow-card max-md:flex-col max-md:items-center max-md:p-8 max-md:text-center', i === 1 ? 'gradient-brand text-white' : 'bg-white']}>
-            <span class:list={['flex h-[45px] w-[45px] shrink-0 items-center justify-center rounded-full border-2 text-[20px]', i === 1 ? 'border-white text-white' : 'border-accent text-accent']}><i class={whyIcons[w.icon]} aria-hidden="true"></i></span>
+            <span class:list={['flex h-[45px] w-[45px] shrink-0 items-center justify-center rounded-full border-2 text-[20px]', i === 1 ? 'border-white text-white' : 'border-accent text-accent']}><TiIcon name={whyIcons[w.icon]} /></span>
             <div>
               <h3 class:list={['mb-[14px] text-h5 font-semibold tracking-[-0.5px]', i === 1 ? 'text-white' : 'text-navy']}>{w.title}</h3>
               <p class:list={[i === 1 && 'text-white']}>{w.text}</p>
