@@ -453,68 +453,28 @@
         "href": "/residential-pressure-washing/",
         "links": [
           {
-            "label": "House Washing",
-            "href": "/house-washing/"
+            "label": "Pressure Washing",
+            "href": "/residential-pressure-washing/"
           },
           {
-            "label": "Soft Washing",
+            "label": "Soft & House Washing",
             "href": "/soft-washing/"
           },
           {
-            "label": "Concrete Cleaning",
-            "href": "/concrete-cleaning/"
-          },
-          {
-            "label": "Deck Cleaning",
-            "href": "/deck-cleaning/"
-          },
-          {
-            "label": "Fence Cleaning",
-            "href": "/fence-cleaning/"
-          },
-          {
-            "label": "Patio Cleaning",
-            "href": "/patio-cleaning/"
-          },
-          {
-            "label": "Driveway Cleaning",
-            "href": "/driveway-cleaning/"
-          },
-          {
-            "label": "Sidewalk Cleaning",
-            "href": "/sidewalk-cleaning/"
-          },
-          {
-            "label": "Gutter Cleaning",
-            "href": "/gutter-cleaning/"
-          },
-          {
-            "label": "Concrete & Paver Sealing",
+            "label": "Sealing & Staining",
             "href": "/concrete-paver-sealing/"
-          },
-          {
-            "label": "Concrete Staining",
-            "href": "/concrete-staining/"
-          },
-          {
-            "label": "Wood Staining",
-            "href": "/wood-staining/"
-          },
-          {
-            "label": "Fence & Deck Staining",
-            "href": "/fence-and-deck-staining/"
-          },
-          {
-            "label": "Permanent Holiday Lighting",
-            "href": "/permanent-holiday-lighting/"
           },
           {
             "label": "Landscape Lighting",
             "href": "/landscape-lighting/"
           },
           {
-            "label": "Rust Removal",
-            "href": "/rust-removal/"
+            "label": "Permanent Holiday Lighting",
+            "href": "/permanent-holiday-lighting/"
+          },
+          {
+            "label": "Areas We Serve",
+            "href": "/areas-we-serve/"
           }
         ]
       },
@@ -527,48 +487,20 @@
             "href": "/property-care-program/"
           },
           {
-            "label": "Commercial Janitorial",
+            "label": "Exterior Cleaning",
+            "href": "/commercial-pressure-washing/#exterior-cleaning"
+          },
+          {
+            "label": "Janitorial & Facility",
             "href": "/commercial-janitorial/"
           },
           {
-            "label": "Storefront Cleaning",
-            "href": "/storefront-washing/"
+            "label": "Landscaping & Grounds",
+            "href": "/landscaping-grounds-care/"
           },
           {
-            "label": "Window Cleaning",
-            "href": "/window-cleaning/"
-          },
-          {
-            "label": "Fleet Washing",
-            "href": "/fleet-washing/"
-          },
-          {
-            "label": "Parking Lot Washing",
-            "href": "/parking-lot-washing/"
-          },
-          {
-            "label": "Graffiti Removal",
-            "href": "/graffiti-removal/"
-          },
-          {
-            "label": "Garage Washing",
-            "href": "/garage-washing/"
-          },
-          {
-            "label": "Heavy Equipment Washing",
-            "href": "/heavy-equipment-washing/"
-          },
-          {
-            "label": "Warehouse Floor Cleaning",
-            "href": "/warehouse-floor-cleaning/"
-          },
-          {
-            "label": "Post Construction Washing",
-            "href": "/post-construction-washing/"
-          },
-          {
-            "label": "Gas Station Washing",
-            "href": "/gas-station-washing/"
+            "label": "Industries We Serve",
+            "href": "/commercial-pressure-washing/#industries"
           },
           {
             "label": "Government Contracting",
