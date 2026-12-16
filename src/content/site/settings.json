@@ -116,7 +116,119 @@
           "label": "Rust Removal",
           "href": "/rust-removal/"
         }
-      ]
+      ],
+      "mega": {
+        "groups": [
+          {
+            "title": "Pressure Washing",
+            "links": [
+              {
+                "label": "House Washing",
+                "href": "/house-washing/"
+              },
+              {
+                "label": "Soft Washing",
+                "href": "/soft-washing/"
+              },
+              {
+                "label": "Concrete Cleaning",
+                "href": "/concrete-cleaning/"
+              },
+              {
+                "label": "Driveway Cleaning",
+                "href": "/driveway-cleaning/"
+              },
+              {
+                "label": "Sidewalk Cleaning",
+                "href": "/sidewalk-cleaning/"
+              },
+              {
+                "label": "Patio Cleaning",
+                "href": "/patio-cleaning/"
+              },
+              {
+                "label": "Deck Cleaning",
+                "href": "/deck-cleaning/"
+              },
+              {
+                "label": "Fence Cleaning",
+                "href": "/fence-cleaning/"
+              },
+              {
+                "label": "Gutter Cleaning",
+                "href": "/gutter-cleaning/"
+              },
+              {
+                "label": "Rust Removal",
+                "href": "/rust-removal/"
+              }
+            ]
+          },
+          {
+            "title": "Sealing & Staining",
+            "links": [
+              {
+                "label": "Concrete & Paver Sealing",
+                "href": "/concrete-paver-sealing/"
+              },
+              {
+                "label": "Concrete Staining",
+                "href": "/concrete-staining/"
+              },
+              {
+                "label": "Wood Staining",
+                "href": "/wood-staining/"
+              },
+              {
+                "label": "Fence & Deck Staining",
+                "href": "/fence-and-deck-staining/"
+              }
+            ]
+          },
+          {
+            "title": "Lighting",
+            "links": [
+              {
+                "label": "Landscape Lighting",
+                "href": "/landscape-lighting/"
+              },
+              {
+                "label": "Permanent Holiday Lighting",
+                "href": "/permanent-holiday-lighting/"
+              }
+            ]
+          },
+          {
+            "title": "Service Areas",
+            "links": [
+              {
+                "label": "San Antonio",
+                "href": "/pressure-washing-san-antonio/"
+              },
+              {
+                "label": "Seguin",
+                "href": "/pressure-washing-seguin/"
+              },
+              {
+                "label": "New Braunfels",
+                "href": "/pressure-washing-new-braunfels/"
+              },
+              {
+                "label": "Floresville",
+                "href": "/pressure-washing-floresville/"
+              },
+              {
+                "label": "All Areas We Serve",
+                "href": "/areas-we-serve/"
+              }
+            ]
+          }
+        ],
+        "all": {
+          "label": "View all residential services",
+          "href": "/residential-pressure-washing/"
+        }
+      }
     },
     {
       "label": "Commercial",
@@ -174,7 +286,139 @@
           "label": "Government Contracting",
           "href": "/government-contracting/"
         }
-      ]
+      ],
+      "mega": {
+        "groups": [
+          {
+            "title": "Programs",
+            "links": [
+              {
+                "label": "Property Care Program",
+                "href": "/property-care-program/"
+              },
+              {
+                "label": "Hotel Maintenance Program",
+                "href": "/hotel-maintenance-program/"
+              },
+              {
+                "label": "Apartment Make-Ready",
+                "href": "/apartment-make-ready/"
+              },
+              {
+                "label": "Government Contracting",
+                "href": "/government-contracting/"
+              }
+            ]
+          },
+          {
+            "title": "Exterior Cleaning",
+            "links": [
+              {
+                "label": "Storefront Cleaning",
+                "href": "/storefront-washing/"
+              },
+              {
+                "label": "Window Cleaning",
+                "href": "/window-cleaning/"
+              },
+              {
+                "label": "Parking Lot Washing",
+                "href": "/parking-lot-washing/"
+              },
+              {
+                "label": "Garage Washing",
+                "href": "/garage-washing/"
+              },
+              {
+                "label": "Gas Station Washing",
+                "href": "/gas-station-washing/"
+              },
+              {
+                "label": "Fleet Washing",
+                "href": "/fleet-washing/"
+              },
+              {
+                "label": "Heavy Equipment Washing",
+                "href": "/heavy-equipment-washing/"
+              },
+              {
+                "label": "Graffiti Removal",
+                "href": "/graffiti-removal/"
+              },
+              {
+                "label": "Post Construction Washing",
+                "href": "/post-construction-washing/"
+              },
+              {
+                "label": "Warehouse Floor Cleaning",
+                "href": "/warehouse-floor-cleaning/"
+              }
+            ]
+          },
+          {
+            "title": "Facility & Site",
+            "links": [
+              {
+                "label": "Commercial Janitorial",
+                "href": "/commercial-janitorial/"
+              },
+              {
+                "label": "Painting",
+                "href": "/painting-services/"
+              },
+              {
+                "label": "Epoxy & Floor Resurfacing",
+                "href": "/epoxy-floor-resurfacing/"
+              },
+              {
+                "label": "Landscaping & Grounds Care",
+                "href": "/landscaping-grounds-care/"
+              },
+              {
+                "label": "Parking Lot Striping",
+                "href": "/parking-lot-striping/"
+              },
+              {
+                "label": "Fence Installation",
+                "href": "/fence-installation/"
+              }
+            ]
+          },
+          {
+            "title": "Industries",
+            "links": [
+              {
+                "label": "Apartments & Multifamily",
+                "href": "/apartment-multifamily-services/"
+              },
+              {
+                "label": "HOAs",
+                "href": "/hoa-services/"
+              },
+              {
+                "label": "Schools & ISDs",
+                "href": "/school-facility-services/"
+              },
+              {
+                "label": "Healthcare Facilities",
+                "href": "/healthcare-facility-services/"
+              },
+              {
+                "label": "Retail & Gas Stations",
+                "href": "/retail-gas-station-services/"
+              },
+              {
+                "label": "Industrial & Utility",
+                "href": "/industrial-utility-services/"
+              }
+            ]
+          }
+        ],
+        "all": {
+          "label": "View all commercial services",
+          "href": "/commercial-pressure-washing/"
+        }
+      }
     },
     {
       "label": "Areas We Serve",

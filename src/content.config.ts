@@ -3,7 +3,11 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const link = z.object({ label: z.string(), href: z.string() });
-const navItem = link.extend({ children: z.array(link).optional() });
+/** mega: grouped columns for the desktop mega menu (children stays the flat list used by mobile menu, sidebar and footer). */
+const navItem = link.extend({
+  children: z.array(link).optional(),
+  mega: z.object({ groups: z.array(z.object({ title: z.string(), links: z.array(link) })), all: link }).optional(),
+});
 const image = z.object({ src: z.string(), alt: z.string() });
 const heading = z.object({ eyebrow: z.string().optional(), title: z.string(), text: z.string().optional() });
 const pageBanner = z.object({ title: z.string(), crumb: z.string(), background: z.string() });
