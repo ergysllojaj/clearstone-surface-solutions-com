@@ -1,0 +1,38 @@
+{
+  "seo": {
+    "title": "Industrial, Utility & Energy Site Services South Texas | Clearstone Surface Solutions",
+    "description": "Heavy equipment and fleet washing, warehouse floors, right-of-way fencing, land clearing and hydroseeding for industrial, utility and energy sites across South Texas."
+  },
+  "group": "commercial",
+  "banner": {
+    "title": "Industrial, Utility and Energy Services",
+    "crumb": "Industrial & Utility",
+    "background": "/images/2026/05/Heavy-Equipment-Washing.webp"
+  },
+  "title": "Services for Industrial, Utility and Energy Sites Across South Texas",
+  "image": {
+    "src": "/images/2026/05/Heavy-Equipment-Washing.webp",
+    "alt": "Heavy equipment washing for an industrial site in South Texas"
+  },
+  "body": "<p>Industrial yards, utility corridors and energy sites need a contractor who can handle heavy equipment, large areas and site work. <b>Clearstone Surface Solutions</b> supports <b>industrial, utility and energy</b> clients across South Texas with equipment washing, facility cleaning and site preparation.</p><h2>Services for Industrial and Utility Sites</h2><ul><li><b><a href=\"/heavy-equipment-washing/\">Heavy equipment washing</a></b> and <a href=\"/fleet-washing/\">fleet washing</a></li><li><b><a href=\"/warehouse-floor-cleaning/\">Warehouse floor cleaning</a></b> and <a href=\"/epoxy-floor-resurfacing/\">epoxy floor coatings</a></li><li><b><a href=\"/fence-installation/\">Right-of-way fencing and gates</a></b></li><li><b>Land clearing</b> and <b>hydroseeding</b> (see <a href=\"/landscaping-grounds-care/\">grounds care</a>)</li><li><b><a href=\"/post-construction-washing/\">Post-construction washing</a></b> and site cleanup</li><li><b>Building exterior washing</b> and <a href=\"/parking-lot-washing/\">yard and lot washing</a></li></ul><h2>Safety and Documentation</h2><p>Our leadership brings regulatory compliance experience, so we follow site safety requirements and document our work. Work that needs a licensed trade is done by vetted partners and managed by Clearstone.</p><h2>Certified and Registered</h2><p>Clearstone is SDVOSB, VOSB, Texas HUB and SCTRCA certified with an active SAM.gov registration, and is registered with CPS Energy and other local agencies. See our <a href=\"/government-contracting/\">contracting details</a>.</p><h2>Talk to Us About Your Site</h2><p>Call <a href=\"tel:8304327053\"><b>(830) 432-7053</b></a> or <a href=\"/contact/\"><b>schedule a free walkthrough</b></a>.</p>",
+  "faqTitle": "Frequently Asked Questions for Industrial and Utility Sites",
+  "faqPadding": "10px",
+  "faqs": [
+    {
+      "q": "Do you wash heavy equipment on site?",
+      "a": "<p>Yes. We wash heavy equipment and fleets on site so machines stay in service.</p>"
+    },
+    {
+      "q": "Do you install right-of-way fencing?",
+      "a": "<p>Yes. We provide right-of-way fencing and gates for utility and energy projects.</p>"
+    },
+    {
+      "q": "Do you do land clearing and hydroseeding?",
+      "a": "<p>Yes. We provide land clearing and hydroseeding for site preparation and restoration.</p>"
+    },
+    {
+      "q": "Can you work as a subcontractor?",
+      "a": "<p>Yes. Our certifications can help primes meet small business goals. Contact us with your scope.</p>"
+    }
+  ]
+}

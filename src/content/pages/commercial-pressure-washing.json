@@ -312,11 +312,13 @@
         },
         {
           "title": "Retail and gas stations",
-          "text": "Storefronts, fuel pads, canopies, dumpster pads and parking lots."
+          "text": "Storefronts, fuel pads, canopies, dumpster pads and parking lots.",
+          "href": "/retail-gas-station-services/"
         },
         {
           "title": "Industrial, utility and energy",
-          "text": "Equipment washing, right-of-way fencing, land clearing and hydroseeding."
+          "text": "Equipment washing, right-of-way fencing, land clearing and hydroseeding.",
+          "href": "/industrial-utility-services/"
         }
       ]
     },

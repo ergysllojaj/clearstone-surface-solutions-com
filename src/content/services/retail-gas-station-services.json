@@ -1,0 +1,38 @@
+{
+  "seo": {
+    "title": "Retail & Gas Station Exterior Cleaning San Antonio | Clearstone Surface Solutions",
+    "description": "Storefront, fuel pad, canopy, dumpster pad and parking lot cleaning for retail centers and gas stations in San Antonio and South Texas. Veteran-owned. Free walkthrough."
+  },
+  "group": "commercial",
+  "banner": {
+    "title": "Retail and Gas Station Services",
+    "crumb": "Retail & Gas Stations",
+    "background": "/images/2026/05/Gas-Station-Washing.webp"
+  },
+  "title": "Exterior Cleaning and Property Services for Retail Centers and Gas Stations in San Antonio and South Texas",
+  "image": {
+    "src": "/images/2026/05/Gas-Station-Washing.webp",
+    "alt": "Gas station canopy and fuel pad washing in San Antonio TX"
+  },
+  "body": "<p>Customers decide whether to stop before they ever walk in. Stained fuel pads, dirty canopies and grimy storefronts cost sales. <b>Clearstone Surface Solutions</b> keeps <b>retail centers, shopping strips and gas stations</b> across Greater San Antonio and South Texas clean, safe and inviting.</p><h2>Services for Retail and Gas Stations</h2><ul><li><b><a href=\"/storefront-washing/\">Storefront cleaning</a></b> and <a href=\"/window-cleaning/\">window cleaning</a></li><li><b><a href=\"/gas-station-washing/\">Fuel pad and canopy washing</a></b></li><li><b><a href=\"/parking-lot-washing/\">Parking lot washing</a></b>, <a href=\"/parking-lot-striping/\">striping</a> and wheel stops</li><li><b>Dumpster pad and enclosure cleaning</b></li><li><b><a href=\"/graffiti-removal/\">Graffiti and gum removal</a></b>, and <a href=\"/rust-removal/\">rust</a>, oil and tar stain removal</li><li><b><a href=\"/soft-washing/\">Building soft washing</a></b> and <a href=\"/painting-services/\">exterior painting</a></li><li><b><a href=\"/landscaping-grounds-care/\">Landscaping</a></b> and <a href=\"/landscape-lighting/\">site lighting</a></li></ul><h2>Scheduled Around Your Customers</h2><p>We work early mornings, nights and weekends to keep your doors open and your lot usable while we clean.</p><h2>One Vendor for Multiple Locations</h2><p>Owners and managers with several sites can put every location on one recurring schedule through our <a href=\"/property-care-program/\">Property Care Program</a>, with one point of contact and one invoice.</p><h2>Schedule a Free Walkthrough</h2><p>Call <a href=\"tel:8304327053\"><b>(830) 432-7053</b></a> or <a href=\"/contact/\"><b>schedule a free walkthrough</b></a>.</p>",
+  "faqTitle": "Frequently Asked Questions for Retail and Gas Stations",
+  "faqPadding": "10px",
+  "faqs": [
+    {
+      "q": "Can you clean while we stay open?",
+      "a": "<p>Yes. We schedule around your customers, including early mornings, nights and weekends, and work in sections to keep the lot usable.</p>"
+    },
+    {
+      "q": "Do you remove oil stains from fuel pads?",
+      "a": "<p>We treat and pressure wash oil, grease and tire marks on fuel pads and parking areas to lift as much staining as possible.</p>"
+    },
+    {
+      "q": "Can you service several locations?",
+      "a": "<p>Yes. Multiple sites can be put on one recurring schedule with one invoice through our Property Care Program.</p>"
+    },
+    {
+      "q": "How is pricing set?",
+      "a": "<p>Every site is scoped individually after a free walkthrough.</p>"
+    }
+  ]
+}
