@@ -162,7 +162,8 @@
                 "label": "Rust Removal",
                 "href": "/rust-removal/"
               }
-            ]
+            ],
+            "href": "/residential-pressure-washing/"
           },
           {
             "title": "Sealing & Staining",
@@ -183,10 +184,11 @@
                 "label": "Fence & Deck Staining",
                 "href": "/fence-and-deck-staining/"
               }
-            ]
+            ],
+            "href": "/concrete-paver-sealing/"
           },
           {
-            "title": "Lighting",
+            "title": "Landscape & Holiday Lighting",
             "links": [
               {
                 "label": "Landscape Lighting",
@@ -196,7 +198,8 @@
                 "label": "Permanent Holiday Lighting",
                 "href": "/permanent-holiday-lighting/"
               }
-            ]
+            ],
+            "href": "/landscape-lighting/"
           }
         ],
         "all": {
@@ -265,7 +268,7 @@
       "mega": {
         "groups": [
           {
-            "title": "Programs",
+            "title": "Property Care Programs",
             "links": [
               {
                 "label": "Property Care Program",
@@ -283,7 +286,8 @@
                 "label": "Government Contracting",
                 "href": "/government-contracting/"
               }
-            ]
+            ],
+            "href": "/property-care-program/"
           },
           {
             "title": "Exterior Cleaning",
@@ -328,10 +332,11 @@
                 "label": "Warehouse Floor Cleaning",
                 "href": "/warehouse-floor-cleaning/"
               }
-            ]
+            ],
+            "href": "/commercial-pressure-washing/#exterior-cleaning"
           },
           {
-            "title": "Facility & Site",
+            "title": "Facility & Site Services",
             "links": [
               {
                 "label": "Commercial Janitorial",
@@ -357,10 +362,11 @@
                 "label": "Fence Installation",
                 "href": "/fence-installation/"
               }
-            ]
+            ],
+            "href": "/commercial-pressure-washing/#facility-services"
           },
           {
-            "title": "Industries",
+            "title": "Industries We Serve",
             "links": [
               {
                 "label": "Apartments & Multifamily",
@@ -386,7 +392,8 @@
                 "label": "Industrial & Utility",
                 "href": "/industrial-utility-services/"
               }
-            ]
+            ],
+            "href": "/commercial-pressure-washing/#industries"
           }
         ],
         "all": {
@@ -432,24 +439,12 @@
             "href": "/residential-pressure-washing/"
           },
           {
-            "label": "Soft & House Washing",
-            "href": "/soft-washing/"
-          },
-          {
             "label": "Sealing & Staining",
             "href": "/concrete-paver-sealing/"
           },
           {
-            "label": "Landscape Lighting",
+            "label": "Landscape & Holiday Lighting",
             "href": "/landscape-lighting/"
-          },
-          {
-            "label": "Permanent Holiday Lighting",
-            "href": "/permanent-holiday-lighting/"
-          },
-          {
-            "label": "Areas We Serve",
-            "href": "/areas-we-serve/"
           }
         ]
       },
@@ -458,7 +453,7 @@
         "href": "/commercial-pressure-washing/",
         "links": [
           {
-            "label": "Property Care Program",
+            "label": "Property Care Programs",
             "href": "/property-care-program/"
           },
           {
@@ -466,20 +461,12 @@
             "href": "/commercial-pressure-washing/#exterior-cleaning"
           },
           {
-            "label": "Janitorial & Facility",
-            "href": "/commercial-janitorial/"
-          },
-          {
-            "label": "Landscaping & Grounds",
-            "href": "/landscaping-grounds-care/"
+            "label": "Facility & Site Services",
+            "href": "/commercial-pressure-washing/#facility-services"
           },
           {
             "label": "Industries We Serve",
             "href": "/commercial-pressure-washing/#industries"
-          },
-          {
-            "label": "Government Contracting",
-            "href": "/government-contracting/"
           }
         ]
       }

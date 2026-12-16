@@ -7,6 +7,11 @@ import SocialIcons from './SocialIcons.astro';
 interface Props { site: CollectionEntry<'site'>['data'] }
 const { site } = Astro.props;
 const { footer } = site;
+// Residential/Commercial columns mirror the header mega menu: one link per category group, same names and pages.
+const columns = footer.columns.map((col) => {
+  const mega = site.nav.find((n) => n.href === col.href)?.mega;
+  return mega ? { ...col, links: mega.groups.filter((g) => g.href).map((g) => ({ label: g.title, href: g.href! })) } : col;
+});
 const contact = [
   { icon: 'map-marker', label: site.address, href: site.mapsUrl },
   { icon: 'phone-alt', label: site.phone.display, href: site.phone.href },
@@ -44,7 +49,7 @@ const contact = [
           <SocialIcons socials={site.socials} />
         </div>
 
-        {footer.columns.map((col) => (
+        {columns.map((col) => (
           <div class="flex flex-col gap-5">
             <a href={col.href} class="font-heading text-h5 font-semibold tracking-[-0.5px] text-navy">{col.title}</a>
             <ul class="flex flex-col gap-[7px]">

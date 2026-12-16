@@ -60,7 +60,7 @@ const [topBefore, topAfter] = site.topBarText.split(site.phone.display);
                       <div class="grid flex-1 gap-x-8 gap-y-6" style={`grid-template-columns:repeat(${item.mega.groups.length},minmax(0,1fr))`}>
                         {item.mega.groups.map((g) => (
                           <div>
-                            <p class="mb-4 border-b border-mist pb-3 font-heading text-eyebrow font-medium uppercase tracking-[1px] text-bronze">{g.title}</p>
+                            <p class="mb-4 border-b border-mist pb-3 font-heading text-eyebrow font-medium uppercase tracking-[1px] text-bronze">{g.href ? <a href={g.href} class="text-bronze hover:text-primary">{g.title}</a> : g.title}</p>
                             <ul class="flex flex-col gap-[9px]">
                               {g.links.map((l) => (
                                 <li>
